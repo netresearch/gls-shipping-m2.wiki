@@ -2,8 +2,6 @@
 
 Lorem Ipsum.
 
-## Table of Contents
-
 [[_TOC_]]
 
 ## Installation
