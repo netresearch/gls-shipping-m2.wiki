@@ -28,7 +28,7 @@ Die folgenden Angaben sind zur Konfiguration der Extension erforderlich:
 * Kunden-ID
 * Kontakt-ID
 
-> Screenshot -> ![de__account_settings](uploads/828834a62423715425a8ca765f37e311/de__account_settings.png)
+> :exclamation: Screenshot -> ![de__account_settings](uploads/828834a62423715425a8ca765f37e311/de__account_settings.png)
 
 ## Szenarien
 
@@ -70,7 +70,10 @@ Die Versandkosten richten sich nach Ihrem individuellen Vertrag. Konfigurieren S
 
 Tragen Sie einen Namen ein, der dem Käufer im Checkout angezeigt werden soll. Stellen Sie sicher, dass die Versandart (in diesem Beispiel _Flat Rate_) **nicht aktiviert** ist.
 
-> Screenshot -> ![de__flatrate_settings](uploads/1fb03d3039d62a3fa47deae1dbcf51cf/de__flatrate_settings.png)
+> :exclamation: Screenshot -> ![de__flatrate_settings](uploads/1fb03d3039d62a3fa47deae1dbcf51cf/de__flatrate_settings.png)
+
+
+> :exclamation: :mag_right: **Aktueller Stand Review**
 
 #### Modulkonfiguration
 
@@ -80,11 +83,11 @@ Navigieren Sie in die Konfiguration der Versandart _GLS Business Shipping_:
 Stores → Konfiguration → Verkäufe → Versandmethoden → GLS Business Shipping
 ```
 
-Aktivieren Sie im Abschnitt _Allgemeine Einstellungen_ die Versandart mit der Checkbox GLS als Versandart im Checkout anbieten. Beachten Sie, dass dies nur die Verfügbarkeit der Versandart im Checkout steuert. Funktionen, die nach der Auftragserteilung erfolgen (z.B. Versandabwicklung, Sendungsverfolgung/Tracking), sind unabhängig von dieser Einstellung verfügbar.
+Aktivieren Sie im Abschnitt _Allgemeine Einstellungen_ die Versandart mit der Checkbox _GLS als Versandart im Checkout anbieten_. Beachten Sie, dass dies nur die Verfügbarkeit der Versandart im Checkout steuert. Funktionen, die nach der Auftragserteilung erfolgen (z.B. Versandabwicklung, Sendungsverfolgung/Tracking), sind unabhängig von dieser Einstellung verfügbar.
 
 Wählen Sie im Abschnitt _Checkout-Darstellung_ die Offline-Versandart aus, die für die Kostenberechnung verwendet werden soll (in diesem Beispiel _Flat Rate_).
 
-> Screenshot -> ![de__paket_checkout_presentation](uploads/76e77c593daae64fde12fe21e288da6f/de__paket_checkout_presentation.png)
+> :exclamation: Screenshot -> ![de__paket_checkout_presentation](uploads/76e77c593daae64fde12fe21e288da6f/de__paket_checkout_presentation.png)
 
 ### Nutzung von Nachnahme (Cash on Delivery, CoD)
 
@@ -100,7 +103,7 @@ Gehen Sie im DHL Geschäftskundenportal in den Abschnitt:
 Versenden → Administration → Nachnahmeeinstellungen
 ```
 
-> Screenshot -> ![de__cod_bank_account](uploads/a1b91b7458fc3be478ef501f91534d36/de__cod_bank_account.png)
+> :exclamation: Screenshot -> ![de__cod_bank_account](uploads/a1b91b7458fc3be478ef501f91534d36/de__cod_bank_account.png)
 
 Um eingehende Zahlungen den Bestellungen zuordnen zu können, kann in der Modulkonfiguration der *Verwendungszweck* (mit Platzhaltern) eingegeben werden. Diese Informationen erscheinen auf dem Kontoauszug.
 
@@ -108,7 +111,7 @@ Um eingehende Zahlungen den Bestellungen zuordnen zu können, kann in der Modulk
 Stores → Konfiguration → Verkäufe → Versandmethoden → GLS Business Shipping → Voreinstellungen für Lieferungen → Verwendungszweck Nachnahmezahlung
 ```
 
-> Screenshot -> ![de__cod_reason_for_payment](uploads/766e52969ca9e5df525c39a0e96e70b4/de__cod_reason_for_payment.png)
+> :exclamation: Screenshot -> ![de__cod_reason_for_payment](uploads/766e52969ca9e5df525c39a0e96e70b4/de__cod_reason_for_payment.png)
 
 > Beachten Sie, dass der GLS Business Shipping Webservice hier maximal 70 Zeichen akzeptiert. Konfigurieren Sie die Platzhalter so, dass die Gesamtlänge diese Grenze nicht überschreitet. Anderenfalls werden Teile des Verwendungszwecks abgeschnitten.
 
@@ -122,7 +125,7 @@ Stores → Konfiguration → Verkäufe → Versandmethoden → Allgemeine Konfig
 
 Wählen Sie die Zahlart(en) für Nachnahmezahlungen aus.
 
-> Screenshot -> ![de__cod_payment_methods](uploads/fe172374332dd09fa8cb5d04ac8d17af/de__cod_payment_methods.png)
+> :exclamation: Screenshot -> ![de__cod_payment_methods](uploads/fe172374332dd09fa8cb5d04ac8d17af/de__cod_payment_methods.png)
 
 Zahlarten, die hier mit Nachnahme verknüpft wurden, werden im Checkout automatisch ausgeblendet, wenn:
 * Nachnahmezahlungen für das Empfängerland nicht verfügbar sind, oder
@@ -134,7 +137,7 @@ Zahlarten, die hier mit Nachnahme verknüpft wurden, werden im Checkout automati
 
 Sofern die [Konfiguration der Extension](#checkout-mit-dhl-paket) vollständig ist, können Bestellungen mit der DHL Versandart angelegt werden.
 
-> Screenshot -> ![de__orders_grid](uploads/6d6d434505dd1b72564ad2cb2d14c819/de__orders_grid.png)
+> :exclamation: Screenshot -> ![de__orders_grid](uploads/6d6d434505dd1b72564ad2cb2d14c819/de__orders_grid.png)
 
 Um ein Versandlabel zu erstellen, muss eine _Sendung_ (Lieferung) im Adminpanel erstellt werden.
 
@@ -144,11 +147,11 @@ Navigieren Sie zur Seite _Neue Sendung_, wählen Sie die zu versendenden Artikel
 Verkäufe → Bestellungen → Ansehen → Versenden
 ```
 
-> Screenshot -> ![de__new_shipment](uploads/4c04665c1e2dccd1f3beaa6a5a30508f/de__new_shipment.png)
+> :exclamation: Screenshot -> ![de__new_shipment](uploads/4c04665c1e2dccd1f3beaa6a5a30508f/de__new_shipment.png)
 
 Wenn Sie auf die Schaltfläche _Lieferschein erstellen…_ (Submit shipment) klicken, wird das Packaging-Popup geöffnet. Hier können die Sendungen einzelnen Paketen zugeordnet und die Parameter angegeben werden.
 
-> Screenshot -> ![de__packaging_popup_domestic](uploads/ad8d97b2774e028c9bfe18a4fb12cf4b/de__packaging_popup_domestic.png)
+> :exclamation: Screenshot -> ![de__packaging_popup_domestic](uploads/ad8d97b2774e028c9bfe18a4fb12cf4b/de__packaging_popup_domestic.png)
 
 > Beachten Sie, dass die Zuordnung von Artikeln zu verschiedenen Paketen zu mehreren Versandlabeln ohne Bezug zueinander führt. Sogenannte *Multi-Colli*-Sendungen werden derzeit nicht von GLS Business Shipping unterstützt.
 
@@ -207,7 +210,7 @@ Die Erstellung einer internationalen Sendung ähnelt einer [nationalen Sendung](
 * Bescheinigungs-Nummer
 * Elektronische Export-Benachrichtigung (ja / nein)
 
-> Screenshot -> ![de__packaging_popup_customs](uploads/35751feafcc0fdec78a22b3345bfd003/de__packaging_popup_customs.png)
+> :exclamation: Screenshot -> ![de__packaging_popup_customs](uploads/35751feafcc0fdec78a22b3345bfd003/de__packaging_popup_customs.png)
 
 Die zusätzlichen Angaben sind mit den Standardwerten aus Katalog (Produkt-Attribute) und Modulkonfiguration vorbefüllt:
 
@@ -238,7 +241,7 @@ Verkäufe → Lieferungen → Ansehen
 Verkäufe → Bestellungen → Ansehen → Lieferungen → Ansehen
 ```
 
-> Screenshot -> ![de__print_shipping_label](uploads/9ec7521c63670a9b842a7a4bb706ed64/de__print_shipping_label.png)
+> :exclamation: Screenshot -> ![de__print_shipping_label](uploads/9ec7521c63670a9b842a7a4bb706ed64/de__print_shipping_label.png)
 
 Zum Öffnen der Versandlabel mehrerer Lieferungen auf einmal:
 * gehen Sie in die Liste der Bestellungen oder der Lieferungen,
@@ -249,13 +252,13 @@ Zum Öffnen der Versandlabel mehrerer Lieferungen auf einmal:
 Verkäufe → Lieferungen
 ```
 
-> Screenshot -> ![de__shipments_grid_mass_print](uploads/25182eb1bb44f7f79eb42dfd4ade7c00/de__shipments_grid_mass_print.png)
+> :exclamation: Screenshot -> ![de__shipments_grid_mass_print](uploads/25182eb1bb44f7f79eb42dfd4ade7c00/de__shipments_grid_mass_print.png)
 
 ```
 Verkäufe → Bestellungen
 ```
 
-> Screenshot -> ![de__orders_grid_mass_print](uploads/89772127d85d22f2384ddcfa62e4c1ed/de__orders_grid_mass_print.png)
+> :exclamation: Screenshot -> ![de__orders_grid_mass_print](uploads/89772127d85d22f2384ddcfa62e4c1ed/de__orders_grid_mass_print.png)
 
 Beachten Sie bitte, dass hiermit nur die Versandlabel geöffnet werden können, die bereits im Shopsystem angelegt sind.
 
@@ -271,7 +274,7 @@ Der Service _Paketankündigung_ überträgt die E-Mail-Adresse des Käufers an D
 
 Mit dem Dienst _Liefertag_ können Käufer einen Tag für die Zustellung angeben. Dieser Service ist mit zusätzlichen Kosten verbunden, die zum Bestellbetrag des Käufers hinzugefügt werden können. Wenn zusätzliche Gebühren angegeben werden, werden diese als separate Position in der Bestellung angezeigt.
 
-> Screenshot -> ![de__service_surcharge](uploads/9a5b3710f6ff610696e39f0d10472f68/de__service_surcharge.png)
+> :exclamation: Screenshot -> ![de__service_surcharge](uploads/9a5b3710f6ff610696e39f0d10472f68/de__service_surcharge.png)
 
 Zusatzservices sind nur für Käufer im Checkout verfügbar. Sie können nicht bei Admin-Bestellungen gebucht werden. Beim Erstellen des Versandlabels kann die Auswahl des Käufers nur vollständig deaktiviert werden. Es ist nicht möglich, den ausgewählten Wert zu ändern (z.B. einen anderen Liefertag auszuwählen).
 
@@ -279,7 +282,7 @@ Zusatzservices sind nur für Käufer im Checkout verfügbar. Sie können nicht b
 
 Mit der Extension können Käufer einen Abholort für die Zustellung auswählen. Im Checkout ermöglicht eine interaktive Karte die Suche nach Orten, an die das Paket anstelle der regulären Lieferadresse geliefert werden soll.
 
-> Screenshot -> ![de__parcel_station_search](uploads/acc2492bc3891075256ff46af67c4dff/de__parcel_station_search.png)
+> :exclamation: Screenshot -> ![de__parcel_station_search](uploads/acc2492bc3891075256ff46af67c4dff/de__parcel_station_search.png)
 
 Konfigurieren Sie dazu ein [MapBox-API-Token](https://account.mapbox.com/access-tokens) für OpenStreetMap und aktivieren Sie den Dienst in der Modulkonfiguration:
 
@@ -305,7 +308,7 @@ Neben den Zusatzservices für Käufer (verfügbar im Checkout) ermöglich die DH
 
 Beim Erstellen eines Versandlabels über das Packaging-Popup können Händler die gewünschten Services wählen:
 
-> Screenshot -> ![de__additional_services](uploads/596cc5548124645dd319921c48d312c1/de__additional_services.png)
+> :exclamation: Screenshot -> ![de__additional_services](uploads/596cc5548124645dd319921c48d312c1/de__additional_services.png)
 
 Um die wiederholte Service-Auswahl zu vereinfachen können Standardeinstellungen in der Modulkonfiguration gesetzt werden:
 
@@ -357,7 +360,7 @@ Für beide Varianten müssen Produktattribute und Standardeinstellungen in der M
 
 Um mehrere bestimmte Bestellungen manuell zu verarbeiten, navigieren Sie zur Bestellliste, wählen Sie die zu verarbeitenden Bestellungen aus und verwenden Sie die Massenaktion _Sendungen erstellen_:
 
-> Screenshot -> ![de__orders_grid_mass_create](uploads/931633dba6f0e69fa47405257a0fcb72/de__orders_grid_mass_create.png)
+> :exclamation: Screenshot -> ![de__orders_grid_mass_create](uploads/931633dba6f0e69fa47405257a0fcb72/de__orders_grid_mass_create.png)
 
 Um alle wartenden Bestellungen automatisch zu verarbeiten
 * [richten Sie Cronjobs ein](https://devdocs.magento.com/guides/v2.3/config-guide/cli/config-cli-subcommands-cron.html#create-or-remove-the-magento-crontab) und
@@ -393,11 +396,11 @@ Der Magento-Bestellstatus gibt nicht an, ob für eine Bestellung ein *Versandlab
 
 Damit der Label-Status in der Tabelle angezeigt wird, muss die Spalte in den Einstellungen aktiviert werden:
 
-> Screenshot -> ![de_orders_grid_label_status_column](uploads/84508397ae264cdfeefd2e8f9f4a0f75/de_orders_grid_label_status_column.png)
+> :exclamation: Screenshot -> ![de_orders_grid_label_status_column](uploads/84508397ae264cdfeefd2e8f9f4a0f75/de_orders_grid_label_status_column.png)
 
 Um nach bestimmten Zuständen zu suchen kann die Filterfunktion genutzt werden:
 
-> Screenshot -> ![de__orders_grid_label_status_filter](uploads/7707112e2f4980fdbf01522e683422fb/de__orders_grid_label_status_filter.png)
+> :exclamation: Screenshot -> ![de__orders_grid_label_status_filter](uploads/7707112e2f4980fdbf01522e683422fb/de__orders_grid_label_status_filter.png)
 
 > Beachten Sie, dass evtl. zwei Spalten mit DHL Label Status zu sehen sind, wenn zusätzlich noch [DHL Versenden für Magento 2 (Vorgängermodul)](https://github.com/netresearch/dhl-module-shipping-m2) installiert ist.
 
@@ -456,7 +459,7 @@ Ein Retourenlabel kann durch den Händler zusammen mit dem regulären Versandlab
 
 Um ein Retourenlabel für eine einzelne Sendung zu buchen, wählen Sie im Packaging-Popup den Service _Beilegeretoure_.
 
-> Screenshot -> ![de__enclosed_return_label_service_selection](uploads/a43089eb91b6da77c18e90c377a1ec90/de__enclosed_return_label_service_selection.png)
+> :exclamation: Screenshot -> ![de__enclosed_return_label_service_selection](uploads/a43089eb91b6da77c18e90c377a1ec90/de__enclosed_return_label_service_selection.png)
 
 Um standardmäßig ein Retourenlabel bei der Massenverarbeitung von Sendungen zu erstellen, aktivieren Sie _Beilegeretoure_ in der Modulkonfiguration.
 
@@ -464,7 +467,7 @@ Um standardmäßig ein Retourenlabel bei der Massenverarbeitung von Sendungen zu
 Stores → Konfiguration → Verkäufe → Versandmethoden → GLS Business Shipping → Voreinstellungen für Lieferungen → Zusätzliche Dienstleistungen → Beilegeretoure
 ```
 
-> Screenshot -> ![de__enclosed_return_label_default_setting](uploads/3dfb67b7d351319fca3deefedbab3489/de__enclosed_return_label_default_setting.png)
+> :exclamation: Screenshot -> ![de__enclosed_return_label_default_setting](uploads/3dfb67b7d351319fca3deefedbab3489/de__enclosed_return_label_default_setting.png)
 
 Das Retourenlabel erscheint als weitere Seite im Label-PDF und kann dann [gedruckt](#zugriff-auf-versandlabel) und beim Versand ins Paket gelegt werden.
 
@@ -485,11 +488,11 @@ Mein Konto → Meine Bestellungen → Bestellung ansehen → Retourenlabel erste
 Bestellungen und Retouren → Bestelldaten absenden → Retourenlabel erstellen (Gast)
 ```
 
-> Screenshot -> ![de__ondemand_return_button_guest](uploads/8b1bf38833fba5c3c9ea874105b57763/de__ondemand_return_button_guest.png)
+> :exclamation: Screenshot -> ![de__ondemand_return_button_guest](uploads/8b1bf38833fba5c3c9ea874105b57763/de__ondemand_return_button_guest.png)
 
 Es erscheint ein Formular, in dem Sie die Absenderadresse überprüfen und die Artikel auswählen können, die retourniert werden sollen. Beim Absenden des Formulars wird eine neue Seite mit dem Retourenlabel-PDF und (bei Versand im Inland) einem QR-Code-Bild geöffnet. Das QR-Code-Bild kann verwendet werden, um das Retourenlabel bei der Übergabe der Retoure von einem Paketboten oder einer Abgabestelle (z. B. einer Postfiliale) drucken zu lassen.
 
-> Screenshot -> ![en__ondemand_return_labels](uploads/6286aaf2646090ba427021ccafc8b74d/en__ondemand_return_labels.png)
+> :exclamation: Screenshot -> ![en__ondemand_return_labels](uploads/6286aaf2646090ba427021ccafc8b74d/en__ondemand_return_labels.png)
 
 Der gleiche Ablauf steht Kunden in Magento Commerce zur Verfügung, wenn die native RMA-Funktion für das Store-Frontend deaktiviert ist.
 
@@ -529,17 +532,17 @@ Die Spalte *DHL Label Status* in der Bestellliste zeigt an, wenn eine Labelerste
 
 Fehlermeldungen vom GLS WebAPI Webservice werden zu den Bestellkommentaren hinzugefügt.
 
-> Screenshot -> ![de__error_message_comments_history](uploads/66c31b5d7aada044c9c4cfbce53b3837/de__error_message_comments_history.png)
+> :exclamation: Screenshot -> ![de__error_message_comments_history](uploads/66c31b5d7aada044c9c4cfbce53b3837/de__error_message_comments_history.png)
 
 Die Genauigkeit der Fehlermeldungen hängt von der Art des Fehlers ab. Wenn nur eine allgemeine Fehlermeldung erscheint, kann die genaue Fehlerursache ermittelt werden, indem die Bestellung einzeln (von Hand) verarbeitet wird:
 
 * Wenn Sie eine Bestellung manuell über das Packaging-Popup versenden, wird die Fehlermeldung des Webservices sofort angezeigt.
 
-  > Screenshot -> ![de__error_message_packaging_popup](uploads/af721e668f9f08f3c4910b28290851ee/de__error_message_packaging_popup.png)
+  > :exclamation: Screenshot -> ![de__error_message_packaging_popup](uploads/af721e668f9f08f3c4910b28290851ee/de__error_message_packaging_popup.png)
 
 * Beim Nutzung der Massenaktion *Sendungen erstellen* werden die Fehlerursachen für die jeweilige Bestellung über der Auftragsliste angezeigt.
 
-  > Screenshot -> ![de__error_message_orders_grid](uploads/35abbca43771acd173478790af4c2a8e/de__error_message_orders_grid.png)
+  > :exclamation: Screenshot -> ![de__error_message_orders_grid](uploads/35abbca43771acd173478790af4c2a8e/de__error_message_orders_grid.png)
 
 
 ### Log-Dateien prüfen
@@ -581,7 +584,7 @@ Stellen Sie in der **Modulkonfiguration** sicher, dass die DHL Geschäftskundend
 
 Die **Empfängeradresse** des Käufers kann im Abschnitt *Adressinformationen* der Bestellung bearbeitet werden. Durch Bearbeiten der Adresse wird ein Mechanismus ausgelöst, mit dem die Straßenadresse in separate Felder für Straßenname, Hausnummer und Adresszusatz aufgeteilt wird. Wenn dieser Mechanismus fehlschlägt oder nicht zum gewünschten Ergebnis führt, kann die geteilte Adresse manuell nachbearbeitet werden.
 
-> Screenshot -> ![de__address_edit](uploads/0f114519790decccf88065410ba0a9b9/de__address_edit.png)
+> :exclamation: Screenshot -> ![de__address_edit](uploads/0f114519790decccf88065410ba0a9b9/de__address_edit.png)
 
 Die Option _Nur leitkodierbare Versandaufträge erteilen_ (Print Only If Codeable) steuert, ob ein Versandetikett gebucht werden soll, obwohl Adressvalidierungsfehler auftreten. Wenn diese Option aktiviert ist, verhindert ein Validierungsfehler, dass das Etikett erstellt wird. Ist die Option deaktiviert, versucht der DHL-Webservice, kleinere Fehler in der Adresse zu korrigieren, sofern möglich.
 
