@@ -204,43 +204,8 @@ Verkäufe → Bestellungen → Anzeigen → Lieferungen → Anzeigen → Versand
 
 ### Erstellen eines internationalen Versandauftrags
 
-> :exclamation: **GLS Kontext** 
+> :exclamation: **GLS Kontext -> entfernt** 
 
-Die Erstellung einer internationalen Sendung ähnelt einer [nationalen Sendung](#erstellen-eines-nationalen-versandauftrags). Wenn eine Sendung Zollpapiere erfordert, erscheinen im Packaging-Popup zusätzliche Eingabefelder:
-* Zollwert
-* Tarifnummer (HS Code)
-* Ursprungsland
-* Exportbeschreibung (pro Artikel)
-* Zollwert des Pakets
-* Paketbeschreibung
-* Handelsklauseln
-* Inhaltskategorie
-* Beschreibung des Inhalts
-* Zusatzentgelte
-* Einlieferungsstelle
-* Genehmigungs-Nummer
-* Bescheinigungs-Nummer
-* Elektronische Export-Benachrichtigung (ja / nein)
-
-> :exclamation: Screenshot -> ![de__packaging_popup_customs](uploads/35751feafcc0fdec78a22b3345bfd003/de__packaging_popup_customs.png)
-
-Die zusätzlichen Angaben sind mit den Standardwerten aus Katalog (Produkt-Attribute) und Modulkonfiguration vorbefüllt:
-
-* Zollwert wird berechnet aus Artikelpreisen und Steuerkonfiguration
-* Exportbeschreibung, HS-Code und Ursprungsland können im Katalog verwaltet werden
-* Paketbeschreibung basiert auf den einzelnen Artikeln
-* Die übrigen Parameter können in der Modulkonfiguration eingestellt werden:
-
-```
-Katalog → Produkte → Bearbeiten → DHL Artikelbeschreibung
-Katalog → Produkte → Bearbeiten → DHL Zolltarifnummer (HS Code)
-Katalog → Produkte → Bearbeiten → Herstellungsland
-```
-
-```
-Stores → Konfiguration → Verkäufe → Versandmethoden → Allgemeine Konfiguration → Voreinstellungen für Lieferungen
-Stores → Konfiguration → Verkäufe → Versandmethoden → GLS Business Shipping → Voreinstellungen für Lieferungen
-```
 
 ### Zugriff auf Versandlabel
 
@@ -258,7 +223,7 @@ Verkäufe → Bestellungen → Ansehen → Lieferungen → Ansehen
 Zum Öffnen der Versandlabel mehrerer Lieferungen auf einmal:
 * gehen Sie in die Liste der Bestellungen oder der Lieferungen,
 * wählen Sie die gewünschten Bestellungen oder Lieferungen,
-* wählen Sie die Massenaktion _Paketaufkleber drucken_.
+* wählen Sie die _Massenverarbeitung -> Versandetiketten drucken_.
 
 ```
 Verkäufe → Lieferungen
@@ -274,49 +239,34 @@ Verkäufe → Bestellungen
 
 Beachten Sie bitte, dass hiermit nur die Versandlabel geöffnet werden können, die bereits im Shopsystem angelegt sind.
 
-### DHL-Zusatzservices anbieten (für Käufer)
 
-GLS Business Shipping bietet Paketempfängern zusätzliche Services an. Mit der Extension können Händler dem Käufer diese Dienste über die Modulkonfiguration anbieten:
+### Zubuchbare Services (für Käufer)
+
+GLS Business Shipping bietet Paketempfängern zubuchbare Services an. Mit der Extension können Händler dem Käufer diese Dienste über die Modulkonfiguration anbieten:
 
 ```
-Stores → Konfiguration → Verkäufe → Versandmethoden → DHL-Paket → Zusätzliche Versandservices im Checkout → Zusätzliche Dienstleistungen
+Stores → Konfiguration → Verkäufe → Versandmethoden → GLS Business Shipping → Versandoptionen für Käufer im Checkout
 ```
 
-Der Service _Paketankündigung_ überträgt die E-Mail-Adresse des Käufers an DHL, um Benachrichtigungen über den Lieferfortschritt zu ermöglichen. Mit den Services _Ablageort_ und _Nachbarschaftszustellung_ können Käufer einen alternativen Zustellort für ihre Lieferung angeben.
+Der Service _FlexDeliveryService_ überträgt die E-Mail-Adresse des Käufers an GLS. GLS informiert Ihre Empfänger über die voraussichtliche Zustellung und stellt eine Vielzahl an Zustelloptionen zur Verfügung.
 
-Mit dem Dienst _Liefertag_ können Käufer einen Tag für die Zustellung angeben. Dieser Service ist mit zusätzlichen Kosten verbunden, die zum Bestellbetrag des Käufers hinzugefügt werden können. Wenn zusätzliche Gebühren angegeben werden, werden diese als separate Position in der Bestellung angezeigt.
+Mit _DepositService_ können Käufer einen alternativen Zustellort für ihre Lieferung angeben. GLS stellt das Paket am vom Empfänger gewünschten Ort ab.
+
+Mit _Guaranteed24Service_ können Käufer die garantierte Zustellung am nächsten Werktag (außer samstags) – deutschlandweit ordern.
+
+Dieser zubuchbare Services erhöhen Ihres Zustellwahrscheinlichkeit oder sind ggf. mit zusätzlichen Kosten verbunden. Sie als Händler können die Nutzung dieser Services optionalen mit entsprechenden Preisanpassung (Auf- oder Abschläge) für Ihre Kunden belegen. Sofern genutzt, werden die Preisanpassung dem Bestellbetrag des Käufers hinzugefügt bzw. abgezogen, sowie als separate Position in der Bestellung angezeigt.
 
 > :exclamation: Screenshot -> ![de__service_surcharge](uploads/9a5b3710f6ff610696e39f0d10472f68/de__service_surcharge.png)
 
-Zusatzservices sind nur für Käufer im Checkout verfügbar. Sie können nicht bei Admin-Bestellungen gebucht werden. Beim Erstellen des Versandlabels kann die Auswahl des Käufers nur vollständig deaktiviert werden. Es ist nicht möglich, den ausgewählten Wert zu ändern (z.B. einen anderen Liefertag auszuwählen).
+Zubuchbare Services sind nur für Käufer im Checkout verfügbar. Sie können nicht bei Admin-Bestellungen gebucht werden. Beim Erstellen des Versandlabels kann die Auswahl eines Käufers ggf. überregelt werden. (z.B. zur Auflösung von Konflikten bei Versandverzug)
 
-### Lieferungen an DHL-Abholorte (für Käufer)
-
-Mit der Extension können Käufer einen Abholort für die Zustellung auswählen. Im Checkout ermöglicht eine interaktive Karte die Suche nach Orten, an die das Paket anstelle der regulären Lieferadresse geliefert werden soll.
-
-> :exclamation: Screenshot -> ![de__parcel_station_search](uploads/acc2492bc3891075256ff46af67c4dff/de__parcel_station_search.png)
-
-Konfigurieren Sie dazu ein [MapBox-API-Token](https://account.mapbox.com/access-tokens) für OpenStreetMap und aktivieren Sie den Dienst in der Modulkonfiguration:
-
-```
-Stores → Konfiguration → Verkäufe → Versandmethoden → Allgemeine Konfiguration → Einstellungen für Abholort-Suche → MapBox-API-Token
-Stores → Konfiguration → Verkäufe → Versandmethoden → DHL-Paket → Zusätzliche Versandservices im Checkout → Zusätzliche Dienstleistungen → Lieferung an Paketstation anbieten
-```
-
-GLS Business Shipping unterstützt zwei Arten von Abholorten für die Erstellung von Versandlabeln: *DHL Packstation* und *DHL Postfiliale*. Der Typ *Paketshop* wird nicht unterstützt und ist daher auf der Karte nicht verfügbar.
-
-Verbraucher müssen eine *Post-Nummer* angeben, wenn *Packstation*-Lieferung ausgewählt ist. Für *Postfiliale*-Lieferungen ist eine E-Mail-Adresse ausreichend.
 
 ### Buchen weiterer Services (für Händler)
 
-Neben den Zusatzservices für Käufer (verfügbar im Checkout) ermöglich die DHL-Extension die [Buchung weiterer Services](https://www.dhl.de/de/geschaeftskunden/paket/leistungen-und-services/services/service-loesungen.html) für Händler:
+Neben den Zusatzservices für Käufer (verfügbar im Checkout) ermöglich die GLS Business Shipping Extension einige [Zubuchbare Services](https://www.gls-pakete.de/geschaeftlich-versenden/versand-national) für Händler:
 
-* Adress-Validierung (Leitkodierung)
-* Alterssichtprüfung
-* Beilege-Retoure
-* Zusatzversicherung
-* Sperrgut
-* Filialrouting
+* _LetterboxService_ -  GLS stellt auf Wunsch ohne Empfänger-Unterschrift direkt in den Briefkasten zu.
+* beigelegtes _GLS-Retourenlabel_ - Retoureschein ins Paket legen
 
 Beim Erstellen eines Versandlabels über das Packaging-Popup können Händler die gewünschten Services wählen:
 
