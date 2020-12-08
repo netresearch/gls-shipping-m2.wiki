@@ -1,3 +1,15 @@
+# Vorbemerkung
+
+Bitte beachten Sie, dass in der Dokumentation in deutscher Sprache die benannten Magento Standard Bezeichnungen (z.B. Pfadangaben) je nach dem von Ihnen verwendeten deutschen Sprachpaket leicht abweichen können.
+
+```
+Stores → Konfiguration → **Verkäufe** → Versandmethoden
+```
+
+```
+Stores → Konfiguration → **Umsatz** → Versandmethoden
+```
+
 # GLS Business Shipping für Magento 2
 
 Die Extension GLS Business Shipping für Magento 2 bietet ihnen verschiedene Versandarten im Bestellprozess an. Die anschließende Bestellabwicklung mit GLS-Paketscheindruck kann direkt aus Magento heraus erfolgen. Bitte beachte, GLS Shipping ist ein Plugin für Kunden der **GLS Germany GmbH & Co. OHG**.
