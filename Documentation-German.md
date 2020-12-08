@@ -149,7 +149,7 @@ Zahlarten, die hier mit Nachnahme verknüpft wurden, werden im Checkout automati
 
 ### Erstellen eines nationalen Versandauftrags
 
-Sofern die [Konfiguration der Extension](#checkout-mit-dhl-paket) vollständig ist, können Bestellungen mit der DHL Versandart angelegt werden.
+Sofern die [Konfiguration der Extension](#checkout-mit-gls-business-shipping) vollständig ist, können Bestellungen mit der Versandart GLS Business Shipping angelegt werden.
 
 > :exclamation: Screenshot -> ![de__orders_grid](uploads/6d6d434505dd1b72564ad2cb2d14c819/de__orders_grid.png)
 
@@ -169,13 +169,13 @@ Wenn Sie auf die Schaltfläche _Lieferschein erstellen…_ (Submit shipment) kli
 
 > Beachten Sie, dass die Zuordnung von Artikeln zu verschiedenen Paketen zu mehreren Versandlabeln ohne Bezug zueinander führt. Sogenannte *Multi-Colli*-Sendungen werden derzeit nicht von GLS Business Shipping unterstützt.
 
-Das DHL Packaging-Popup ist mit Standardwerten aus dem Katalog (Produktattribute) und der Store-Konfiguration vorbelegt. Wenn alles richtig eingestellt ist, ist das Versandetikett nur einen Klick entfernt: Überprüfen Sie die Paket-Einstellungen und klicken Sie auf die Schaltfläche "Versandetikett erstellen".
+Das Packaging-Popup ist mit Standardwerten aus dem Katalog (Produktattribute z.B. Gewicht) und der Store-Konfiguration vorbelegt. Wenn alles richtig eingestellt ist, ist das Versandetikett nur einen Klick entfernt: Überprüfen Sie die Paket-Einstellungen und klicken Sie auf die Schaltfläche "Versandetikett erstellen".
 
 Für nationale Sendungen sind die wichtigsten Parameter:
 * Artikelgewicht
 * Versandprodukt
 * Verpackungsgewicht (Tara)
-* Verpackungsmaße (optional)
+* :exclamation: **streichen** Verpackungsmaße (optional)
 
 Das Artikelgewicht kann (und sollte) im Produktkatalog verwaltet werden:
 
@@ -190,8 +190,7 @@ Stores → Konfiguration → Verkäufe → Versandmethoden → Allgemeine Konfig
 ```
 
 Für nationale Sendungen stehen folgende Versandprodukte zur Verfügung:
-* Paket National für Sendungen bis 31,5 kg
-* Warenpost National (Merchandise Shipment) für kleinere/leichtere Sendungen
+* :exclamation: **GLS Kontext** BusinessParcel für Sendungen bis 40 kg | Breite: max. 80 cm | Höhe: max. 60 cm | Länge: max. 200 cm | Gurtmaß: max. 300 cm (Umfang des Paketes zzgl. längste Seite)
 
 Verpackungsgewicht und -abmessungen können in der Modulkonfiguration eingestellt werden:
 
