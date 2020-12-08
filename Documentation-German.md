@@ -92,7 +92,7 @@ GLS Business Shipping bietet die Zustellung von Paketsendungen per Nachnahme (Ca
 
 #### Bankkonto einrichten
 
-> Kontext bei GLS ???
+> `` `#F00` ``Kontext bei GLS ???
 
 Gehen Sie im DHL Geschäftskundenportal in den Abschnitt:
 
