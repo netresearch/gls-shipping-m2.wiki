@@ -2,12 +2,14 @@
 
 Bitte beachten Sie, dass in der Dokumentation in deutscher Sprache die benannten Magento Standard Bezeichnungen (z.B. Pfadangaben) je nach dem von Ihnen verwendeten deutschen Sprachpaket leicht abweichen können.
 
+Exemplarisch:
+
 ```
-Stores → Konfiguration → **Verkäufe** → Versandmethoden
+Stores → Konfiguration → Verkäufe → Versandmethoden
 ```
 
 ```
-Stores → Konfiguration → **Umsatz** → Versandmethoden
+Stores → Konfiguration → Umsatz → Versandmethoden
 ```
 
 # GLS Business Shipping für Magento 2
