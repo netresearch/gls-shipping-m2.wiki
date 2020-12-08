@@ -117,10 +117,10 @@ Stores → Konfiguration → Verkäufe → Versandmethoden → GLS Business Ship
 
 #### Zahlarten zuweisen
 
-In der Modulkonfiguration müssen die gewünschten Zahlungsarten mit Nachnahmezahlungen verknüpft sein. Wenn der Kunde eine Bestellung mit einer dieser Zahlarten aufgibt, ist auf dem Versandetikett ein Nachnahme-Indikator (schwarzes Dreieck) zu sehen, und der Paketbote holt die Zahlung beim Empfänger ab.
+In der Standardkonfiguration von Magento müssen Zahlungsarten eindeutig als Nachnahmezahlungen definiert sein. Wenn der Kunde eine Bestellung mit einer dieser Zahlarten aufgibt, ist auf dem Versandetikett ein Nachnahme-Indikator (:exclamation: **GLS Kontext**) zu sehen, und der Paketbote holt die Zahlung beim Empfänger ab.
 
 ```
-Stores → Konfiguration → Verkäufe → Versandmethoden → Allgemeine Konfiguration → Allgemeine Einstellungen → Nachnahmezahlungsmethoden
+Stores → Konfiguration → Verkäufe → Versandeinstellungen → Sendungsverarbeitung → Nachnahmezahlungsmethoden
 ```
 
 Wählen Sie die Zahlart(en) für Nachnahmezahlungen aus.
