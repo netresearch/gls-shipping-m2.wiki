@@ -399,7 +399,7 @@ Wenn die Stornierung der Trackingnummern über Webservice nicht fehlgeschlagen i
 Beachten Sie, dass in seltenen Fällen einer teilweisen Stornierung (d.h. einige der Trackingnummern konnten storniert werden, andere jedoch nicht) die Label dennoch aus dem System gelöscht werden.
 
 ### Überblick über den Label-Status von Bestellungen
-Der Magento-Bestellstatus gibt nicht an, ob für eine Bestellung ein *Versandlabel* erstellt wurde oder nicht. Dafür fügt die Extension der Bestellliste eine separate Spalte *DHL Label Status* hinzu. Die möglichen Einträge sind:
+Der Magento-Bestellstatus gibt nicht an, ob für eine Bestellung ein *Versandlabel* erstellt wurde oder nicht. Dafür fügt die Extension der Bestellliste eine separate Spalte *Label Status* hinzu. Die möglichen Einträge sind:
 
 * *Ausstehend*: Versandlabel wurden storniert oder noch nicht erstellt.
 * *Teilweise*: Versandlabel wurden für einige der bestellten Artikel erstellt.
@@ -414,50 +414,8 @@ Um nach bestimmten Zuständen zu suchen kann die Filterfunktion genutzt werden:
 
 > :exclamation: Screenshot -> ![de__orders_grid_label_status_filter](uploads/7707112e2f4980fdbf01522e683422fb/de__orders_grid_label_status_filter.png)
 
-> Beachten Sie, dass evtl. zwei Spalten mit DHL Label Status zu sehen sind, wenn zusätzlich noch [DHL Versenden für Magento 2 (Vorgängermodul)](https://github.com/netresearch/dhl-module-shipping-m2) installiert ist.
+> Beachten Sie, dass evtl. zwei Spalten mit Label Status zu sehen sind, wenn zusätzlich noch [DHL Versenden für Magento 2 (Vorgängermodul)](https://github.com/netresearch/dhl-module-shipping-m2) installiert ist.
 
-### Export von Versandinformationen
-
-Die Extension sammelt verschiedene Daten für die Versanderfüllung, die nicht Teil des Standard-Magento-Datenschemas sind:
-
-* Paket-Parameter: Paket-Voreinstellungen, Zollinformationen
-* Artikel-Parameter: zusätzliche Produktattribute, Zollinformationen
-* Service-Parameter: DHL Zusatzservices incl. Mehrkosten
-
-Diese Daten werden von verschiedenen Quellen während des Bestell- und Verarbeitungsprozesses gesammelt:
-
-* Nutzereingaben Checkout
-* Katalogdaten
-* Eingaben im Admin-Panel
-* Modulkonfiguration
-
-Damit Dritt-Systeme in der Lage sind, Lieferungen zu verarbeiten, erweitert die Extension das Schema von Magento-Bestellungen.
-
-Über einen REST API Aufruf von `{{baseUrl}}/V1/orders/:id` können die notwendigen Zusatzinformationen zur Versandverarbeitung aus folgenden Feldern gelesen werden:
-
-* `extension_attributes.shipping_assignments.shipping.`
-    * `address.extension_attributes.`
-        * `dhlgw_street_name`: Straßenname (ohne Hausnummer)
-        * `dhlgw_street_number`: Hausnummer
-        * `dhlgw_street_supplement`: Zusatzangaben zur Straßenadresse
-    * `total.extension_attributes.`
-        * `dhlgw_additional_fee`: Netto-Serviceaufschlag in Währung des Shops
-        * `dhlgw_additional_fee_incl_tax`: Brutto-Serviceaufschlag in Währung des Shops
-        * `base_dhlgw_additional_fee`: Netto-Serviceaufschlag in Basiswährung
-        * `base_dhlgw_additional_fee_incl_tax`: Brutto-Serviceaufschlag in Basiswährung
-    * `extension_attributes.`
-        * `dhlgw_shipping_options.package`: Paket-Parameter, z.B. Gewicht, Maße, DHL-Versandprodukt
-        * `dhlgw_shipping_options.services`: Weitere Services, z.B. Nachnahme, Zusatzversicherung
-* `extension_attributes.shipping_assignments.items[].`
-    * `extension_attributes.`
-        * `dhlgw_country_of_manufacture`: Herstellungsland des Artikels
-        * `dhlgw_dg_category`: Gefahrgut-Kategorie des Artikels
-        * `dhlgw_tariff_number`: Zolltarifnummer (HS-Code) des Artikels
-        * `dhlgw_export_description`: Zollbeschreibung des Artikels
-* `extension_attributes.item_applied_taxes[type=dhlgw_fee].applied_taxes[].`
-    * `percent`: Steuer-Prozentsatz auf Serviceaufschlag
-    * `amount`: Steuerbetrag für Serviceaufschlag in Währung des Shops
-    * `base_amount`: Steuerbetrag für Serviceaufschlag in Basiswährung
 
 ### Nutzung von Retouren
 
@@ -517,7 +475,9 @@ Wenn der native RMA-Prozess hingegen aktiviert ist, muss der Käufer die Retoure
 
 ## Datenschutz
 
-Die DHL Shipping-Erweiterung sendet Kundendaten zur Ausführung des Versands an die DHL-Webservices:
+> :exclamation: **GLS Kontext**
+
+GLS Business Shipping sendet Kundendaten zur Ausführung des Versands an die Webservices der GLS WebAPI:
 
 * Um verfügbare Zusatzservices im Checkout zu ermitteln, wird die **Postleitzahl** des Käufers an die DHL Parcel Management API gesendet.
 * Um ein Versandlabel zu erstellen, wird die **Empfängeradresse** des Käufers an die DHL Business Customer Shipping API gesendet.
@@ -538,7 +498,7 @@ Wenn die Protokollierung (Logging) aktiviert wurde, können die DHL-Logdateien i
 
 ## Fehlerbehebung
 
-Die Spalte *DHL Label Status* in der Bestellliste zeigt an, wenn eine Labelerstellung fehlgeschlagen ist. In diesem Abschnitt werden verschiedene Möglichkeiten zum Aufspüren und Beheben von Fehlerursachen beschrieben. Falls Sie Fragen haben, die in diesem Abschnitt nicht beantwortet wurden, schauen Sie bitte in das [Support Portal (FAQ)](http://dhl.support.netresearch.de/).
+Die Spalte *Label Status* in der Bestellliste zeigt an, wenn eine Labelerstellung fehlgeschlagen ist. In diesem Abschnitt werden verschiedene Möglichkeiten zum Aufspüren und Beheben von Fehlerursachen beschrieben. Falls Sie Fragen haben, die in diesem Abschnitt nicht beantwortet wurden, schauen Sie bitte in das [Support Portal (FAQ)](http://dhl.support.netresearch.de/).
 
 ### Webservice-Antworten prüfen
 
