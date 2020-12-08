@@ -184,7 +184,7 @@ Für nationale Sendungen stehen folgende Versandprodukte zur Verfügung:
 
 > :exclamation: **GLS Kontext**
 
-**BusinessParcel** für Sendungen bis 40 kg
+[**BusinessParcel**](https://www.gls-pakete.de/geschaeftlich-versenden/versand-national) für Sendungen bis 40 kg
 * Breite: max. 80 cm | Höhe: max. 60 cm | Länge: max. 200 cm | Gurtmaß: max. 300 cm (Umfang des Paketes zzgl. längste Seite)
 
 Verpackungsgewicht und -abmessungen können in der Modulkonfiguration eingestellt werden:
