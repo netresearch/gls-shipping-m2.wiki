@@ -87,8 +87,6 @@ Tragen Sie einen Namen ein, der dem Käufer im Checkout angezeigt werden soll. S
 > :exclamation: Screenshot -> ![de__flatrate_settings](uploads/1fb03d3039d62a3fa47deae1dbcf51cf/de__flatrate_settings.png)
 
 
-> :exclamation: :mag_right: **Aktueller Stand Review**
-
 #### Modulkonfiguration
 
 Navigieren Sie in die Konfiguration der Versandart _GLS Business Shipping_:
@@ -122,7 +120,7 @@ Versenden → Administration → Nachnahmeeinstellungen
 Um eingehende Zahlungen den Bestellungen zuordnen zu können, kann in der Modulkonfiguration der *Verwendungszweck* (mit Platzhaltern) eingegeben werden. Diese Informationen erscheinen auf dem Kontoauszug.
 
 ```
-Stores → Konfiguration → Verkäufe → Versandmethoden → GLS Business Shipping → Voreinstellungen für Lieferungen → Verwendungszweck Nachnahmezahlung
+Stores → Konfiguration → Verkäufe → Versandeinstellungen → Sendungsverarbeitung → Verwendungszweck Nachnahmezahlung
 ```
 
 > :exclamation: Screenshot -> ![de__cod_reason_for_payment](uploads/766e52969ca9e5df525c39a0e96e70b4/de__cod_reason_for_payment.png)
@@ -175,7 +173,6 @@ Für nationale Sendungen sind die wichtigsten Parameter:
 * Artikelgewicht
 * Versandprodukt
 * Verpackungsgewicht (Tara)
-* :exclamation: **streichen** Verpackungsmaße (optional)
 
 Das Artikelgewicht kann (und sollte) im Produktkatalog verwaltet werden:
 
@@ -183,31 +180,31 @@ Das Artikelgewicht kann (und sollte) im Produktkatalog verwaltet werden:
 Katalog → Produkte → Bearbeiten → Gewicht
 ```
 
-Der Standardwert für das Versandprodukt kann in der Modulkonfiguration eingestellt werden:
-
-```
-Stores → Konfiguration → Verkäufe → Versandmethoden → Allgemeine Konfiguration → Voreinstellungen für Lieferungen → Versandprodukte
-```
-
 Für nationale Sendungen stehen folgende Versandprodukte zur Verfügung:
-:exclamation: **GLS Kontext**
+
+> :exclamation: **GLS Kontext**
+
 **BusinessParcel** für Sendungen bis 40 kg
 * Breite: max. 80 cm | Höhe: max. 60 cm | Länge: max. 200 cm | Gurtmaß: max. 300 cm (Umfang des Paketes zzgl. längste Seite)
 
 Verpackungsgewicht und -abmessungen können in der Modulkonfiguration eingestellt werden:
 
 ```
-Stores → Konfiguration → Verkäufe → Versandmethoden → Allgemeine Konfiguration → Allgemeine Einstellungen → Meine Pakete
+Stores → Konfiguration → Verkäufe → Versandeinstellungen → Sendungsverarbeitung → Pakete
 ```
 
-> Wenn bereits eine Sendung (Lieferung) ohne Buchung eines DHL-Versandetiketts erstellt wurde, können Sie das DHL Packaging-Popup auch nachträglich über die Seite mit den Sendungsdetails aufrufen:
+> Wenn bereits eine Sendung (Lieferung) ohne Buchung eines GLS Versandetiketts erstellt wurde, können Sie das Packaging-Popup auch nachträglich über die Seite mit den Sendungsdetails aufrufen:
 
 ```
 Verkäufe → Lieferungen → Anzeigen → Versand und Tracking Information → Versandetikett erstellen...
 Verkäufe → Bestellungen → Anzeigen → Lieferungen → Anzeigen → Versand und Tracking Information → Versandetikett erstellen...
 ```
 
-### Erstellen eines internationalen Versandauftrags mit Zollpapieren
+> :exclamation: :mag_right: **Aktueller Stand Review**
+
+### Erstellen eines internationalen Versandauftrags
+
+> :exclamation: **GLS Kontext** 
 
 Die Erstellung einer internationalen Sendung ähnelt einer [nationalen Sendung](#erstellen-eines-nationalen-versandauftrags). Wenn eine Sendung Zollpapiere erfordert, erscheinen im Packaging-Popup zusätzliche Eingabefelder:
 * Zollwert
