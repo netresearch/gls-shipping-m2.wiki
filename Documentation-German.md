@@ -200,7 +200,6 @@ Verkäufe → Lieferungen → Anzeigen → Versand und Tracking Information → 
 Verkäufe → Bestellungen → Anzeigen → Lieferungen → Anzeigen → Versand und Tracking Information → Versandetikett erstellen...
 ```
 
-> :exclamation: :mag_right: **Aktueller Stand Review**
 
 ### Erstellen eines internationalen Versandauftrags
 
@@ -248,11 +247,9 @@ GLS Business Shipping bietet Paketempfängern zubuchbare Services an. Mit der Ex
 Stores → Konfiguration → Verkäufe → Versandmethoden → GLS Business Shipping → Versandoptionen für Käufer im Checkout
 ```
 
-Der Service _FlexDeliveryService_ überträgt die E-Mail-Adresse des Käufers an GLS. GLS informiert Ihre Empfänger über die voraussichtliche Zustellung und stellt eine Vielzahl an Zustelloptionen zur Verfügung.
-
-Mit _DepositService_ können Käufer einen alternativen Zustellort für ihre Lieferung angeben. GLS stellt das Paket am vom Empfänger gewünschten Ort ab.
-
-Mit _Guaranteed24Service_ können Käufer die garantierte Zustellung am nächsten Werktag (außer samstags) – deutschlandweit ordern.
+* Der Service _FlexDeliveryService_ überträgt die E-Mail-Adresse des Käufers an GLS. GLS informiert Ihre Empfänger über die voraussichtliche Zustellung und stellt eine Vielzahl an Zustelloptionen zur Verfügung.
+* Mit _DepositService_ können Käufer einen alternativen Zustellort für ihre Lieferung angeben. GLS stellt das Paket am vom Empfänger gewünschten Ort ab.
+* Mit _Guaranteed24Service_ können Käufer die garantierte Zustellung am nächsten Werktag (außer samstags) – deutschlandweit ordern.
 
 Dieser zubuchbare Services erhöhen Ihres Zustellwahrscheinlichkeit oder sind ggf. mit zusätzlichen Kosten verbunden. Sie als Händler können die Nutzung dieser Services optionalen mit entsprechenden Preisanpassung (Auf- oder Abschläge) für Ihre Kunden belegen. Sofern genutzt, werden die Preisanpassung dem Bestellbetrag des Käufers hinzugefügt bzw. abgezogen, sowie als separate Position in der Bestellung angezeigt.
 
@@ -265,8 +262,8 @@ Zubuchbare Services sind nur für Käufer im Checkout verfügbar. Sie können ni
 
 Neben den Zusatzservices für Käufer (verfügbar im Checkout) ermöglich die GLS Business Shipping Extension einige [Zubuchbare Services](https://www.gls-pakete.de/geschaeftlich-versenden/versand-national) für Händler:
 
-* _LetterboxService_ -  GLS stellt auf Wunsch ohne Empfänger-Unterschrift direkt in den Briefkasten zu.
-* beigelegtes _GLS-Retourenlabel_ - Retoureschein ins Paket legen
+* Mit _LetterboxService_ stellt GLS auf Wunsch ohne Empfänger-Unterschrift direkt in den Briefkasten zu.
+* Mit dem _beigelegtem GLS-Retourenlabel_ erstellen Sie den Retoureschein direkt mit der Labelerstellung und können diesen direkt ins Paket legen. Für den Retourenprozess kann der Empfänger sein Paket beliebig in einem der über 5.500 GLS PaketShops abgeben.
 
 Beim Erstellen eines Versandlabels über das Packaging-Popup können Händler die gewünschten Services wählen:
 
@@ -275,17 +272,11 @@ Beim Erstellen eines Versandlabels über das Packaging-Popup können Händler di
 Um die wiederholte Service-Auswahl zu vereinfachen können Standardeinstellungen in der Modulkonfiguration gesetzt werden:
 
 ```
-Stores → Konfiguration → Verkäufe → Versandmethoden → GLS Business Shipping → Voreinstellungen für Lieferungen → Nur leitkodierbare Versandaufträge erstellen
-Stores → Konfiguration → Verkäufe → Versandmethoden → GLS Business Shipping → Voreinstellungen für Lieferungen → Zusätzliche Dienstleistungen
+Stores → Konfiguration → Verkäufe → Versandmethoden → GLS Business Shipping → Standardeinstellungen für die Paketscheinerstellung → LetterboxService nutzen
+Stores → Konfiguration → Verkäufe → Versandmethoden → GLS Business Shipping → Standardeinstellungen für die Paketscheinerstellung → Retoureschein ins Paket legen
 ```
 
-### DHL-Zusatzservices in Bestellbestätigungs- und Versandbestätigungsemail
-
-Möchten Sie die vom Kunden in Checkout gewählten Zusatzservices in Bestätigungsemails aufführen, geben Sie Folgendes in Ihren E-Mail Templates an der gewünschten Stelle an:
-
-```
-{{layout handle="sales_email_dhl_shipping_services" order_id=$order.entity_id area="frontend"}}
-```
+> :exclamation: :mag_right: **Aktueller Stand Review**
 
 ### Sendungsverfolgung (Tracking)
 
