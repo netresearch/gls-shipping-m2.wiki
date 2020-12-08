@@ -20,6 +20,8 @@ Stores → Konfiguration → Umsatz → Versandmethoden
 
 ## Installation
 
+> :exclamation: **GLS Kontext**
+
 Die Extension GLS Business Shipping für Magento 2 besteht aus ... . Als Integrator erhalten Sie das [Composer-Package](...) `...` vom [Magento Marketplace](https://marketplace.magento.com/gls-shipping-m2.html). Fahren Sie mit der [Installation über den Magento Extension Manager](https://docs.magento.com/marketplace/user_guide/buyers/install-extension.html) fort oder nutzen Sie die [Befehlszeilen-Installationsprozedur](https://devdocs.magento.com/extensions/install/).
 
 
@@ -35,10 +37,10 @@ Sie sind noch kein GLS-Geschäftskunde und möchten ein individuelles Angebot er
 * +49 (0) 6677 / 646 38 6000 (Mo.–Fr. 8:00 – 17:00 Uhr)
 
 Die folgenden Angaben sind zur Konfiguration der Extension erforderlich:
-* GLS WebAPI User
-* Passwort
-* Kunden-ID
-* Kontakt-ID
+* **GLS WebAPI User**
+* **Passwort**
+* **Kunden-ID**
+* **Kontakt-ID**
 
 > :exclamation: Screenshot -> ![de__account_settings](uploads/828834a62423715425a8ca765f37e311/de__account_settings.png)
 
