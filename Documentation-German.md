@@ -28,7 +28,7 @@ Die folgenden Angaben sind zur Konfiguration der Extension erforderlich:
 * Kunden-ID
 * Kontakt-ID
 
-Screenshot -> ![de__account_settings](uploads/828834a62423715425a8ca765f37e311/de__account_settings.png)
+> Screenshot -> ![de__account_settings](uploads/828834a62423715425a8ca765f37e311/de__account_settings.png)
 
 ## Szenarien
 
@@ -70,4 +70,4 @@ Die Versandkosten richten sich nach Ihrem individuellen Vertrag. Konfigurieren S
 
 Tragen Sie einen Namen ein, der dem Käufer im Checkout angezeigt werden soll. Stellen Sie sicher, dass die Versandart (in diesem Beispiel _Flat Rate_) **nicht aktiviert** ist.
 
-Screenshot -> ![de__flatrate_settings](uploads/1fb03d3039d62a3fa47deae1dbcf51cf/de__flatrate_settings.png)
+> Screenshot -> ![de__flatrate_settings](uploads/1fb03d3039d62a3fa47deae1dbcf51cf/de__flatrate_settings.png)
