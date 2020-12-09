@@ -1,6 +1,6 @@
-# GLS Business Shipping für Magento 2
+# GLS Shipping (Official) für Magento 2
 
-Die Extension GLS Business Shipping für Magento 2 bietet ihnen verschiedene Versandarten im Bestellprozess an. Die anschließende Bestellabwicklung mit GLS-Paketscheindruck kann direkt aus Magento heraus erfolgen. Bitte beachte, GLS Shipping ist ein Plugin für Kunden der **GLS Germany GmbH & Co. OHG**.
+Die Extension GLS Shipping (Official) für Magento 2 bietet ihnen verschiedene Versandarten im Bestellprozess an. Die anschließende Bestellabwicklung mit GLS-Paketscheindruck kann direkt aus Magento heraus erfolgen. Bitte beachte, GLS Shipping ist ein Plugin für Kunden der **GLS Germany GmbH & Co. OHG**.
 
 ## Inhalt
 
@@ -22,7 +22,7 @@ Stores → Konfiguration → Umsatz → Versandmethoden
 
 > :exclamation: **GLS Kontext**
 
-Die Extension GLS Business Shipping für Magento 2 besteht aus ... . Als Integrator erhalten Sie das [Composer-Package](...) `...` vom [Magento Marketplace](https://marketplace.magento.com/gls-shipping-m2.html). Fahren Sie mit der [Installation über den Magento Extension Manager](https://docs.magento.com/marketplace/user_guide/buyers/install-extension.html) fort oder nutzen Sie die [Befehlszeilen-Installationsprozedur](https://devdocs.magento.com/extensions/install/).
+Die Extension GLS Shipping (Official) für Magento 2 besteht aus ... . Als Integrator erhalten Sie das [Composer-Package](...) `...` vom [Magento Marketplace](https://marketplace.magento.com/gls-shipping-m2.html). Fahren Sie mit der [Installation über den Magento Extension Manager](https://docs.magento.com/marketplace/user_guide/buyers/install-extension.html) fort oder nutzen Sie die [Befehlszeilen-Installationsprozedur](https://devdocs.magento.com/extensions/install/).
 
 
 ## Anforderungen für Produktivbetrieb
@@ -48,7 +48,7 @@ Die folgenden Angaben sind zur Konfiguration der Extension erforderlich:
 
 Im folgenden Abschnitt werden allgemeine Anwendungsfälle für die Versandabwicklung beschrieben. Die einzelnen Kapitel erläutern die Anforderungen und Abläufe.
 
-### Checkout mit GLS Business Shipping
+### Checkout mit GLS Shipping
 
 #### Store-Konfiguration
 
@@ -72,7 +72,7 @@ Beachten Sie, dass alle Adressen gültig sein müssen. Daten wie "Beispielstr. 1
 
 #### Konfiguration der Versandkosten
 
-Um GLS Business Shipping für Kunden anbieten zu können, muss mindestens eine Versandmethode konfiguriert und mit der Extension verknüpft sein. Navigieren Sie zum Konfigurieren einer Versandart zum Abschnitt _Versandarten_. Im folgenden Beispiel wird die integrierte Versandmethode _Flat Rate (Festpreis)_ verwendet.
+Um GLS Shipping für Kunden anbieten zu können, muss mindestens eine Versandmethode konfiguriert und mit der Extension verknüpft sein. Navigieren Sie zum Konfigurieren einer Versandart zum Abschnitt _Versandarten_. Im folgenden Beispiel wird die integrierte Versandmethode _Flat Rate (Festpreis)_ verwendet.
 
 Gehen Sie in die Konfiguration der Versandart _Flat Rate_:
 
@@ -89,10 +89,10 @@ Tragen Sie einen Namen ein, der dem Käufer im Checkout angezeigt werden soll. S
 
 #### Modulkonfiguration
 
-Navigieren Sie in die Konfiguration der Versandart _GLS Business Shipping_:
+Navigieren Sie in die Konfiguration der Versandart _GLS Shipping_:
 
 ```
-Stores → Konfiguration → Verkäufe → Versandmethoden → GLS Business Shipping
+Stores → Konfiguration → Verkäufe → Versandmethoden → GLS Shipping
 ```
 
 Aktivieren Sie im Abschnitt _Allgemeine Einstellungen_ die Versandart mit der Checkbox _GLS als Versandart im Checkout anbieten_. Beachten Sie, dass dies nur die Verfügbarkeit der Versandart im Checkout steuert. Funktionen, die nach der Auftragserteilung erfolgen (z.B. Versandabwicklung, Sendungsverfolgung/Tracking), sind unabhängig von dieser Einstellung verfügbar.
@@ -103,7 +103,7 @@ Wählen Sie im Abschnitt _Checkout-Darstellung_ die Offline-Versandart aus, die 
 
 ### Nutzung von Nachnahme (Cash on Delivery, CoD)
 
-GLS Business Shipping bietet die Zustellung von Paketsendungen per Nachnahme (Cash on Delivery) an. Der eingezogene Betrag wird auf das im GLS Buisness Customer Portal hinterlegte Standard-Bankkonto überwiesen.
+GLS Shipping bietet die Zustellung von Paketsendungen per Nachnahme (Cash on Delivery) an. Der eingezogene Betrag wird auf das im GLS Buisness Customer Portal hinterlegte Standard-Bankkonto überwiesen.
 
 #### Bankkonto einrichten
 
@@ -125,7 +125,7 @@ Stores → Konfiguration → Verkäufe → Versandeinstellungen → Sendungsvera
 
 > :exclamation: Screenshot -> ![de__cod_reason_for_payment](uploads/766e52969ca9e5df525c39a0e96e70b4/de__cod_reason_for_payment.png)
 
-> Beachten Sie, dass der GLS Business Shipping Webservice hier maximal 70 Zeichen akzeptiert. Konfigurieren Sie die Platzhalter so, dass die Gesamtlänge diese Grenze nicht überschreitet. Anderenfalls werden Teile des Verwendungszwecks abgeschnitten.
+> Beachten Sie, dass der GLS Shipping Webservice hier maximal 70 Zeichen akzeptiert. Konfigurieren Sie die Platzhalter so, dass die Gesamtlänge diese Grenze nicht überschreitet. Anderenfalls werden Teile des Verwendungszwecks abgeschnitten.
 
 #### Zahlarten zuweisen
 
@@ -147,7 +147,7 @@ Zahlarten, die hier mit Nachnahme verknüpft wurden, werden im Checkout automati
 
 ### Erstellen eines nationalen Versandauftrags
 
-Sofern die [Konfiguration der Extension](#checkout-mit-gls-business-shipping) vollständig ist, können Bestellungen mit der Versandart GLS Business Shipping angelegt werden.
+Sofern die [Konfiguration der Extension](#checkout-mit-gls-business-shipping) vollständig ist, können Bestellungen mit der Versandart GLS Shipping angelegt werden.
 
 > :exclamation: Screenshot -> ![de__orders_grid](uploads/6d6d434505dd1b72564ad2cb2d14c819/de__orders_grid.png)
 
@@ -165,7 +165,7 @@ Wenn Sie auf die Schaltfläche _Lieferschein erstellen…_ (Submit shipment) kli
 
 > :exclamation: Screenshot -> ![de__packaging_popup_domestic](uploads/ad8d97b2774e028c9bfe18a4fb12cf4b/de__packaging_popup_domestic.png)
 
-> Beachten Sie, dass die Zuordnung von Artikeln zu verschiedenen Paketen zu mehreren Versandlabeln ohne Bezug zueinander führt. Sogenannte *Multi-Colli*-Sendungen werden derzeit nicht von GLS Business Shipping unterstützt.
+> Beachten Sie, dass die Zuordnung von Artikeln zu verschiedenen Paketen zu mehreren Versandlabeln ohne Bezug zueinander führt. Sogenannte *Multi-Colli*-Sendungen werden derzeit nicht von GLS Shipping unterstützt.
 
 Das Packaging-Popup ist mit Standardwerten aus dem Katalog (Produktattribute z.B. Gewicht) und der Store-Konfiguration vorbelegt. Wenn alles richtig eingestellt ist, ist das Versandetikett nur einen Klick entfernt: Überprüfen Sie die Paket-Einstellungen und klicken Sie auf die Schaltfläche "Versandetikett erstellen".
 
@@ -241,10 +241,10 @@ Beachten Sie bitte, dass hiermit nur die Versandlabel geöffnet werden können, 
 
 ### Zubuchbare Services (für Käufer)
 
-GLS Business Shipping bietet Paketempfängern zubuchbare Services an. Mit der Extension können Händler dem Käufer diese Dienste über die Modulkonfiguration anbieten:
+GLS Shipping bietet Paketempfängern zubuchbare Services an. Mit der Extension können Händler dem Käufer diese Dienste über die Modulkonfiguration anbieten:
 
 ```
-Stores → Konfiguration → Verkäufe → Versandmethoden → GLS Business Shipping → Versandoptionen für Käufer im Checkout
+Stores → Konfiguration → Verkäufe → Versandmethoden → GLS Shipping → Versandoptionen für Käufer im Checkout
 ```
 
 * Der Service _FlexDeliveryService_ überträgt die E-Mail-Adresse des Käufers an GLS. GLS informiert Ihre Empfänger über die voraussichtliche Zustellung und stellt eine Vielzahl an Zustelloptionen zur Verfügung.
@@ -260,7 +260,7 @@ Zubuchbare Services sind nur für Käufer im Checkout verfügbar. Sie können ni
 
 ### Buchen weiterer Services (für Händler)
 
-Neben den Zusatzservices für Käufer (verfügbar im Checkout) ermöglich die GLS Business Shipping Extension einige [Zubuchbare Services](https://www.gls-pakete.de/geschaeftlich-versenden/versand-national) für Händler:
+Neben den Zusatzservices für Käufer (verfügbar im Checkout) ermöglich die GLS Shipping Extension einige [Zubuchbare Services](https://www.gls-pakete.de/geschaeftlich-versenden/versand-national) für Händler:
 
 * Mit _LetterboxService_ stellt GLS auf Wunsch ohne Empfänger-Unterschrift direkt in den Briefkasten zu.
 * Mit dem _beigelegtem GLS-Retourenlabel_ erstellen Sie den Retoureschein direkt mit der Labelerstellung und können diesen direkt ins Paket legen. Für den Retourenprozess kann der Empfänger sein Paket beliebig in einem der über 5.500 GLS PaketShops abgeben.
@@ -272,8 +272,8 @@ Beim Erstellen eines Versandlabels über das Packaging-Popup können Händler di
 Um die wiederholte Service-Auswahl zu vereinfachen können Standardeinstellungen in der Modulkonfiguration gesetzt werden:
 
 ```
-Stores → Konfiguration → Verkäufe → Versandmethoden → GLS Business Shipping → Standardeinstellungen für die Paketscheinerstellung → LetterboxService nutzen
-Stores → Konfiguration → Verkäufe → Versandmethoden → GLS Business Shipping → Standardeinstellungen für die Paketscheinerstellung → Retoureschein ins Paket legen
+Stores → Konfiguration → Verkäufe → Versandmethoden → GLS Shipping → Standardeinstellungen für die Paketscheinerstellung → LetterboxService nutzen
+Stores → Konfiguration → Verkäufe → Versandmethoden → GLS Shipping → Standardeinstellungen für die Paketscheinerstellung → Retoureschein ins Paket legen
 ```
 
 > :exclamation: :mag_right: **Aktueller Stand Review**
@@ -328,7 +328,7 @@ Wenn Sie Cronjobs für die vollautomatische Verarbeitung verwenden, wird dringen
 
 > :exclamation: **GLS Kontext**
 
-Alle über den GLS Business Shipping-Webservice erstellten Label sind nach ihrer Manifestation kostenpflichtig - unabhängig davon, ob sie tatsächlich verwendet werden oder nicht. Die Sendungsmanifestation erfolgt automatisch jeden Tag im GLS Geschäftskundenportal.
+Alle über den GLS Shipping-Webservice erstellten Label sind nach ihrer Manifestation kostenpflichtig - unabhängig davon, ob sie tatsächlich verwendet werden oder nicht. Die Sendungsmanifestation erfolgt automatisch jeden Tag im GLS Geschäftskundenportal.
 
 Solange Versandaufträge nicht manifestiert sind, können sie kostenlos storniert werden. Um die Label einer Sendung zu stornieren, rufen Sie die Seite mit den Versanddetails auf und klicken Sie in der Symbolleiste der Hauptaktionen auf die Schaltfläche *Versandaufträge stornieren*:
 
@@ -362,7 +362,7 @@ Um nach bestimmten Zuständen zu suchen kann die Filterfunktion genutzt werden:
 
 > :exclamation: **GLS Kontext**
 
-GLS Business Shipping sendet Käufer bzw. Empfängerdaten und Angabe zur Ausführung des Versands an den Webservice der GLS WebAPI:
+GLS Shipping sendet Käufer bzw. Empfängerdaten und Angabe zur Ausführung des Versands an den Webservice der GLS WebAPI:
 
 * Um verfügbare Zusatzservices im Checkout zu ermitteln, wird die **Postleitzahl** übertragen
 * Um ein Versandlabel zu erstellen, wird die **Empfängeradresse** übertragen
@@ -404,11 +404,11 @@ Die Genauigkeit der Fehlermeldungen hängt von der Art des Fehlers ab. Wenn nur 
 
 ### Log-Dateien prüfen
 
-Die GLS Business Shipping Extension kann so konfiguriert werden, dass die Webservice-Kommunikation protokolliert wird. Navigieren Sie zur Modulkonfiguration und aktivieren Sie die Protokollierung (Logging).
+Die GLS Shipping Extension kann so konfiguriert werden, dass die Webservice-Kommunikation protokolliert wird. Navigieren Sie zur Modulkonfiguration und aktivieren Sie die Protokollierung (Logging).
 
 ```
-Stores → Konfiguration → Verkäufe → Versandmethoden → GLS Business Shipping → Allgemeine Einstellungen → Protokollierung
-Stores → Konfiguration → Verkäufe → Versandmethoden → GLS Business Shipping → Allgemeine Einstellungen → Log-Level
+Stores → Konfiguration → Verkäufe → Versandmethoden → GLS Shipping → Allgemeine Einstellungen → Protokollierung
+Stores → Konfiguration → Verkäufe → Versandmethoden → GLS Shipping → Allgemeine Einstellungen → Log-Level
 ```
 
 Die *Protokollierungsstufe* filtert die Meldungen je nach Schweregrad:
@@ -433,7 +433,7 @@ Sobald die Fehlerursache bekannt ist, können die Daten korrigiert werden, um ei
 Stellen Sie in der **Modulkonfiguration** sicher, dass Ihre die notwendigen Kontodaten Ihres GLS-Geschäftskunde-Vertrages (GLS WebAPI User, Passwort, Kunden-ID, Kontakt-ID) korrekt konfiguriert sind.
 
 ```
-Stores → Konfiguration → Verkäufe → Versandmethoden → GLS Business Shipping → Allgemeine Einstellungen → Kontoeinstellungen
+Stores → Konfiguration → Verkäufe → Versandmethoden → GLS Shipping → Allgemeine Einstellungen → Kontoeinstellungen
 ```
 
 > :exclamation: **GLS Kontext***
