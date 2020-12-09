@@ -167,17 +167,15 @@ Navigieren Sie zur Seite _Neue Sendung_, wählen Sie die zu versendenden Artikel
 Verkäufe → Bestellungen → Ansehen → Versenden
 ```
 
-> :exclamation: Screenshot -> ![de__new_shipment](uploads/4c04665c1e2dccd1f3beaa6a5a30508f/de__new_shipment.png)
-
 Wenn Sie auf die Schaltfläche _Lieferschein erstellen…_ / _Versand übermitteln..._ (Submit shipment) klicken, wird das Packaging-Popup geöffnet. Hier können die Sendungen einzelnen Paketen zugeordnet und die Parameter angegeben werden.
 
 ![gls_packaging_popup_clicktoopen](uploads/7ce351c6dbc7103a2e1ca4c7d3d912cc/gls_packaging_popup_clicktoopen.png)
 
-![gls_packaging_popup](uploads/aa9a50fa28d9406d5c5c5b8c66e07cc1/gls_packaging_popup.png)
-
 > Beachten Sie, dass die Zuordnung von Artikeln zu verschiedenen Paketen zu mehreren Versandlabeln ohne Bezug zueinander führt. Sogenannte *Multi-Colli*-Sendungen werden derzeit nicht von GLS Shipping unterstützt.
 
 Das Packaging-Popup ist mit Standardwerten aus dem Katalog (Produktattribute z.B. Gewicht) und der Store-Konfiguration vorbelegt. Wenn alles richtig eingestellt ist, ist das Versandetikett nur einen Klick entfernt: Überprüfen Sie die Paket-Einstellungen und klicken Sie auf die Schaltfläche "Versandetikett erstellen".
+
+![gls_packaging_popup](uploads/aa9a50fa28d9406d5c5c5b8c66e07cc1/gls_packaging_popup.png)
 
 Für nationale Sendungen sind die wichtigsten Parameter:
 * Artikelgewicht
@@ -228,8 +226,9 @@ Um das Label für eine einzelne Lieferung zu öffnen, gehen Sie auf die Lieferun
 Verkäufe → Lieferungen → Ansehen
 Verkäufe → Bestellungen → Ansehen → Lieferungen → Ansehen
 ```
+![gls_print_label](uploads/56a31abcbe31c9c455d6370a51cc8d8e/gls_print_label.png)
 
-> :exclamation: Screenshot -> ![de__print_shipping_label](uploads/9ec7521c63670a9b842a7a4bb706ed64/de__print_shipping_label.png)
+![gls_national_label](uploads/fb12399b642bd2281a3ac224bc846095/gls_national_label.png)
 
 Zum Öffnen der Versandlabel mehrerer Lieferungen auf einmal:
 * gehen Sie in die Liste der Bestellungen oder der Lieferungen,
@@ -240,13 +239,13 @@ Zum Öffnen der Versandlabel mehrerer Lieferungen auf einmal:
 Verkäufe → Lieferungen
 ```
 
-> :exclamation: Screenshot -> ![de__shipments_grid_mass_print](uploads/25182eb1bb44f7f79eb42dfd4ade7c00/de__shipments_grid_mass_print.png)
+![gls_shipments_grid_mass_print](uploads/8ec0bb6fce96f3cf3540f68d3795b289/gls_shipments_grid_mass_print.png)
 
 ```
 Verkäufe → Bestellungen
 ```
 
-> :exclamation: Screenshot -> ![de__orders_grid_mass_print](uploads/89772127d85d22f2384ddcfa62e4c1ed/de__orders_grid_mass_print.png)
+> :exclamation: **Screenshot GLS Kotext**->
 
 Beachten Sie bitte, dass hiermit nur die Versandlabel geöffnet werden können, die bereits im Shopsystem angelegt sind.
 
@@ -288,6 +287,8 @@ Stores → Konfiguration → Verkäufe → Versandmethoden → GLS Shipping → 
 Stores → Konfiguration → Verkäufe → Versandmethoden → GLS Shipping → Standardeinstellungen für die Paketscheinerstellung → Retoureschein ins Paket legen
 ```
 
+![gls_national_label_retoure](uploads/79ba78ab3eba5a9897b93c3848143fd1/gls_national_label_retoure.png)
+
 > :exclamation: :mag_right: **Aktueller Stand Review**
 
 ### Sendungsverfolgung (Tracking)
@@ -315,7 +316,9 @@ Bestellungen und Retouren → Lieferungen → Diese Sendung verfolgen
 Bestellungen und Retouren → Lieferungen → [Tracking-Nummer]
 ```
 
-Im Popup Fenster wird der Link zur [GLS Sendungsverfolgung](https://www.gls-pakete.de/sendungsverfolgung) angezeigt.
+Im Popup Fenster wird der Link zur [GLS Sendungsverfolgung](https://gls-group.eu/GROUP/en/parcel-tracking) angezeigt.
+
+![gls_tracking_information](uploads/613665cda6cdb0c53e3622ae5a72d1c7/gls_tracking_information.png)
 
 ### Massenverarbeitung von Sendungen (Mass-Action)
 
@@ -325,7 +328,7 @@ Für beide Varianten müssen Produktattribute und Standardeinstellungen in der M
 
 Um mehrere bestimmte Bestellungen manuell zu verarbeiten, navigieren Sie zur Bestellliste, wählen Sie die zu verarbeitenden Bestellungen aus und verwenden Sie die Massenaktion _Sendungen erstellen_:
 
-> :exclamation: Screenshot -> ![de__orders_grid_mass_create](uploads/931633dba6f0e69fa47405257a0fcb72/de__orders_grid_mass_create.png)
+![gls_shipments_grid_mass_create](uploads/3b6c707106539b3acfc8778466994fc5/gls_shipments_grid_mass_create.png)
 
 Um alle wartenden Bestellungen automatisch zu verarbeiten
 * [richten Sie Cronjobs ein](https://devdocs.magento.com/guides/v2.3/config-guide/cli/config-cli-subcommands-cron.html#create-or-remove-the-magento-crontab) und
