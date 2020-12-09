@@ -169,7 +169,9 @@ Verkäufe → Bestellungen → Ansehen → Versenden
 
 > :exclamation: Screenshot -> ![de__new_shipment](uploads/4c04665c1e2dccd1f3beaa6a5a30508f/de__new_shipment.png)
 
-Wenn Sie auf die Schaltfläche _Lieferschein erstellen…_ (Submit shipment) klicken, wird das Packaging-Popup geöffnet. Hier können die Sendungen einzelnen Paketen zugeordnet und die Parameter angegeben werden.
+Wenn Sie auf die Schaltfläche _Lieferschein erstellen…_ / _Versand übermitteln..._ (Submit shipment) klicken, wird das Packaging-Popup geöffnet. Hier können die Sendungen einzelnen Paketen zugeordnet und die Parameter angegeben werden.
+
+![gls_packaging_popup_clicktoopen](uploads/7ce351c6dbc7103a2e1ca4c7d3d912cc/gls_packaging_popup_clicktoopen.png)
 
 ![gls_packaging_popup](uploads/aa9a50fa28d9406d5c5c5b8c66e07cc1/gls_packaging_popup.png)
 
