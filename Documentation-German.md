@@ -289,7 +289,6 @@ Stores → Konfiguration → Verkäufe → Versandmethoden → GLS Shipping → 
 
 ![gls_national_label_retoure](uploads/79ba78ab3eba5a9897b93c3848143fd1/gls_national_label_retoure.png)
 
-> :exclamation: :mag_right: **Aktueller Stand Review**
 
 ### Sendungsverfolgung (Tracking)
 
