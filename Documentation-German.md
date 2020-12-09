@@ -45,7 +45,7 @@ Die folgenden Angaben sind zur Konfiguration der Extension erforderlich:
 * **Kunden-ID**
 * **Kontakt-ID**
 
-> :exclamation: Screenshot -> ![de__account_settings](uploads/828834a62423715425a8ca765f37e311/de__account_settings.png)
+![gls_account_settings](uploads/2656f661756983497b2de58ba96830a8/gls_account_settings.png)
 
 ## Szenarien
 
