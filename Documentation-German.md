@@ -90,6 +90,8 @@ Die Versandkosten richten sich nach Ihrem individuellen Vertrag. Konfigurieren S
 
 ![gls_flatrate_settings](uploads/c18c86606c218d42268bbe3fd33a8ae0/gls_flatrate_settings.png)
 
+Verknüpfung für GLS Shipping auf Basis anderer Versandmethoden funktionieren adäquat. Es kann nur eine Versandmethoden mit GLS Shipping verknüpft sein.
+
 
 #### Modulkonfiguration
 
