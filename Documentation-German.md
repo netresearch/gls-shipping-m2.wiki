@@ -27,6 +27,8 @@ Stores → Konfiguration → Umsatz → Versandmethoden
 
 Die Extension GLS Shipping (Official) für Magento 2 besteht aus ... . Als Integrator erhalten Sie das [Composer-Package](...) `...` vom [Magento Marketplace](https://marketplace.magento.com/gls-shipping-m2.html). Fahren Sie mit der [Installation über den Magento Extension Manager](https://docs.magento.com/marketplace/user_guide/buyers/install-extension.html) fort oder nutzen Sie die [Befehlszeilen-Installationsprozedur](https://devdocs.magento.com/extensions/install/).
 
+Weitere Informationen zur Installation des Moduls finden Sie in der Datei `README.md`.
+
 
 ## Anforderungen für Produktivbetrieb
 
