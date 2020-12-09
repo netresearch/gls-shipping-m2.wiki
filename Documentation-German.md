@@ -109,7 +109,7 @@ GLS Business Shipping bietet die Zustellung von Paketsendungen per Nachnahme (Ca
 
 > :exclamation: Kontext bei GLS ???
 
-Gehen Sie im DHL Geschäftskundenportal in den Abschnitt:
+Gehen Sie im xxx Geschäftskundenportal in den Abschnitt:
 
 ```
 Versenden → Administration → Nachnahmeeinstellungen
@@ -303,7 +303,7 @@ Bestellungen und Retouren → Lieferungen → Diese Sendung verfolgen
 Bestellungen und Retouren → Lieferungen → [Tracking-Nummer]
 ```
 
-Wenn Trackinginformationen verfügbar sind, wird der Ablauf im Popup angezeigt. Andernfalls (z. B. wenn das Versandetikett erstellt, aber noch nicht von GLS Business Shipping gescannt / verarbeitet wurde) wird ein externer Link zum DHL Track & Trace-Portal angezeigt.
+Im Popup Fenster wird der Link zur [GLS Sendungsverfolgung](https://www.gls-pakete.de/sendungsverfolgung) angezeigt.
 
 ### Massenverarbeitung von Sendungen (Mass-Action)
 
@@ -326,7 +326,9 @@ Wenn Sie Cronjobs für die vollautomatische Verarbeitung verwenden, wird dringen
 
 ### Stornieren von Sendungen
 
-Alle über den GLS Business Shipping-Webservice erstellten Label sind nach ihrer Manifestation kostenpflichtig - unabhängig davon, ob sie tatsächlich verwendet werden oder nicht. Die Sendungsmanifestation erfolgt automatisch jeden Tag im DHL Geschäftskundenportal.
+> :exclamation: **GLS Kontext**
+
+Alle über den GLS Business Shipping-Webservice erstellten Label sind nach ihrer Manifestation kostenpflichtig - unabhängig davon, ob sie tatsächlich verwendet werden oder nicht. Die Sendungsmanifestation erfolgt automatisch jeden Tag im GLS Geschäftskundenportal.
 
 Solange Versandaufträge nicht manifestiert sind, können sie kostenlos storniert werden. Um die Label einer Sendung zu stornieren, rufen Sie die Seite mit den Versanddetails auf und klicken Sie in der Symbolleiste der Hauptaktionen auf die Schaltfläche *Versandaufträge stornieren*:
 
@@ -335,7 +337,7 @@ Verkäufe → Lieferungen → Ansehen
 Verkäufe → Bestellungen → Ansehen → Lieferungen → Ansehen
 ```
 
-Wenn die Stornierung der Trackingnummern über Webservice nicht fehlgeschlagen ist, werden alle für diese Sendung erstellten DHL-Label storniert und entfernt. Es ist nicht möglich, einzelne Label einer Lieferung mit mehreren Paketen zu stornieren, da Magento es nicht erlaubt, sie einzeln neu zu erstellen.
+Wenn die Stornierung der Trackingnummern über Webservice nicht fehlgeschlagen ist, werden alle für diese Sendung erstellten Versandlabels storniert und entfernt. Es ist nicht möglich, einzelne Label einer Lieferung mit mehreren Paketen zu stornieren, da Magento es nicht erlaubt, sie einzeln neu zu erstellen.
 
 Beachten Sie, dass in seltenen Fällen einer teilweisen Stornierung (d.h. einige der Trackingnummern konnten storniert werden, andere jedoch nicht) die Label dennoch aus dem System gelöscht werden.
 
@@ -355,91 +357,33 @@ Um nach bestimmten Zuständen zu suchen kann die Filterfunktion genutzt werden:
 
 > :exclamation: Screenshot -> ![de__orders_grid_label_status_filter](uploads/7707112e2f4980fdbf01522e683422fb/de__orders_grid_label_status_filter.png)
 
-> Beachten Sie, dass evtl. zwei Spalten mit Label Status zu sehen sind, wenn zusätzlich noch [DHL Versenden für Magento 2 (Vorgängermodul)](https://github.com/netresearch/dhl-module-shipping-m2) installiert ist.
-
-
-### Nutzung von Retouren
-
-Mit der Extension können Retourenlabel entweder zusammen mit dem regulären Versandetikett oder nachträglich auf Anfrage erstellt werden.
-
-> Um die Retourenfunktion nutzen zu können, muss der DHL Geschäftskundenvertrag die Funktion *Retouren* sowie eine Abrechnungsnummer für das Produkt *Retoure* enthalten.
-
-#### Beilegeretoure (für Händler)
-
-Ein Retourenlabel kann durch den Händler zusammen mit dem regulären Versandlabel angefordert werden. Dies kann pro Sendung im Packaging-Popup oder standardmäßig über die Modulkonfiguration erreicht werden.
-
-Um ein Retourenlabel für eine einzelne Sendung zu buchen, wählen Sie im Packaging-Popup den Service _Beilegeretoure_.
-
-> :exclamation: Screenshot -> ![de__enclosed_return_label_service_selection](uploads/a43089eb91b6da77c18e90c377a1ec90/de__enclosed_return_label_service_selection.png)
-
-Um standardmäßig ein Retourenlabel bei der Massenverarbeitung von Sendungen zu erstellen, aktivieren Sie _Beilegeretoure_ in der Modulkonfiguration.
-
-```
-Stores → Konfiguration → Verkäufe → Versandmethoden → GLS Business Shipping → Voreinstellungen für Lieferungen → Zusätzliche Dienstleistungen → Beilegeretoure
-```
-
-> :exclamation: Screenshot -> ![de__enclosed_return_label_default_setting](uploads/3dfb67b7d351319fca3deefedbab3489/de__enclosed_return_label_default_setting.png)
-
-Das Retourenlabel erscheint als weitere Seite im Label-PDF und kann dann [gedruckt](#zugriff-auf-versandlabel) und beim Versand ins Paket gelegt werden.
-
-#### Online-Retoure (für Händler und Käufer)
-
-Ein Retourenlabel kann nachträglich von Händlern oder Käufern erstellt werden, nachdem eine Sendung bereits erstellt wurde. Diese Option lässt sich in die native RMA-Funktion von Magento Commerce (ehemals Enterprise Edition) integrieren, ist aber auch in Magento Open Source (ehemals Community Edition) verfügbar. Der Unterschied zwischen beiden Plattformen besteht darin, dass Magento Commerce die vorige Autorisierung einer Retoure ermöglicht, während der Käufer bei Magento Open Source jederzeit ohne vorherige Genehmigung ein Retourenlabel erstellen kann. Mit der Extension kann ein On-Demand-Retourenlabel erstellt werden, unabhängig davon, welcher Spediteur das Paket geliefert hat.
-
-Für beide Plattform-Editionen muss die Funktion *GLS Business Shipping Retoure* aktiviert werden und die Logindaten müssen konfiguriert sein:
-
-```
-Stores → Konfiguration → Verkäufe → Versandmethoden → GLS Business Shipping
-```
-
-In Magento Open Source können Retourenlabel in der Bestellansicht im Kundenkonto erstellt werden.
-
-```
-Mein Konto → Meine Bestellungen → Bestellung ansehen → Retourenlabel erstellen
-Bestellungen und Retouren → Bestelldaten absenden → Retourenlabel erstellen (Gast)
-```
-
-> :exclamation: Screenshot -> ![de__ondemand_return_button_guest](uploads/8b1bf38833fba5c3c9ea874105b57763/de__ondemand_return_button_guest.png)
-
-Es erscheint ein Formular, in dem Sie die Absenderadresse überprüfen und die Artikel auswählen können, die retourniert werden sollen. Beim Absenden des Formulars wird eine neue Seite mit dem Retourenlabel-PDF und (bei Versand im Inland) einem QR-Code-Bild geöffnet. Das QR-Code-Bild kann verwendet werden, um das Retourenlabel bei der Übergabe der Retoure von einem Paketboten oder einer Abgabestelle (z. B. einer Postfiliale) drucken zu lassen.
-
-> :exclamation: Screenshot -> ![en__ondemand_return_labels](uploads/6286aaf2646090ba427021ccafc8b74d/en__ondemand_return_labels.png)
-
-Der gleiche Ablauf steht Kunden in Magento Commerce zur Verfügung, wenn die native RMA-Funktion für das Store-Frontend deaktiviert ist.
-
-```
-Stores → Konfiguration → Verkäufe → Verkäufe → RMA Einstellungen → RMA in Storefront aktivieren: Nein
-```
-
-Wenn der native RMA-Prozess hingegen aktiviert ist, muss der Käufer die Retoure zunächst anfragen, welche dann vom Händler genehmigt oder abgelehnt werden kann. Lesen Sie die dazu die [Magento Commerce RMA user documentation](https://docs.magento.com/m2/ee/user_guide/sales/returns.html).
-
 
 ## Datenschutz
 
 > :exclamation: **GLS Kontext**
 
-GLS Business Shipping sendet Kundendaten zur Ausführung des Versands an die Webservices der GLS WebAPI:
+GLS Business Shipping sendet Käufer bzw. Empfängerdaten und Angabe zur Ausführung des Versands an den Webservice der GLS WebAPI:
 
-* Um verfügbare Zusatzservices im Checkout zu ermitteln, wird die **Postleitzahl** des Käufers an die DHL Parcel Management API gesendet.
-* Um ein Versandlabel zu erstellen, wird die **Empfängeradresse** des Käufers an die DHL Business Customer Shipping API gesendet.
-* Wenn der Dienst *Paketankündigung* ausgewählt wurde, wird die **E-Mail-Adresse** des Käufers an die DHL Business Customer Shipping API gesendet, um den Käufer über den Paketzustellungs-Fortschritt zu informieren.
-* Wenn der Service *Zustellung an Abholort* (Packstation oder Postfiliale) ausgewählt wurde, wird die **Postnummer des Käufers** an die DHL Business Customer Shipping API gesendet, um den Käufer über die Paketzustellung zu informieren.
-* Wenn die Zustellung an eine *Postfiliale* ausgewählt wurde und keine Postnummer angegeben wurde, wird die **E-Mail-Adresse** des Käufers an die DHL Business Customer Shipping API gesendet, um den Käufer über die Paketzustellung zu informieren.
-* Wenn der Service *Nachbarschaftszustellung* ausgewählt wurde, wird die **Adresse des Nachbarn** an die DHL Business Customer Shipping API gesendet, damit der Paketbote das Paket dorthin liefert.
-* Um ein Retourenlabel zu buchen, wird die **Empfängeradresse** des Käufers an die DHL Retouren API gesendet.
+* Um verfügbare Zusatzservices im Checkout zu ermitteln, wird die **Postleitzahl** übertragen
+* Um ein Versandlabel zu erstellen, wird die **Empfängeradresse** übertragen
+* Wenn der Dienst *FlexDeliveryService* ausgewählt wurde, wird die **E-Mail-Adresse** übertragen
+* Wenn der Service *DepositService* ausgewählt wurde, wird der angegebene **Ablageort** übertragen
+* Um ein Retourenlabel zu buchen, wird die **Empfängeradresse** übertragen
+
+> :exclamation: **GLS Kontext**
 
 Zusätzlich zum Standard Magento Datenbank-Schema speichert die Extension folgende Kundendaten in den genannten Datenbank-Tabellen:
 
-* `dhlgw_recipient_street`: Das `sales_order_address.street` Feld, aufgeteilt in Straßenname, Hausnummer, Adresszusatz
-* `dhlgw_quote_address_shipping_option_selection` und `dhlgw_order_address_shipping_option_selection`: Details zu Zusatzservices, die im Checkout gewählt wurden, z.B.
-    * die Postnummer des Käufers bei Lieferung an einen Abholort
-    * die Adresse des Nachbarn bei Nutzung der Nachbarschaftszustellung
+* `xxx_recipient_street`: Das `sales_order_address.street` Feld, aufgeteilt in Straßenname, Hausnummer, Adresszusatz
+* `xxx_quote_address_shipping_option_selection` und `xxx_order_address_shipping_option_selection`: Details zu Zusatzservices, die im Checkout gewählt wurden, z.B.
+    * Wenn der Service *DepositService* ausgewählt wurde, wird der angegebene **Ablageort** gespeichert
 
-Wenn die Protokollierung (Logging) aktiviert wurde, können die DHL-Logdateien im Magento-Logverzeichnis ebenfalls die oben genannten Daten enthalten. Die Protokollierung sollte nur zur Fehlerbehebung aktiviert sein, und die Log sollten regelmäßig gelöscht werden.
+Wenn die Protokollierung (Logging) aktiviert wurde, können die GLS-Logdateien im Magento-Logverzeichnis ebenfalls die oben genannten Daten enthalten. Die Protokollierung sollte nur zur Fehlerbehebung aktiviert sein, und die Log sollten regelmäßig gelöscht werden.
+
 
 ## Fehlerbehebung
 
-Die Spalte *Label Status* in der Bestellliste zeigt an, wenn eine Labelerstellung fehlgeschlagen ist. In diesem Abschnitt werden verschiedene Möglichkeiten zum Aufspüren und Beheben von Fehlerursachen beschrieben. Falls Sie Fragen haben, die in diesem Abschnitt nicht beantwortet wurden, schauen Sie bitte in das [Support Portal (FAQ)](http://dhl.support.netresearch.de/).
+Die Spalte *Label Status* in der Bestellliste zeigt an, wenn eine Labelerstellung fehlgeschlagen ist. In diesem Abschnitt werden verschiedene Möglichkeiten zum Aufspüren und Beheben von Fehlerursachen beschrieben. Falls Sie Fragen haben, die in diesem Abschnitt nicht beantwortet wurden, schauen Sie bitte in das [Support Portal (FAQ)](http://gls.support.netresearch.de/).
 
 ### Webservice-Antworten prüfen
 
@@ -460,24 +404,23 @@ Die Genauigkeit der Fehlermeldungen hängt von der Art des Fehlers ab. Wenn nur 
 
 ### Log-Dateien prüfen
 
-Die DHL Shipping-Erweiterung kann so konfiguriert werden, dass die Webservice-Kommunikation protokolliert wird. Navigieren Sie zur Modulkonfiguration und aktivieren Sie die Protokollierung (Logging).
+Die GLS Business Shipping Extension kann so konfiguriert werden, dass die Webservice-Kommunikation protokolliert wird. Navigieren Sie zur Modulkonfiguration und aktivieren Sie die Protokollierung (Logging).
 
 ```
 Stores → Konfiguration → Verkäufe → Versandmethoden → GLS Business Shipping → Allgemeine Einstellungen → Protokollierung
-Stores → Konfiguration → Verkäufe → Versandmethoden → GLS Business Shipping → Allgemeine Einstellungen → Protokollierungsstufe
-Stores → Konfiguration → Verkäufe → Versandmethoden → GLS Business Shipping Returns → Allgemeine Einstellungen → Protokollierung
-Stores → Konfiguration → Verkäufe → Versandmethoden → GLS Business Shipping Returns → Allgemeine Einstellungen → Protokollierungsstufe
+Stores → Konfiguration → Verkäufe → Versandmethoden → GLS Business Shipping → Allgemeine Einstellungen → Log-Level
 ```
 
 Die *Protokollierungsstufe* filtert die Meldungen je nach Schweregrad:
 
 * Fehler: Requests, bei denen die Label-Erstellung fehlgeschlagen ist
-* Warnungen: *Fehler* + Requests mit erfolgreicher Label-Erstellungen, bei denen aber Probleme aufgetreten sind, die vom Webservice gelöst wurden
-* Info: *Fehler* + *Warnungen* + erfolgreiche Label-Erstellungen ohne Probleme
+* Info: *Fehler* + *Warnungen* + erfolgreiche Label-Erstellungen ohne Probleme (alle API-Aktivitäten)
+	* Das Log-Level Info sollte nur beim Lösen von Problemen eingestellt werden, da dies zu sehr großen Log-Dateien führen kann.
+
+> :exclamation: **GLS Kontext***
 
 Die Log-Dateien liegen im Magento Log-Verzeichnis:
-* `var/log/dhl_paket.log`
-* `var/log/dhl_paket_returns.log`
+* `var/log/gls_paket.log`
 
 ### Fehler beheben
 
@@ -487,19 +430,18 @@ Sobald die Fehlerursache bekannt ist, können die Daten korrigiert werden, um ei
 * Adressen (Absender und Empfänger)
 * Versandoptionen
 
-Stellen Sie in der **Modulkonfiguration** sicher, dass die DHL Geschäftskundendaten (Benutzer, Kennwort, EKP) korrekt konfiguriert sind. Die Teilnahmenummern müssen entsprechend den Vertragsdaten im DHL Konto eingetragen werden. Die Abrechnungsnummer besteht aus *EKP*, *Verfahren* und *Teilnahmenummer*. Beispiel:
+Stellen Sie in der **Modulkonfiguration** sicher, dass Ihre die notwendigen Kontodaten Ihres GLS-Geschäftskunde-Vertrages (GLS WebAPI User, Passwort, Kunden-ID, Kontakt-ID) korrekt konfiguriert sind.
 
-| Abrechnungsnummer | EKP        | Verfahren    | Teilnahmenummer |
-|-------------------|------------|--------------|-----------------|
-| 22222222220101    | 2222222222 | 01 (V01PAK)  | 01              |
-| 22222222225302    | 2222222222 | 53 (V53WPAK) | 02              |
-| 22222222220703    | 2222222222 | 07 (V07PAK)  | 03              |
+```
+Stores → Konfiguration → Verkäufe → Versandmethoden → GLS Business Shipping → Allgemeine Einstellungen → Kontoeinstellungen
+```
+
+> :exclamation: **GLS Kontext***
 
 Die **Empfängeradresse** des Käufers kann im Abschnitt *Adressinformationen* der Bestellung bearbeitet werden. Durch Bearbeiten der Adresse wird ein Mechanismus ausgelöst, mit dem die Straßenadresse in separate Felder für Straßenname, Hausnummer und Adresszusatz aufgeteilt wird. Wenn dieser Mechanismus fehlschlägt oder nicht zum gewünschten Ergebnis führt, kann die geteilte Adresse manuell nachbearbeitet werden.
 
 > :exclamation: Screenshot -> ![de__address_edit](uploads/0f114519790decccf88065410ba0a9b9/de__address_edit.png)
 
-Die Option _Nur leitkodierbare Versandaufträge erteilen_ (Print Only If Codeable) steuert, ob ein Versandetikett gebucht werden soll, obwohl Adressvalidierungsfehler auftreten. Wenn diese Option aktiviert ist, verhindert ein Validierungsfehler, dass das Etikett erstellt wird. Ist die Option deaktiviert, versucht der DHL-Webservice, kleinere Fehler in der Adresse zu korrigieren, sofern möglich.
 
 **Versandoptionen** (z.B. falsches Gewicht oder ungültige Serviceauswahl bzw. -kombination) können korrigiert werden, indem eine Bestellung manuell über das Packaging-Popup verarbeitet wird.
 
