@@ -188,6 +188,8 @@ Das Artikelgewicht kann (und sollte) im Produktkatalog verwaltet werden:
 Katalog → Produkte → Bearbeiten → Gewicht
 ```
 
+![gls_product_weight](uploads/57668af98894a2b7a59651ca91fca1d6/gls_product_weight.png)
+
 Für nationale Sendungen stehen folgende Versandprodukte zur Verfügung:
 
 > :exclamation: **GLS Kontext**
@@ -261,7 +263,7 @@ Stores → Konfiguration → Verkäufe → Versandmethoden → GLS Shipping → 
 
 Dieser zubuchbare Services erhöhen Ihres Zustellwahrscheinlichkeit oder sind ggf. mit zusätzlichen Kosten verbunden. Sie als Händler können die Nutzung dieser Services optionalen mit entsprechenden Preisanpassung (Auf- oder Abschläge) für Ihre Kunden belegen. Sofern genutzt, werden die Preisanpassung dem Bestellbetrag des Käufers hinzugefügt bzw. abgezogen, sowie als separate Position in der Bestellung angezeigt.
 
-> :exclamation: Screenshot -> ![de__service_surcharge](uploads/9a5b3710f6ff610696e39f0d10472f68/de__service_surcharge.png)
+![gls_checkout_services](uploads/173ba74aa52ba77dee592932d289e83e/gls_checkout_services.png)
 
 Zubuchbare Services sind nur für Käufer im Checkout verfügbar. Sie können nicht bei Admin-Bestellungen gebucht werden. Beim Erstellen des Versandlabels kann die Auswahl eines Käufers ggf. überregelt werden. (z.B. zur Auflösung von Konflikten bei Versandverzug)
 
