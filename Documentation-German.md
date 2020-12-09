@@ -11,7 +11,7 @@ Bitte beachte, GLS Shipping ist ein Plugin für Kunden der **GLS Germany GmbH & 
 
 ## Vorbemerkung
 
-Bitte beachten Sie, dass in der Dokumentation in deutscher Sprache die benannten Magento Standard Bezeichnungen (z.B. Pfadangaben) je nach dem von Ihnen verwendeten deutschen Sprachpaket leicht abweichen können.
+Bitte beachten Sie, dass in der Dokumentation in deutscher Sprache die benannten Magento Standard Bezeichnungen (z.B. Pfadangaben) je nach dem von Ihnen verwendeten deutschen Sprachpaket leicht abweichen können. Eigene Modul spezifische Übersezungen bringt die Extension selbst mit.
 
 Exemplarisch:
 ```
@@ -419,6 +419,8 @@ Die *Protokollierungsstufe* filtert die Meldungen je nach Schweregrad:
 * Fehler: Requests, bei denen die Label-Erstellung fehlgeschlagen ist
 * Info: *Fehler* + *Warnungen* + erfolgreiche Label-Erstellungen ohne Probleme (alle API-Aktivitäten)
 	* Das Log-Level Info sollte nur beim Lösen von Problemen eingestellt werden, da dies zu sehr großen Log-Dateien führen kann.
+
+![gls_logging](uploads/e1ef35164feca3ee1a96d0fc4a5cb070/gls_logging.png)
 
 > :exclamation: **GLS Kontext***
 
