@@ -86,7 +86,7 @@ Stores → Konfiguration → Verkäufe → Versandarten → Flat Rate (Einheitsp
 Die Versandkosten richten sich nach Ihrem individuellen Vertrag. Konfigurieren Sie die Kosten je nach Möglichkeit der Versandart. **Hier wird der Versandpreis festgelegt, der dem Kunden berechnet wird**.
 
 * Tragen Sie einen Namen ein, der dem Käufer im Checkout angezeigt werden soll. 
-* Stellen Sie sicher, dass die Versandart (in diesem Beispiel _Flat Rate_ / _Einheitspreis_) **nicht aktiviert** ist. Die Versandmethode _GLS Shipping_ bedient sich den hier definierten Werte auch im deaktivierten Zustand. Anderenfalls bieten Sie die Standard Magento Versandmethode zusätzlich parallel (dann ohne GLS Verknüpfung) an.
+* Stellen Sie sicher, dass die Versandart (in diesem Beispiel _Flat Rate_ / _Einheitspreis_) **nicht aktiviert** ist. Die Versandmethode _GLS Shipping_ bedient sich den hier definierten Werte auch im deaktivierten Zustand. Anderenfalls bieten Sie diese Standard Magento Versandmethode im Checkout zusätzlich parallel als eigenständige Methode (dann ohne GLS Verknüpfung) an.
 
 ![gls_flatrate_settings](uploads/c18c86606c218d42268bbe3fd33a8ae0/gls_flatrate_settings.png)
 
