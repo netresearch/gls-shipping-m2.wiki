@@ -103,9 +103,11 @@ Stores → Konfiguration → Verkäufe → Versandmethoden → GLS Shipping
 
 Aktivieren Sie im Abschnitt _Allgemeine Einstellungen_ die Versandart mit der Checkbox _GLS als Versandart im Checkout anbieten_. Beachten Sie, dass dies nur die Verfügbarkeit der Versandart im Checkout steuert. Funktionen, die nach der Auftragserteilung erfolgen (z.B. Versandabwicklung, Sendungsverfolgung/Tracking), sind unabhängig von dieser Einstellung verfügbar.
 
+![gls_general_settings_activation(uploads/c29f1d63985e1f3cf307ec13bd59a9c1/gls_general_settings_activation.png)
+
 Wählen Sie im Abschnitt _Checkout-Darstellung_ die Offline-Versandart aus, die für die Kostenberechnung verwendet werden soll (in diesem Beispiel _Flat Rate_).
 
-> :exclamation: Screenshot -> ![de__paket_checkout_presentation](uploads/76e77c593daae64fde12fe21e288da6f/de__paket_checkout_presentation.png)
+![gls_checkout_display](uploads/cd867b1bf3e3f38da9414dff47c30968/gls_checkout_display.png)
 
 ### Nutzung von Nachnahme (Cash on Delivery, CoD)
 
@@ -143,7 +145,7 @@ Stores → Konfiguration → Verkäufe → Versandeinstellungen → Sendungsvera
 
 Wählen Sie die Zahlart(en) für Nachnahmezahlungen aus.
 
-> :exclamation: Screenshot -> ![de__cod_payment_methods](uploads/fe172374332dd09fa8cb5d04ac8d17af/de__cod_payment_methods.png)
+![gls_cod_settings](uploads/66c2cde7ffa94ba44523c891d631ae6b/gls_cod_settings.png)
 
 Zahlarten, die hier mit Nachnahme verknüpft wurden, werden im Checkout automatisch ausgeblendet, wenn:
 * Nachnahmezahlungen für das Empfängerland nicht verfügbar sind, oder
