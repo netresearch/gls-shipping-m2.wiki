@@ -171,7 +171,7 @@ Verkäufe → Bestellungen → Ansehen → Versenden
 
 Wenn Sie auf die Schaltfläche _Lieferschein erstellen…_ (Submit shipment) klicken, wird das Packaging-Popup geöffnet. Hier können die Sendungen einzelnen Paketen zugeordnet und die Parameter angegeben werden.
 
-> :exclamation: Screenshot -> ![de__packaging_popup_domestic](uploads/ad8d97b2774e028c9bfe18a4fb12cf4b/de__packaging_popup_domestic.png)
+![gls_packaging_popup](uploads/aa9a50fa28d9406d5c5c5b8c66e07cc1/gls_packaging_popup.png)
 
 > Beachten Sie, dass die Zuordnung von Artikeln zu verschiedenen Paketen zu mehreren Versandlabeln ohne Bezug zueinander führt. Sogenannte *Multi-Colli*-Sendungen werden derzeit nicht von GLS Shipping unterstützt.
 
