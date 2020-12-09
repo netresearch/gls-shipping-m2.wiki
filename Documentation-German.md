@@ -77,17 +77,18 @@ Beachten Sie, dass alle Adressen gültig sein müssen. Daten wie "Beispielstr. 1
 
 Um GLS Shipping für Kunden anbieten zu können, muss mindestens eine Versandmethode konfiguriert und mit der Extension verknüpft sein. Navigieren Sie zum Konfigurieren einer Versandart zum Abschnitt _Versandarten_. Im folgenden Beispiel wird die integrierte Versandmethode _Flat Rate (Festpreis)_ verwendet.
 
-Gehen Sie in die Konfiguration der Versandart _Flat Rate_:
+Gehen Sie in die Konfiguration der Versandart _Flat Rate_ / _Einheitspreis_:
 
 ```
-Stores → Konfiguration → Verkäufe → Versandarten → Flat Rate (Festpreis)
+Stores → Konfiguration → Verkäufe → Versandarten → Flat Rate (Einheitspreis)
 ```
 
-Die Versandkosten richten sich nach Ihrem individuellen Vertrag. Konfigurieren Sie die Kosten je nach Möglichkeit der Versandart. Hier wird der Versandpreis festgelegt, **der dem Kunden berechnet wird**.
+Die Versandkosten richten sich nach Ihrem individuellen Vertrag. Konfigurieren Sie die Kosten je nach Möglichkeit der Versandart. **Hier wird der Versandpreis festgelegt, der dem Kunden berechnet wird**.
 
-Tragen Sie einen Namen ein, der dem Käufer im Checkout angezeigt werden soll. Stellen Sie sicher, dass die Versandart (in diesem Beispiel _Flat Rate_) **nicht aktiviert** ist.
+* Tragen Sie einen Namen ein, der dem Käufer im Checkout angezeigt werden soll. 
+* Stellen Sie sicher, dass die Versandart (in diesem Beispiel _Flat Rate_ / _Einheitspreis_) **nicht aktiviert** ist. Die Versandmethode _GLS Shipping_ bedient sich den hier definierten Werte auch im deaktivierten Zustand. Anderenfalls bieten Sie die Standard Magento Versandmethode zusätzlich parallel (dann ohne GLS Verknüpfung) an.
 
-> :exclamation: Screenshot -> ![de__flatrate_settings](uploads/1fb03d3039d62a3fa47deae1dbcf51cf/de__flatrate_settings.png)
+![gls_flatrate_settings](uploads/c18c86606c218d42268bbe3fd33a8ae0/gls_flatrate_settings.png)
 
 
 #### Modulkonfiguration
