@@ -183,3 +183,10 @@ Stores → Configuration → Sales → Shipping Settings → Parcel Processing �
 Sales → Shipments → View → Shipping and Tracking Information → Create Shipping Label...
 Sales → Orders → View → Shipments → View → Shipping and Tracking Information → Create Shipping Label...
 ```
+
+### How to create international shipping labels
+
+Creating a cross-border (international) shipment is similar to [domestic shipments](#how-to-create-a-domestic-shipping-label).
+
+> :exclamation: **GLS Kontext**
+
