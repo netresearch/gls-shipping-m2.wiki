@@ -100,7 +100,7 @@ In the *Checkout Presentation* group, select the offline shipping method to be u
 
 ![gls_checkout_display](uploads/ae3044ac3bddc374e5dd951a4f22b1a4/gls_checkout_display.png)
 
-#### How to use Cash on Delivery
+### How to use Cash on Delivery
 
 GLS Shipping offers cash on delivery for parcel shipments.
 
