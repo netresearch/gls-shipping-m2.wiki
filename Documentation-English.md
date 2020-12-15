@@ -354,15 +354,15 @@ The Magento order status does not reflect whether or not a shipping *label* was 
 
 To display the label status column, enable it in the *Columns* grid action:
 
-> :exclamation: **SCREENSHOT**
+![gls_orders_grid_label_status_column](uploads/5d951a0c19b727d0f5db7b1739a5ec8c/gls_orders_grid_label_status_column.png)
 
 To search for particular statuses, select them in the *Filters* grid action:
 
-> :exclamation: **SCREENSHOT**
+![gls_orders_grid_label_status_filter](uploads/b23e3196614b78b33c31cd71f74cf97d/gls_orders_grid_label_status_filter.png)
 
 The icon shows the respective label status at first glance:
 
-> :exclamation: **SCREENSHOT**
+![gls_orders_grid_label_status](uploads/8b00a6c84f29c918191bee749104ba1a/gls_orders_grid_label_status.png)
 
 
 ## Data privacy
@@ -417,7 +417,7 @@ The *Log Level* setting allows to filter the messages by severity:
 * Info: *Errors* + *Warnings* + Requests that succeeded to create a label with no issues
   * Please note: This log level should only be set when solving problems, as this can lead to very large log files!
 
-> :exclamation: **SCREENSHOT**
+![gls_logging](uploads/3a4b736370af116a142bc2033def2628/gls_logging.png)
 
 Log files can be found in the Magento log directory:
 
