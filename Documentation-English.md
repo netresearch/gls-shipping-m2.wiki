@@ -136,7 +136,7 @@ When the [module configuration](#how-to-check-out-with-gls-shipping) is complete
 
 In order to retrieve a shipping label, a *shipment* must be created in the admin panel.
 
-Navigate to the *New Shipment* page, select the items to ship, and check the *Create Shipping Label* shipment option.
+Navigate to the *New Shipment* page, select the items to ship. Adjust the quantities if you do not want to send the entire items of the order at once. Check the *Create Shipping Label* shipment option and push the *Submit Shipment…* button.
 
 ```
 Sales → Orders → View → Ship
