@@ -83,3 +83,19 @@ The shipping cost is subject to your individual contract. Configure the rates ac
 ![gls_flatrate_settings](uploads/b27aaad39c58f2e533972e5b78f74608/gls_flatrate_settings.png)
 
 Linking for GLS Shipping based on other shipping methods work adequately. Only one shipping method can be linked to GLS Shipping.
+
+#### Module configuration
+
+Navigate to the *GLS Shipping* method configuration.
+
+```
+Stores → Configuration → Sales → Shipping Methods → GLS Shipping
+```
+
+In the *General Settings* section, enable the shipping method by tick on the checkbox *Offer GLS Shipping as a shipping method in the checkout.* Note that this only controls the shipping method availability in the checkout. Features succeeding order placement (e.g. shipment processing, tracking) are available regardless of this setting.
+
+![gls_general_settings_activation](uploads/6a47647b73dc8d2b0a2777cb1de11eea/gls_general_settings_activation.png)
+
+In the *Checkout Presentation* group, select the offline shipping method to be used for rates calculation (in this example: *Flat Rate*).
+
+![gls_checkout_display](uploads/ae3044ac3bddc374e5dd951a4f22b1a4/gls_checkout_display.png)
