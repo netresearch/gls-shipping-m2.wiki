@@ -265,7 +265,12 @@ To simplify recurring selection of services, default settings can be configured 
 Stores → Configuration → Sales → Shipping Methods → GLS Shipping → Defaults for Label Creation
 ```
 
+* *Put the return label in the parcel*
+* *Use LetterboxService*
+
 ![gls_addional_services_merchant](uploads/937d5ba370b659a798f0776e685b05b5/gls_addional_services_merchant.png)
+
+> :exclamation: **SCREENSHOT**
 
 > :exclamation: **CHECK FOR TO BE INSERT SECTIONS**
 
