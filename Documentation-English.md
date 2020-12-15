@@ -230,7 +230,7 @@ Sales → Orders
 
 Please note that only shipping labels which are already stored in the shop system can be accessed.
 
-### How to offer value-added services (for recipients)
+### How to offer optional value-added services (for recipients)
 
 GLS Shipping offers package recipients optional value-added services. With the extension merchants can offer these services to the user (recipients) via the module configuration:
 
@@ -247,3 +247,22 @@ These optional services increase your delivery probability or may be associated 
 ![gls_checkout_services](uploads/3a894c02004a193314c9cc870210e088/gls_checkout_services.png)
 
 Value-added services are only available for users in checkout. They cannot be booked with admin orders. When creating the shipping label, the user's selection can only be disabled completely. (e.g. for the resolution of conflicts)
+
+### How to book optional value-added services (for merchants)
+
+Besides the optional value-added services for users (available during checkout), the extension allows merchants to book [additional services for shipments](https://www.gls-pakete.de/en/business-shipping/national-shipment):
+
+![gls_addional_services_merchant_popup](uploads/043e205610c1070757ddc4efff00382a/gls_addional_services_merchant_popup.png)
+
+* With *LetterboxService*, GLS delivers directly to the mailbox without the recipient's signature, if desired.
+* With the *inserted GLS returns label*, you create the returns bill directly with the label creation and can place it directly in the parcel. For the return process, the recipient can drop off his package at any of the more than 5,500 GLS ParcelShops.
+
+When creating a shipping label via the packaging popup, merchants can select which services to book with a shipment:
+
+To simplify recurring selection of services, default settings can be configured in module configuration.
+
+```
+Stores → Configuration → Sales → Shipping Methods → GLS Shipping → Defaults for Label Creation
+```
+
+![gls_addional_services_merchant](uploads/937d5ba370b659a798f0776e685b05b5/gls_addional_services_merchant.png)
