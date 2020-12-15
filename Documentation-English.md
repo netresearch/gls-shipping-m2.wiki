@@ -266,3 +266,15 @@ Stores → Configuration → Sales → Shipping Methods → GLS Shipping → Def
 ```
 
 ![gls_addional_services_merchant](uploads/937d5ba370b659a798f0776e685b05b5/gls_addional_services_merchant.png)
+
+> :exclamation: **CHECK**
+
+## Uninstallation
+
+Please see the file `README.md` for detailed uninstallation instructions.
+
+## Technical Support
+
+In case of questions or problems, please have a look at the [Support Portal](https://gls.support.netresearch.de) first: https://gls.support.netresearch.de
+
+If the problem cannot be resolved, you can contact the support team via the Support Portal or by sending an email to [gls.support@netresearch.de](mailto:gls.support@netresearch.de)
