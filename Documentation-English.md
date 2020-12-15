@@ -230,3 +230,20 @@ Sales → Orders
 
 Please note that only shipping labels which are already stored in the shop system can be accessed.
 
+### How to offer value-added services (for recipients)
+
+GLS Shipping offers package recipients optional value-added services. With the extension merchants can offer these services to the user (recipients) via the module configuration:
+
+```
+Stores → Configuration → Sales → Shipping Methods → GLS Shipping → Shipping Options for Buyers in Checkout
+```
+
+* The *FlexDeliveryService* transfers the buyer's email address to GLS. GLS informs your recipients about the expected delivery and provides a variety of delivery options.
+* With *DepositService*, users can specify an alternative delivery location for their shipment. GLS will drop off the package at the recipient's desired location.
+* With *Guaranteed24Service* users can order the guaranteed delivery on the next working day (except Saturdays) - Germany-wide.
+
+These optional services increase your delivery probability or may be associated with additional costs. As a merchant, you can optionally assign the use of these services with corresponding price adjustments (surcharges or discounts) for your customers. If used, the price adjustment will be added to or deducted from the buyer's order amount and displayed as a separate line item in the order.
+
+![gls_checkout_services](uploads/3a894c02004a193314c9cc870210e088/gls_checkout_services.png)
+
+Value-added services are only available for users in checkout. They cannot be booked with admin orders. When creating the shipping label, the user's selection can only be disabled completely. (e.g. for the resolution of conflicts)
