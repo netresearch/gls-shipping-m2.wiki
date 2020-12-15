@@ -29,7 +29,7 @@ Die Extension GLS Shipping (Official) für Magento 2 besteht aus mehreren Pakete
 
 Die Schritte zur Installation finden Sie auch in der Datei `README.md` des Moduls.
 
-## Anforderungen für Betrieb
+## Anforderungen für den Betrieb
 
 Die Extension kommuniziert mit der GLS WebAPI. Sowohl für das Testen der Integration im Sandbox-Modus als auch für den Produktivbetrieb ist ein Vertrag als GLS-Geschäftskunde erforderlich. 
 
@@ -74,7 +74,7 @@ Beachten Sie, dass alle Adressen gültig sein müssen. Daten wie "Beispielstr. 1
 
 #### Konfiguration der Versandkosten
 
-Um GLS Shipping für Kunden anbieten zu können, muss mindestens eine Versandmethode konfiguriert und mit der Extension verknüpft sein. Navigieren Sie zum Konfigurieren einer Versandart zum Abschnitt _Versandarten_. Im folgenden Beispiel wird die integrierte Versandmethode _Flat Rate (Festpreis)_ verwendet.
+Die Extension GLS Shipping beinhaltet keine eigene Versandkostenkonfiguration. Stattdessen kann eine beliebige installierte Versandmethode nach Ihren individuellen Anforderungen konfiguriert und mit GLS verknüpft werden. Navigieren Sie dazu zum Abschnitt _Versandarten_. Im folgenden Beispiel wird die integrierte Versandmethode _Flat Rate (Festpreis)_ verwendet.
 
 Gehen Sie in die Konfiguration der Versandart _Flat Rate_ / _Einheitspreis_:
 
@@ -82,15 +82,11 @@ Gehen Sie in die Konfiguration der Versandart _Flat Rate_ / _Einheitspreis_:
 Stores → Konfiguration → Verkäufe → Versandarten → Flat Rate (Einheitspreis)
 ```
 
-Die Versandkosten richten sich nach Ihrem individuellen Vertrag. Konfigurieren Sie die Kosten je nach Möglichkeit der Versandart. **Hier wird der Versandpreis festgelegt, der dem Kunden berechnet wird**.
-
-* Tragen Sie einen Namen ein, der dem Käufer im Checkout angezeigt werden soll. 
-* Stellen Sie sicher, dass die Versandart (in diesem Beispiel _Flat Rate_ / _Einheitspreis_) **nicht aktiviert** ist. Die Versandmethode _GLS Shipping_ bedient sich den hier definierten Werte auch im deaktivierten Zustand. Anderenfalls bieten Sie diese Standard Magento Versandmethode im Checkout zusätzlich parallel als eigenständige Methode (dann ohne GLS Verknüpfung) an.
+Konfigurieren Sie die Kosten je nach Möglichkeit der Versandart. Hier wird der Versandpreis festgelegt, der dem Kunden berechnet werden wird. Stellen Sie sicher, dass die für GLS zu verwendende Versandart (in diesem Beispiel _Flat Rate_ / _Einheitspreis_) **nicht aktiviert** ist. _GLS Shipping_ bedient sich der hier definierten Werte auch im deaktivierten Zustand. Andernfalls bieten Sie diese Versandmethode im Checkout zusätzlich parallel als eigenständige Methode (dann ohne GLS Verknüpfung) an.
 
 ![gls_flatrate_settings](uploads/c18c86606c218d42268bbe3fd33a8ae0/gls_flatrate_settings.png)
 
-Verknüpfung für GLS Shipping auf Basis anderer Versandmethoden funktionieren adäquat. Es kann nur eine Versandmethoden mit GLS Shipping verknüpft sein.
-
+Die Vorbereitung anderer Versandmethoden für die Verwendung mit GLS Shipping ist gleichermaßen vorzunehmen. Es kann nur eine Versandmethode mit GLS Shipping verknüpft werden.
 
 #### Modulkonfiguration
 
@@ -102,11 +98,13 @@ Stores → Konfiguration → Verkäufe → Versandmethoden → GLS Shipping
 
 Aktivieren Sie im Abschnitt _Allgemeine Einstellungen_ die Versandart mit der Checkbox _GLS als Versandart im Checkout anbieten_. Beachten Sie, dass dies nur die Verfügbarkeit der Versandart im Checkout steuert. Funktionen, die nach der Auftragserteilung erfolgen (z.B. Versandabwicklung, Sendungsverfolgung/Tracking), sind unabhängig von dieser Einstellung verfügbar.
 
-![gls_general_settings_activation(uploads/c29f1d63985e1f3cf307ec13bd59a9c1/gls_general_settings_activation.png)
+![gls_general_settings_activation](uploads/c29f1d63985e1f3cf307ec13bd59a9c1/gls_general_settings_activation.png)
 
-Wählen Sie im Abschnitt _Checkout-Darstellung_ die Offline-Versandart aus, die für die Kostenberechnung verwendet werden soll (in diesem Beispiel _Flat Rate_).
+Wählen Sie im Abschnitt _Checkout-Darstellung_ die Offline-Versandart aus, die für die Kostenberechnung vorbereitet worden ist (in diesem Beispiel _Flat Rate_).
 
 ![gls_checkout_display](uploads/cd867b1bf3e3f38da9414dff47c30968/gls_checkout_display.png)
+
+In diesem Bereich können Sie bei Bedarf auch den Titel der Versandart ändern, der dem Käufer im Checkout angezeigt wird.
 
 ### Nutzung von Nachnahme (Cash on Delivery, CoD)
 
