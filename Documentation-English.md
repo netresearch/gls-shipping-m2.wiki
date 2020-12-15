@@ -276,7 +276,7 @@ Stores → Configuration → Sales → Shipping Methods → GLS Shipping → Def
 GLS Shipping extension sends user or recipient data and information to the GLS WebAPI web service for shipping fulfillment:
 
 * To determine available additional services in the checkout, the **postal code** is transmitted
-* To create a shipping label, the **recipient's address** is transmitted
+* To request a shipping label, the **recipient's address** is transmitted
 * If the *FlexDeliveryService* service is selected, the **e-mail address** is transmitted
 * If the *DepositService* service was selected, the specified **deposit location** will be transmitted
 * To request a return label, the **recipient's address** is transmitted
