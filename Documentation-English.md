@@ -267,7 +267,29 @@ Stores → Configuration → Sales → Shipping Methods → GLS Shipping → Def
 
 ![gls_addional_services_merchant](uploads/937d5ba370b659a798f0776e685b05b5/gls_addional_services_merchant.png)
 
-> :exclamation: **CHECK**
+> :exclamation: **CHECK FOR TO BE INSERT SECTIONS**
+
+## Data privacy
+
+> :exclamation: **GLS Kontext**
+
+GLS Shipping extension sends user or recipient data and information to the GLS WebAPI web service for shipping fulfillment:
+
+* To determine available additional services in the checkout, the **postal code** is transmitted
+* To create a shipping label, the **recipient's address** is transmitted
+* If the *FlexDeliveryService* service is selected, the **e-mail address** is transmitted
+* If the *DepositService* service was selected, the specified **deposit location** will be transmitted
+* To request a return label, the **recipient's address** is transmitted
+
+In addition to the Magento database schema, the extension stores consumer data in the following database tables:
+
+* `xxx_recipient_street`: The `sales_order_address.street` field, split into parts (street name, street number, address addition)
+* `xxx_quote_address_shipping_option_selection` and `xxx_order_address_shipping_option_selection`: value-added service details specified in checkout, e.g.
+  * If the *DepositService* was selected, the specified deposit location is saved
+
+If logging has been enabled, the GLS log files in the Magento log directory may also contain the aforementioned data. Logging should be enabled for troubleshooting only, and the log files should be cleared regularly.
+
+> :exclamation: **CHECK FOR TO BE INSERT SECTIONS**
 
 ## Uninstallation
 
