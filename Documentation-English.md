@@ -79,3 +79,7 @@ The shipping cost is subject to your individual contract. Configure the rates ac
 
 * Set the display name to be shown in the checkout. 
 * Make sure the method itself (in this example *Flat Rate*) is **not enabled**. The shipping method _GLS Shipping_ uses the values defined here even in the deactivated state. Otherwise, offer this standard Magento shipping method in the checkout additionally in parallel as an independent method (then without GLS linked services).
+
+![gls_flatrate_settings](uploads/b27aaad39c58f2e533972e5b78f74608/gls_flatrate_settings.png)
+
+Linking for GLS Shipping based on other shipping methods work adequately. Only one shipping method can be linked to GLS Shipping.
