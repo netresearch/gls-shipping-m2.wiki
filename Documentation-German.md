@@ -1,13 +1,18 @@
+![gls_title_image](uploads/c0d42ee510fad245789d8db9b33a8c3a/gls_title_image.png)
 # GLS Shipping (Official) für Magento 2
 
-Die Extension GLS Shipping (Official) für Magento 2 bietet ihnen verschiedene Versandarten im Bestellprozess an. Die anschließende Bestellabwicklung mit GLS-Paketscheindruck kann direkt aus Magento heraus erfolgen. Die Extension integriert dazu die GLS WebAPI für die Paketverarbeitung und -stornierung in den Auftragsverarbeitungs Workflow von Magento.
-
-Bitte beachte, GLS Shipping ist ein Plugin für Kunden der **GLS Germany GmbH & Co. OHG**.
-
+Anbieter des Plugins: **GLS Germany GmbH & Co. OHG**
 
 ## Inhalt
 
 [[_TOC_]]
+
+
+## Gegenstand des Plugins
+
+Die Extension GLS Shipping (Official) für Magento 2 bietet ihnen verschiedene Versandarten im Bestellprozess an. Die anschließende Bestellabwicklung mit GLS-Paketscheindruck kann direkt aus Magento heraus erfolgen. Die Extension integriert dazu die GLS WebAPI für die Paketverarbeitung und -stornierung in den Auftragsverarbeitungs Workflow von Magento.
+
+Bitte beachte, GLS Shipping ist ein Plugin für Kunden der **GLS Germany GmbH & Co. OHG**.
 
 ## Vorbemerkung
 
