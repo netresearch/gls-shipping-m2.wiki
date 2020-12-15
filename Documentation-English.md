@@ -272,8 +272,6 @@ Stores → Configuration → Sales → Shipping Methods → GLS Shipping → Def
 
 > :exclamation: **SCREENSHOT**
 
-> :exclamation: **CHECK FOR TO BE INSERT SECTIONS**
-
 
 ### How to track a shipment
 
