@@ -190,3 +190,39 @@ Creating a cross-border (international) shipment is similar to [domestic shipmen
 
 > :exclamation: **GLS Kontext**
 
+
+### How to access shipping labels
+
+Shipping label PDFs can be accessed either individually per shipment or combined for multiple shipments (mass-action).
+
+To access an individual shipment's labels, go to the shipment details page and click the *Print Shipping Label* button in the *Shipping and Tracking Information* section.
+
+```
+Sales → Shipments → View
+Sales → Orders → View → Shipments → View
+```
+
+![gls_print_label](uploads/d0c5faf7165ef846468f3993188f0645/gls_print_label.png)
+
+![gls_national_label](uploads/7bc9c2b63fb6bb00acaed3e670328360/gls_national_label.png)
+
+To access the shipping labels for multiple shipments at once:
+
+* navigate to either the order list or shipment list,
+* select the desired orders or shipments, and
+* execute the *Print Shipping Labels* mass action.
+
+```
+Sales → Shipments
+```
+
+![gls_print_label_shipments_bulk](uploads/bd975787515a3339d803c07999888576/gls_print_label_shipments_bulk.png)
+
+```
+Sales → Orders
+```
+
+![gls_print_label_orders_bulk](uploads/761bc79a66826a69939813d62f4169f1/gls_print_label_orders_bulk.png)
+
+Please note that only shipping labels which are already stored in the shop system can be accessed.
+
