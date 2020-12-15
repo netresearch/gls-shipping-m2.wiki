@@ -35,3 +35,47 @@ The following information are required to configure the extension:
 * **Contact-ID**
 
 ![gls_account_settings](uploads/267bee7e0d24e3a029427a32bad87de2/gls_account_settings.png)
+
+## Scenarios
+
+The following section describes common use-cases of shipping fulfillment. The individual chapters describe common requirements and how to achieve them.
+
+### How to check out with GLS
+
+#### Store configuration
+
+The extension supports shipping from Germany only. It is essential to have the store configuration set up accordingly:
+
+```
+Stores → Configuration → General → General → Store-Information
+```
+
+* Store Name
+* Store Contact Telephone
+
+```
+Stores → Configuration → Sales → Shipping Settings → Origin
+```
+
+* Country (must be Germany)
+* Region / State
+* ZIP / Postal Code
+* City
+* Street Address
+
+Note that all addresses must be valid. Data like "test street 1234" will not work.
+
+#### Rates configuration
+
+In order to offer shipping with GLS to customers, at least one shipping method must be configured and linked to the extension. To configure a shipping method, navigate to the *Shipping Methods* section. The following example uses the built-in *Flat Rate* shipping method.
+
+Navigate to the *Flat Rate* shipping method configuration:
+
+```
+Stores → Configuration → Sales → Shipping Methods → Flat Rate
+```
+
+The shipping cost is subject to your individual contract. Configure the rates according to the method's capabilities. **This sets the shipping price which will be collected from the customer**.
+
+* Set the display name to be shown in the checkout. 
+* Make sure the method itself (in this example *Flat Rate*) is **not enabled**. The shipping method _GLS Shipping_ uses the values defined here even in the deactivated state. Otherwise, offer this standard Magento shipping method in the checkout additionally in parallel as an independent method (then without GLS linked services).
