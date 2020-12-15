@@ -300,7 +300,7 @@ The extension enables consumers and merchants to track delivery progress directl
 
 The link to [GLS Parcel tracking](https://gls-group.eu/GROUP/en/parcel-tracking) is displayed in the pop-up window.
 
-> :exclamation: **SCREENSHOT**
+![gls_tracking_information](uploads/0718b0bfb80aeba80302ea1df4fb4f19/gls_tracking_information.png)
 
 
 ### How to batch process shipments (mass-action)
