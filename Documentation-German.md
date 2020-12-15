@@ -1,5 +1,5 @@
 ![gls_title_image](uploads/c0d42ee510fad245789d8db9b33a8c3a/gls_title_image.png)
-# GLS Shipping (Official) für Magento 2!
+# GLS Shipping (Official) für Magento 2
 
 Anbieter des Plugins: **GLS Germany GmbH & Co. OHG**
 
@@ -10,15 +10,14 @@ Anbieter des Plugins: **GLS Germany GmbH & Co. OHG**
 
 ## Gegenstand des Plugins
 
-Die Extension GLS Shipping (Official) für Magento 2 bietet ihnen verschiedene Versandarten im Bestellprozess an. Die anschließende Bestellabwicklung mit GLS-Paketscheindruck kann direkt aus Magento heraus erfolgen. Die Extension integriert dazu die GLS WebAPI für die Paketverarbeitung und -stornierung in den Auftragsverarbeitungs Workflow von Magento.
+Die Extension GLS Shipping (Official) für Magento 2 ermöglicht es Ihnen, GLS als Versandart zusammen mit zubuchbaren Services im Checkout anzubieten. Die anschließende Bestellabwicklung mit GLS-Paketscheindruck erfolgt direkt aus dem Magento-Händlerbereich. Die Extension integriert dazu die GLS WebAPI für die Paketverarbeitung und -stornierung in die Auftragsverarbeitungs von Magento.
 
-Bitte beachte, GLS Shipping ist ein Plugin für Kunden der **GLS Germany GmbH & Co. OHG**.
+Bitte beachten Sie, dass GLS Shipping ein Plugin für Kunden der **GLS Germany GmbH & Co. OHG** mit Versandursprung in Deutschland ist.
 
 ## Vorbemerkung
 
-Bitte beachten Sie, dass in der Dokumentation in deutscher Sprache die benannten Magento Standard Bezeichnungen (z.B. Pfadangaben) je nach dem von Ihnen verwendeten deutschen Sprachpaket leicht abweichen können. Eigene Modul spezifische Übersezungen bringt die Extension selbst mit.
+In der Dokumentation verwendete Bezeichnungen in deutscher Sprache (bspw. Pfadangaben) können je nach verwendetem Sprachpaket leicht abweichen. Beispiel:
 
-Exemplarisch:
 ```
 Stores → Konfiguration → Verkäufe → Versandmethoden
 Stores → Konfiguration → Umsatz → Versandmethoden
@@ -26,21 +25,16 @@ Stores → Konfiguration → Umsatz → Versandmethoden
 
 ## Installation
 
-> :exclamation: **GLS Kontext**
+Die Extension GLS Shipping (Official) für Magento 2 besteht aus mehreren Paketen. Als Integrator erhalten Sie das Composer-Package `gls/shipping-m2` vom [Magento Marketplace](https://marketplace.magento.com/gls-shipping-m2.html). Weitere benötigte Pakete werden als Abhängigkeiten mit installiert. Fahren Sie mit der [Installation über den Magento Extension Manager](https://docs.magento.com/marketplace/user_guide/buyers/install-extension.html) fort oder nutzen Sie die [Befehlszeilen-Installationsprozedur](https://devdocs.magento.com/extensions/install/).
 
-Die Extension GLS Shipping (Official) für Magento 2 besteht aus ... . Als Integrator erhalten Sie das [Composer-Package](...) `...` vom [Magento Marketplace](https://marketplace.magento.com/gls-shipping-m2.html). Fahren Sie mit der [Installation über den Magento Extension Manager](https://docs.magento.com/marketplace/user_guide/buyers/install-extension.html) fort oder nutzen Sie die [Befehlszeilen-Installationsprozedur](https://devdocs.magento.com/extensions/install/).
+Die Schritte zur Installation finden Sie auch in der Datei `README.md` des Moduls.
 
-Weitere Informationen zur Installation des Moduls finden Sie in der Datei `README.md`.
+## Anforderungen für Betrieb
 
-
-## Anforderungen für Produktivbetrieb
-
-Die Extension kommuniziert mit den Webservices der GLS WebAPI. Die Integration kann im Sandbox-Modus getestet werden.
-
-Um die Extension im Produktivbetrieb nutzen zu können, ist ein Vertrag als GLS-Geschäftskunde erforderlich. 
+Die Extension kommuniziert mit der GLS WebAPI. Sowohl für das Testen der Integration im Sandbox-Modus als auch für den Produktivbetrieb ist ein Vertrag als GLS-Geschäftskunde erforderlich. 
 
 Sie sind noch kein GLS-Geschäftskunde und möchten ein individuelles Angebot erhalten? Nutzen Sie einfach die Option, welche für Sie am bequemsten ist:
-* [GLS-Geschäftskunde werden Online Formular](https://www.gls-pakete.de/geschaeftlich-versenden/geschaeftskunde-werden)
+* [Online Formular](https://www.gls-pakete.de/geschaeftlich-versenden/geschaeftskunde-werden)
 * E-Mail an telesales@gls-germany.com
 * +49 (0) 6677 / 646 38 6000 (Mo.–Fr. 8:00 – 17:00 Uhr)
 
