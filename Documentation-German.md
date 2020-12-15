@@ -111,29 +111,9 @@ Wählen Sie im Abschnitt _Checkout-Darstellung_ die Offline-Versandart aus, die 
 
 ### Nutzung von Nachnahme (Cash on Delivery, CoD)
 
-GLS Shipping bietet die Zustellung von Paketsendungen per Nachnahme (Cash on Delivery) an. Der eingezogene Betrag wird auf das im GLS Buisness Customer Portal hinterlegte Standard-Bankkonto überwiesen.
+GLS Shipping bietet die Zustellung von Paketsendungen per Nachnahme (Cash on Delivery) an. 
 
-#### Bankkonto einrichten
-
-> :exclamation: Kontext bei GLS ???
-
-Gehen Sie im xxx Geschäftskundenportal in den Abschnitt:
-
-```
-Versenden → Administration → Nachnahmeeinstellungen
-```
-
-> :exclamation: Screenshot -> ![de__cod_bank_account](uploads/a1b91b7458fc3be478ef501f91534d36/de__cod_bank_account.png)
-
-Um eingehende Zahlungen den Bestellungen zuordnen zu können, kann in der Modulkonfiguration der *Verwendungszweck* (mit Platzhaltern) eingegeben werden. Diese Informationen erscheinen auf dem Kontoauszug.
-
-```
-Stores → Konfiguration → Verkäufe → Versandeinstellungen → Sendungsverarbeitung → Verwendungszweck Nachnahmezahlung
-```
-
-> :exclamation: Screenshot -> ![de__cod_reason_for_payment](uploads/766e52969ca9e5df525c39a0e96e70b4/de__cod_reason_for_payment.png)
-
-> Beachten Sie, dass der GLS Shipping Webservice hier maximal 70 Zeichen akzeptiert. Konfigurieren Sie die Platzhalter so, dass die Gesamtlänge diese Grenze nicht überschreitet. Anderenfalls werden Teile des Verwendungszwecks abgeschnitten.
+Der eingezogene Betrag wird auf das im GLS Buisness Customer Portal hinterlegte Standard-Bankkonto überwiesen. Bitte wenden Sie sich an Ihren zuständigen GLS Kontakt, um Ergänzungen oder Änderungen hinsichtlich Ihres hinterlegten Bankkontos zu bewirken.
 
 #### Zahlarten zuweisen
 
