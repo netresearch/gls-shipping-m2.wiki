@@ -108,7 +108,9 @@ The collected amount will be transferred to the standard bank account deposited 
 
 #### Assign payment methods
 
-In the module configuration, the desired payment method(s) must be linked to Cash on Delivery payments. If the customer places an order with one of these methods, a CoD indicator (...) will be visible on the shipping label, and the courier will collect the payment from the recipient.
+In the module configuration, the desired payment method(s) must be linked to Cash on Delivery payments. If the customer places an order with one of these methods, a CoD indicator (*CASHSERVICE*) will be visible on the shipping label, and the courier will collect the payment from the recipient.
+
+![gls_cod_printonlabel](uploads/aafce94b68db7a9f2b395ee843ac4dff/gls_cod_printonlabel.png)
 
 ```
 Stores → Configuration → Sales → Shipping Settings → Parcel Processing
@@ -118,7 +120,7 @@ Select your desired *Cash On Delivery Payment Methods*.
 
 ![gls_cod_settings](uploads/58313b65e19594e84d48c4e023cb4121/gls_cod_settings.png)
 
-The payment methods marked as *Cash on Delivery* will automatically be disabled in checkout if
+The payment methods marked as *Cash on Delivery* will automatically be disabled in the checkout if
 
 * CoD payment is not supported in the customer destination country, or
 * incompatible value-added services are selected (e.g. delivery to a neighbor).
