@@ -311,7 +311,7 @@ Both variants require product attributes and module configuration defaults (addi
 
 To process a list of orders manually, navigate to the order list, select the orders to process, and use the *Create Shipments* mass action:
 
-> :exclamation: **SCREENSHOT**
+![gls_shipments_grid_mass_create](uploads/ca971c3b5d904836d2e20ddbbb3cba05/gls_shipments_grid_mass_create.png)
 
 To process all pending orders automatically
 
