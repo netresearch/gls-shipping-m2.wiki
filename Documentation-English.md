@@ -393,7 +393,7 @@ The *Label Status* column in the orders grid indicates when a label creation fai
 
 ### Review response messages
 
-Error responses from the DHL Paket web service are added to the order comments history.
+Error responses from the GLS web service are added to the order comments history.
 
 > :exclamation: **SCREENSHOT**
 
