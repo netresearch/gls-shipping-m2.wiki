@@ -252,12 +252,12 @@ Value-added services are only available for users in checkout. They cannot be bo
 
 Besides the optional value-added services for users (available during checkout), the extension allows merchants to book [additional services for shipments](https://www.gls-pakete.de/en/business-shipping/national-shipment):
 
-![gls_addional_services_merchant_popup](uploads/043e205610c1070757ddc4efff00382a/gls_addional_services_merchant_popup.png)
-
 * With *LetterboxService*, GLS delivers directly to the mailbox without the recipient's signature, if desired.
 * With the *inserted GLS returns label*, you create the returns bill directly with the label creation and can place it directly in the parcel. For the return process, the recipient can drop off his package at any of the more than 5,500 GLS ParcelShops.
 
 When creating a shipping label via the packaging popup, merchants can select which services to book with a shipment:
+
+![gls_addional_services_merchant_popup](uploads/043e205610c1070757ddc4efff00382a/gls_addional_services_merchant_popup.png)
 
 To simplify recurring selection of services, default settings can be configured in module configuration.
 
