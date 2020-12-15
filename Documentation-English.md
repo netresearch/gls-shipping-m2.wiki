@@ -78,7 +78,7 @@ Stores → Configuration → Sales → Shipping Methods → Flat Rate
 The shipping cost is subject to your individual contract. Configure the rates according to the method's capabilities. **This sets the shipping price which will be collected from the customer**.
 
 * Set the display name to be shown in the checkout. 
-* Make sure the method itself (in this example *Flat Rate*) is **not enabled**. The shipping method _GLS Shipping_ uses the values defined here even in the deactivated state. Otherwise, offer this standard Magento shipping method in the checkout additionally in parallel as an independent method (then without GLS linked services).
+* Make sure the method itself (in this example *Flat Rate*) is **not enabled**. The shipping method *GLS Shipping* uses the values defined here even in the deactivated state. Otherwise, offer this standard Magento shipping method in the checkout additionally in parallel as an independent method (then without GLS linked services).
 
 ![gls_flatrate_settings](uploads/b27aaad39c58f2e533972e5b78f74608/gls_flatrate_settings.png)
 
@@ -99,3 +99,9 @@ In the *General Settings* section, enable the shipping method by tick on the che
 In the *Checkout Presentation* group, select the offline shipping method to be used for rates calculation (in this example: *Flat Rate*).
 
 ![gls_checkout_display](uploads/ae3044ac3bddc374e5dd951a4f22b1a4/gls_checkout_display.png)
+
+#### How to use Cash on Delivery
+
+GLS Shipping offers cash on delivery for parcel shipments.
+
+The collected amount will be transferred to the standard bank account deposited in the GLS Business Customer Portal. Please contact your responsible GLS contact to make additions or changes regarding your deposited bank account.
