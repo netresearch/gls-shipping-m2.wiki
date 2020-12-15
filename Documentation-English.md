@@ -387,6 +387,44 @@ If logging has been enabled, the GLS log files in the Magento log directory may 
 
 > :exclamation: **CHECK FOR TO BE INSERT SECTIONS**
 
+## Troubleshooting
+
+The *Label Status* column in the orders grid indicates when a label creation failed. This section describes different ways to track down and fix error causes. In case of any questions not answered in this section, please have a look at the [Support Portal (FAQ)](http://gls.support.netresearch.de/).
+
+### Review response messages
+
+Error responses from the DHL Paket web service are added to the order comments history.
+
+> :exclamation: **SCREENSHOT**
+
+> :exclamation: **CHECK FOR TO BE INSERT SECTIONS**
+
+
+### Review log files
+
+> :exclamation: **GLS Kontext**
+
+The extension can be configured to log web service communication. Navigate to the module configuration and enable logging.
+
+```
+Stores → Configuration → Sales → Shipping Methods → GLS Shipping → General Settings → Logging
+Stores → Configuration → Sales → Shipping Methods → GLS Shipping → General Settings → Log Level
+```
+
+The *Log Level* setting allows to filter the messages by severity:
+
+* Errors: Requests that failed to create a label
+* Info: *Errors* + *Warnings* + Requests that succeeded to create a label with no issues
+  * Please note: This log level should only be set when solving problems, as this can lead to very large log files!
+
+> :exclamation: **SCREENSHOT**
+
+Log files can be found in the Magento log directory:
+
+* `var/log/gls_paket.log`
+
+> :exclamation: **CHECK FOR TO BE INSERT SECTIONS**
+
 ## Uninstallation
 
 Please see the file `README.md` for detailed uninstallation instructions.
