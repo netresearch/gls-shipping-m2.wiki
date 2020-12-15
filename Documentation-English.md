@@ -269,6 +269,102 @@ Stores → Configuration → Sales → Shipping Methods → GLS Shipping → Def
 
 > :exclamation: **CHECK FOR TO BE INSERT SECTIONS**
 
+
+### How to track a shipment
+
+The extension enables consumers and merchants to track delivery progress directly within the application. The tracking popup can be accessed through the following paths:
+
+* Admin panel users:
+
+  ```
+  Sales → Orders → View → Shipping & Handling Information Section → Track Order
+  Sales → Orders → View → Shipments → View → Shipping and Tracking Information Section → Track this shipment
+  Sales → Orders → View → Shipments → View → Shipping and Tracking Information Section → [Tracking Number]
+  Sales → Shipments → View → Shipping and Tracking Information Section → Track this shipment
+  Sales → Shipments → View → Shipping and Tracking Information Section → [Tracking Number]
+  ```
+* Registered users in shop frontend:
+
+  ```
+  My Account → My Orders → Order Shipments → Track All Shipments
+  My Account → My Orders → Order Shipments → Track this shipment
+  My Account → My Orders → Order Shipments → [Tracking Number]
+  ```
+* Guests in shop frontend:
+
+  ```
+  Orders and Returns → Order Shipments → Track All Shipments
+  Orders and Returns → Order Shipments → Track this shipment
+  Orders and Returns → Order Shipments → [Tracking Number]
+  ```
+
+The link to [GLS Parcel tracking](https://gls-group.eu/GROUP/en/parcel-tracking) is displayed in the pop-up window.
+
+> :exclamation: **SCREENSHOT**
+
+
+### How to batch process shipments (mass-action)
+
+Creating shipments manually can be time-consuming for merchants with a high shipment volume. To solve this problem, the extension allows batch processing shipments either manually or fully automated.
+
+Both variants require product attributes and module configuration defaults (additional services, customs settings, etc.) to be properly set. Shipments that require merchant interaction (e.g. because item weight is not configured in the catalog) cannot be mass-processed.
+
+To process a list of orders manually, navigate to the order list, select the orders to process, and use the *Create Shipments* mass action:
+
+> :exclamation: **SCREENSHOT**
+
+To process all pending orders automatically
+
+* [set up cron](https://devdocs.magento.com/guides/v2.3/config-guide/cli/config-cli-subcommands-cron.html#create-or-remove-the-magento-crontab) and
+* configure automated shipping label processing via
+
+```
+Stores → Configuration → Sales → Shipping Settings → Batch Processing
+```
+
+When using cron for fully automated processing, it is highly recommended to keep an eye on shipment statuses to avoid accumulation of failed label requests.
+
+
+### How to cancel a shipment
+
+> :exclamation: **GLS Kontext**
+
+Labels created via the GLS web service are liable for costs as soon as they are manifested – no matter if they end up being used or not. The shipment manifestation happens automatically every day in the GLS Business Customer Portal.
+
+As long as shipment orders are not manifested, they can be cancelled at no charge. To cancel a shipment's labels, go to the shipment details page and click the *Cancel Labels* button in the main actions toolbar:
+
+```
+Sales → Shipments → View
+Sales → Orders → View → Shipments → View
+```
+
+If the cancellation of the shipment's tracking numbers did not entirely fail at the web service, then all GLS labels and tracks created for this shipment will be cancelled and removed. It is not possible to cancel individual labels of a multi-package shipment because Magento does not allow to recreate them individually.
+
+Note that in the rare case of partial success (i.e. some of the shipment's tracking numbers could be cancelled but others could not) the labels and tracks will still be deleted from the system.
+
+
+### How to review order fulfillment status
+
+The Magento order status does not reflect whether or not a shipping *label* was created for an order. To overcome this, the extension introduces a separate *Label Status* column to the order list. The possible statuses are:
+
+* *Pending*: Shipping labels for the order were either cancelled or not yet created. (grey)
+* *Partial*: Shipping labels were successfully created for some order items. (yellow)
+* *Processed*: Shipping labels were successfully created for all order items. (green)
+* *Failed*: Shipping labels were requested but not successfully created. (red)
+
+To display the label status column, enable it in the *Columns* grid action:
+
+> :exclamation: **SCREENSHOT**
+
+To search for particular statuses, select them in the *Filters* grid action:
+
+> :exclamation: **SCREENSHOT**
+
+The icon shows the respective label status at first glance:
+
+> :exclamation: **SCREENSHOT**
+
+
 ## Data privacy
 
 > :exclamation: **GLS Kontext**
