@@ -195,6 +195,8 @@ Creating a cross-border (international) shipment is similar to [domestic shipmen
 
 Shipping label PDFs can be accessed either individually per shipment or combined for multiple shipments (mass-action).
 
+#### Print individual shipment's labels
+
 To access an individual shipment's labels, go to the shipment details page and click the *Print Shipping Label* button in the *Shipping and Tracking Information* section.
 
 ```
@@ -205,6 +207,8 @@ Sales → Orders → View → Shipments → View
 ![gls_print_label](uploads/d0c5faf7165ef846468f3993188f0645/gls_print_label.png)
 
 ![gls_national_label](uploads/7bc9c2b63fb6bb00acaed3e670328360/gls_national_label.png)
+
+#### Print multiple shipment's labels
 
 To access the shipping labels for multiple shipments at once:
 
