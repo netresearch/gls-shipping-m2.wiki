@@ -1,4 +1,3 @@
-[gls_group_gls_logo_svg.svg](uploads/f4c2f7c14a005abea1e76ab50bafd600/gls_group_gls_logo_svg.svg)
 ![gls_title_image](uploads/c0d42ee510fad245789d8db9b33a8c3a/gls_title_image.png)
 # GLS Shipping (Official) für Magento 2!
 
