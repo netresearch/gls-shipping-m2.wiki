@@ -108,13 +108,13 @@ In diesem Bereich können Sie bei Bedarf auch den Titel der Versandart ändern, 
 
 ### Nutzung von Nachnahme (Cash on Delivery, CoD)
 
-GLS Shipping bietet die Zustellung von Paketsendungen per Nachnahme (Cash on Delivery) an. 
+GLS bietet die Zustellung von Paketsendungen per Nachnahme (Cash on Delivery) an. 
 
-Der eingezogene Betrag wird auf das im GLS Buisness Customer Portal hinterlegte Standard-Bankkonto überwiesen. Bitte wenden Sie sich an Ihren zuständigen GLS Kontakt, um Ergänzungen oder Änderungen hinsichtlich Ihres hinterlegten Bankkontos zu bewirken.
+Der eingezogene Betrag wird auf das im GLS Business Customer Portal hinterlegte Standard-Bankkonto überwiesen. Bitte wenden Sie sich an Ihren zuständigen GLS-Kontakt, um Ergänzungen oder Änderungen hinsichtlich der hinterlegten Bankdaten zu bewirken.
 
 #### Zahlarten zuweisen
 
-In der Standardkonfiguration von Magento müssen Zahlungsarten eindeutig als Nachnahmezahlungen definiert sein. Wenn der Kunde eine Bestellung mit einer dieser Zahlarten aufgibt, ist auf dem Versandetikett ein Nachnahme-Indikator (:exclamation: **GLS Kontext**) zu sehen, und der Paketbote holt die Zahlung beim Empfänger ab.
+Installierte Zahlsarten müssen für die Verwendung mit GLS Shipping eindeutig als Nachnahmezahlungen gekennzeichnet sein. Wenn der Kunde eine Bestellung mit einer dieser Zahlarten aufgibt, dann ist auf dem Versandetikett ein Nachnahme-Indikator zu sehen, und der Paketbote holt die Zahlung beim Empfänger ab.
 
 ```
 Stores → Konfiguration → Verkäufe → Versandeinstellungen → Sendungsverarbeitung → Nachnahmezahlungsmethoden
@@ -124,9 +124,9 @@ Wählen Sie die Zahlart(en) für Nachnahmezahlungen aus.
 
 ![gls_cod_settings](uploads/66c2cde7ffa94ba44523c891d631ae6b/gls_cod_settings.png)
 
-Zahlarten, die hier mit Nachnahme verknüpft wurden, werden im Checkout automatisch ausgeblendet, wenn:
-* Nachnahmezahlungen für das Empfängerland nicht verfügbar sind, oder
-* Zusatzservices gewählt wurden, die mit Nachnahme nicht kompatibel sind (z.B. Zustellung an Nachbarn)
+Beachten Sie, dass Zahlarten, die als Nachnahme gekennzeichnet sind, im Checkout automatisch ausgeblendet werden, wenn:
+* Nachnahmezahlungen für das Empfängerland nicht verfügbar sind oder
+* Zusatzservices gewählt wurden, die mit Nachnahme nicht kompatibel sind (z.B. Zustellung an Ablageort)
 
 > Beachten Sie, dass Nachnahmesendungen nicht in mehrere Teilsendungen (Partial Shipments) aufgeteilt werden können.
 
