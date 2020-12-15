@@ -27,3 +27,11 @@ You are not yet a GLS business customer and would like to receive an individual 
 * [Become a GLS business customer online form](https://www.gls-pakete.de/en/business-shipping/become-a-business-customer)
 * eMail to telesales@gls-germany.com
 * +49 (0) 6677 / 646 38 6000 (Mon.–Fri. 8:00 a.m. to 5:00 p.m.)
+
+The following information are required to configure the extension:
+* **GLS WebAPI User**
+* **Password**
+* **Customer-ID**
+* **Contact-ID**
+
+![gls_account_settings](uploads/267bee7e0d24e3a029427a32bad87de2/gls_account_settings.png)
