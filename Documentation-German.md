@@ -395,7 +395,7 @@ Bei Nutzung der Massenaktion "Sendungen erstellen" werden die Fehlerursachen fü
 
 Zudem werden Fehlermeldungen im Rahmen der Massenverarbeitung zu den Bestellkommentaren hinzugefügt, was insbesondere bei der vollautomatischen Sendungserstellung mittels Cron-Job nützlich ist.
 
-![gls_error_message_comments_history](uploads/70d197e10525a1d1cda45516bf8532ec/gls_error_message_comments_history.png)
+![gls_error_message_comments_history](uploads/dbc91a6e88c8981eba3c4d62d611b7be/gls_error_message_comments_history.png)
 
 ### Log-Dateien prüfen
 
