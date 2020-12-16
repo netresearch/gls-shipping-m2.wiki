@@ -385,7 +385,7 @@ When requesting shipping labels via the orders grid's mass action, then possible
 
 During bulk label creation, error messages are also added to the respective order's comments history. This is helpful in fully automated cron context where no user interaction happens.
 
-![gls_error_message_packaging_popup](uploads/5e01a431350bdb5155c9643341396d74/gls_error_message_packaging_popup.png)
+![gls_error_message_comments_history](uploads/03bef2004e86bc846740bebeb744423b/gls_error_message_comments_history.png)
 
 ### Review Log Files
 
