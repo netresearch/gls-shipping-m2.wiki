@@ -263,6 +263,8 @@ Um die wiederholte Service-Auswahl zu vereinfachen, können Vorgabewerte für "L
 Stores → Konfiguration → Verkäufe → Versandmethoden → GLS Shipping → Standardeinstellungen für die Paketscheinerstellung
 ```
 
+![gls_addional_services_merchant](uploads/ccd8ef1455e331051bf6abdb3bcf11aa/gls_addional_services_merchant.png)
+
 ![gls_national_label_retoure](uploads/79ba78ab3eba5a9897b93c3848143fd1/gls_national_label_retoure.png)
 
 Als Empfänger der Retoure wird standardmäßig der in der Store-Konfiguration eingestellte Versandursprung an die GLS WebAPI übertragen. Sollten Sie eine davon abweichende Adresse für Rücksendungen verwenden wollen, können Sie die Einstellung "Verwende alternative Adresse für Retouren" in der Modulkonfiguration anwählen und dort Ihre Rücksendeadresse hinterlegen.
