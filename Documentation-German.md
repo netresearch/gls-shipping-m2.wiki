@@ -170,7 +170,7 @@ Stores → Konfiguration → Verkäufe → Versandeinstellungen → Sendungsvera
 
 > :exclamation: Screenshot ergänzen
 
-> Wenn bereits eine Sendung (Lieferung) ohne Buchung eines Paketscheins erstellt wurde, können Sie das Packaging-Popup auch nachträglich aufrufen:
+Wenn bereits eine Sendung (Lieferung) ohne Buchung eines Paketscheins erstellt wurde, können Sie das Packaging-Popup auch nachträglich aufrufen:
 
 ```
 Verkäufe → Lieferungen → Anzeigen → Versand und Tracking Information → Versandetikett erstellen...
@@ -189,12 +189,13 @@ Stores → Konfiguration → Verkäufe → Versandmethoden → GLS Shipping → 
 
 Auf die Versandlabel-PDFs kann einzeln oder gesammelt für mehrere Lieferungen zugegriffen werden (Massenaktion).
 
-Um das Label für eine einzelne Lieferung zu öffnen, gehen Sie auf die Lieferungs-Detailseite und klicken Sie im Abschnitt _Versand und Tracking-Informationen_ auf _Versandaufkleber drucken_.
+Um das Label für eine einzelne Lieferung zu öffnen, gehen Sie auf die Lieferungs-Detailseite und klicken Sie im Abschnitt _Versand und Tracking-Informationen_ auf _Versandetikett drucken_.
 
 ```
 Verkäufe → Lieferungen → Ansehen
 Verkäufe → Bestellungen → Ansehen → Lieferungen → Ansehen
 ```
+
 ![gls_print_label](uploads/56a31abcbe31c9c455d6370a51cc8d8e/gls_print_label.png)
 
 ![gls_national_label](uploads/fb12399b642bd2281a3ac224bc846095/gls_national_label.png)
@@ -216,8 +217,7 @@ Verkäufe → Bestellungen
 
 > :exclamation: **Screenshot GLS Kotext**->
 
-Beachten Sie bitte, dass hiermit nur die Versandlabel geöffnet werden können, die bereits im Shopsystem angelegt sind.
-
+Beachten Sie bitte, dass hiermit nur die Versandlabel geöffnet werden können, die bereits im Shopsystem von der GLS WebAPI abgerufen worden sind.
 
 ### Zubuchbare Services (für Käufer)
 
