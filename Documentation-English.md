@@ -378,7 +378,7 @@ When requesting a shipping label manually via the packaging popup, then possible
 
 When requesting shipping labels via the orders grid's mass action, then possible GLS WebAPI error messages are displayed at the top of the page.
 
-> :exclamation: **SCREENSHOT**
+![gls_error_message_orders_grid](uploads/159ef6a6b08bc489c4acffb95017428a/gls_error_message_orders_grid.png)
 
 During bulk label creation, error messages are also added to the respective order's comments history. This is helpful in fully automated cron context where no user interaction happens.
 
