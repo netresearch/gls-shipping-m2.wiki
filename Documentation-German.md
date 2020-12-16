@@ -80,7 +80,7 @@ Stores → Konfiguration → Verkäufe → Versandarten → Flat Rate (Einheitsp
 
 Konfigurieren Sie die Kosten entsprechend der Optionen der Versandart. Hier wird der Versandpreis festgelegt, der dem Käufer berechnet werden wird. Stellen Sie sicher, dass die für _GLS Shipping_ zu verwendende Versandart (in diesem Beispiel _Flat Rate_ / _Einheitspreis_) **nicht aktiviert** ist. _GLS Shipping_ bedient sich der hier definierten Werte auch im deaktivierten Zustand. Andernfalls bieten Sie diese Versandmethode im Checkout zusätzlich parallel als eigenständige Methode (dann ohne die Möglichkeit, nachfolgend GLS-Paketscheine zu erstellen) an.
 
-![gls_flatrate_settings](uploads/c18c86606c218d42268bbe3fd33a8ae0/gls_flatrate_settings.png)
+![gls_flatrate_settings](uploads/6e5be0bc0444ff49f2756c997998b478/gls_flatrate_settings.png)
 
 Die Vorbereitung anderer Versandmethoden für die Verwendung mit GLS Shipping ist gleichermaßen vorzunehmen. Es kann nur eine Versandmethode mit GLS Shipping verknüpft werden.
 
