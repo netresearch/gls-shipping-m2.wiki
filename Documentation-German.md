@@ -216,13 +216,13 @@ Zum gemeinsamen Öffnen der Paketscheine mehrerer Lieferungen
 Verkäufe → Lieferungen
 ```
 
-![gls_shipments_grid_mass_print](uploads/8ec0bb6fce96f3cf3540f68d3795b289/gls_shipments_grid_mass_print.png)
+![gls_print_label_shipments_bulk](uploads/4add66551b4d1f9c0ac34379c2fa6208/gls_print_label_shipments_bulk.png)
 
 ```
 Verkäufe → Bestellungen
 ```
 
-> :exclamation: **Screenshot GLS Kontext**->
+![gls_print_label_orders_bulk](uploads/bd7a66b3c344bbd46e228e59c4a9cab4/gls_print_label_orders_bulk.png)
 
 > Beachten Sie, dass hiermit nur die Versandlabel geöffnet werden können, die bereits von der GLS WebAPI abgerufen worden sind.
 
