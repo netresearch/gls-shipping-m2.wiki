@@ -387,15 +387,15 @@ Die Spalte *Label Status* in der Bestellliste zeigt an, wenn die Paketscheinerst
 
 Wenn Sie eine Bestellung manuell über das Packaging-Popup versenden, wird die Webservice-Fehlermeldung sofort angezeigt.
 
-  > :exclamation: Screenshot -> ![de__error_message_packaging_popup](uploads/af721e668f9f08f3c4910b28290851ee/de__error_message_packaging_popup.png)
+![gls_error_message_packaging_popup](uploads/98cf14ada593c6bcf8d5a13c500ffb69/gls_error_message_packaging_popup.png)
 
 Bei Nutzung der Massenaktion "Sendungen erstellen" werden die Fehlerursachen für die jeweilige Bestellung über der Bestellliste angezeigt.
 
-  > :exclamation: Screenshot -> ![de__error_message_orders_grid](uploads/35abbca43771acd173478790af4c2a8e/de__error_message_orders_grid.png)
+![gls_error_message_orders_grid](uploads/5935b867545b888eca09173de5bc8124/gls_error_message_orders_grid.png)
 
 Zudem werden Fehlermeldungen im Rahmen der Massenverarbeitung zu den Bestellkommentaren hinzugefügt, was insbesondere bei der vollautomatischen Sendungserstellung mittels Cron-Job nützlich ist.
 
-> :exclamation: Screenshot -> ![de__error_message_comments_history](uploads/66c31b5d7aada044c9c4cfbce53b3837/de__error_message_comments_history.png)
+![gls_error_message_comments_history](uploads/70d197e10525a1d1cda45516bf8532ec/gls_error_message_comments_history.png)
 
 ### Log-Dateien prüfen
 
