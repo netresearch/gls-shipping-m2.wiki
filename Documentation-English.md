@@ -92,7 +92,7 @@ In the *General Settings* section, enable _GLS Shipping_ by ticking the checkbox
 
 ![gls_general_settings_activation](uploads/6a47647b73dc8d2b0a2777cb1de11eea/gls_general_settings_activation.png)
 
-In the *Checkout Presentation* group, select the offline shipping method to be used for rates calculation (in this example: *Flat Rate*).
+In the *Checkout Presentation* group, select the offline shipping method to be used for rates calculation (in this example: *Flatrate*).
 
 ![gls_checkout_display](uploads/ae3044ac3bddc374e5dd951a4f22b1a4/gls_checkout_display.png)
 
@@ -123,70 +123,69 @@ Please note that payment methods marked as cash on delivery payment will be disa
 
 > Note that orders with CoD payment cannot be split into multiple partial shipments.
 
-### How to create a domestic shipping label
+### How to Create a Domestic Shipping Label
 
-When the [module configuration](#how-to-check-out-with-gls-shipping) is completed, orders can be placed using the GLS shipping method.
+As soon as the [module configuration](#how-to-check-out-with-gls-shipping) was completed, orders can be placed using the GLS shipping method.
 
 ![gls_orders_grid](uploads/6552eb9f36a5c520c63c33a72d14ec2c/gls_orders_grid.png)
 
-In order to retrieve a shipping label, a *shipment* must be created in the admin panel.
-
-Navigate to the *New Shipment* page, select the items to ship. Adjust the quantities if you do not want to send the entire items of the order at once. Check the *Create Shipping Label* shipment option and push the *Submit Shipment…* button.
+In order to retrieve a GLS shipping label, open one of these orders in the Magento admin panel and navigate to the *New Shipment* page. Specify the item quantities to ship and check the *Create Shipping Label* box.
 
 ```
 Sales → Orders → View → Ship
 ```
 
+When clicking the *Submit Shipment…* button, the GLS packaging popup opens. This form allows to allocate the shipment's items to parcels and to specify further shipping options.
+
 ![gls_new_shipment](uploads/3844f0a806e5f0009de6c5e9cfd62841/gls_new_shipment.png)
-
-When clicking the *Submit Shipment…* button, the GLS packaging popup opens. This form allows to allocate the shipment's items to parcels and specify the parameters.
-
-![gls_packaging_popup_domestic](uploads/f6c32269b6279b9101f71a680c9505a4/gls_packaging_popup_domestic.png)
 
 > Note that item allocation to different parcels will result in multiple shipping labels with no reference to each other. So-called *multi-colli* shipments are currently not supported by GLS.
 
-The GLS packaging popup is prefilled with default values from the catalog (product attributes) and store configuration. If everything is set up properly, the shipping label is just one click away: Review the package parameters and submit using the *Create Shipping Label* button.
+The packaging popup is prefilled with default values from the catalog (product attributes, e.g. weight) and store configuration (e.g. weight unit). If everything is set up properly, the shipping label is just one click away: Review the form items and submit using the *Create Shipping Label* button.
 
-For domestic shipments, the most important parameters are
+![gls_packaging_popup_domestic](uploads/f6c32269b6279b9101f71a680c9505a4/gls_packaging_popup_domestic.png)
+
+For domestic shipments, the most important parameters are:
 
 * item weight
-* shipping product
 * package tare weight
 
-The item weight can be managed in the product catalog:
+It is not necessary to specify these weight properties for every order again. The product weight can be prepared in the catalog and the tare weight can be specified in the module configuration:
 
 ```
 Catalog → Products → Edit → Weight
 ```
+
 ![gls_product_weight](uploads/f8ca832f317e94e14cbe13504b00a691/gls_product_weight.png)
-
-For domestic orders, the following products are available:
-
-**[BusinessParcel](https://www.gls-pakete.de/en/business-shipping/national-shipment)** for shipments up to 40 kilograms
-
-* Width: max. 80 cm | Height: max. 60 cm | Length: max. 200 cm | Girth: max. 300 cm (circumference of the parcel plus longest side)
-
-Package weight and dimensions can be configured in the module configuration:
 
 ```
 Stores → Configuration → Sales → Shipping Settings → Parcel Processing → Packages
 ```
 
-> If a shipment has already been created without booking a GLS shipping label, the packaging popup can be accessed again from the shipment details page:
+> :exclamation: add screenshot
+
+The sender's address printed on the shipping label is part of your (external) GLS account settings. In order to use the configured shipping origin as shipper address instead, check the option "Use Alternative Shipper Address" in the module configuration:
+
+```
+Stores → Configuration → Sales → Delivery Methods → GLS Shipping → Defaults for Label Creation
+```
+
+In case a shipment was already created without booking a GLS shipping label, the packaging popup can be accessed again from the shipment details page:
 
 ```
 Sales → Shipments → View → Shipping and Tracking Information → Create Shipping Label...
 Sales → Orders → View → Shipments → View → Shipping and Tracking Information → Create Shipping Label...
 ```
 
-### How to create international shipping labels
+### How to Create International Shipping Labels
 
-Creating a cross-border (international) shipment is similar to [domestic shipments](#how-to-create-a-domestic-shipping-label).
+Creating a cross-border (international) shipment is similar to [domestic shipments](#how-to-create-a-domestic-shipping-label). In the packaging popup, the additional form field _Incoterm_ appears. A default value for this field can be set via module configuration:
 
-> :exclamation: **GLS Kontext**
+```
+Stores → Configuration → Sales → Delivery Methods → GLS Shipping → Defaults for Label Creation → Incoterm
+```
 
-
-### How to access shipping labels
+### How to Access Shipping Labels
 
 Shipping label PDFs can be accessed either individually per shipment or combined for multiple shipments (mass-action).
 
