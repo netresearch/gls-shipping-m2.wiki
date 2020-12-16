@@ -3,32 +3,33 @@
 
 Plugin provider: **GLS Germany GmbH & Co. OHG**
 
-
-## Table of content
+## Table of Contents
 
 [[_TOC_]]
 
-
 ## Subject
 
-The extension GLS Shipping (Official) for Magento 2 offers them different shipping methods in the ordering process. The subsequent order processing with GLS parcel label can be done directly from Magento Admin Panel. The extension integrates the GLS WebAPI for package processing and cancellation into the order processing workflow of Magento.
+The official plugin _GLS Shipping_ for Magento 2 allows to offer GLS as delivery method together with optional shipping services in checkout. GLS shipping labels can subsequently be created and printed directly from the Magento admin panel. The extension integrates the GLS WebAPI for parcel processing and cancellation into the order processing workflow of Magento.
 
-Please note, GLS Shipping is a plugin for customers of **GLS Germany GmbH & Co OHG**.
+Please note that _GLS Shipping_ is a plugin for customers of **GLS Germany GmbH & Co OHG**.
 
+## Installation
 
-## Requirements for productive operation
+The extension _GLS Shipping_ for Magento 2 consists of multiple packages. As an integrator, you acquire the Composer package `gls/shipping-m2` from the [Magento Marketplace](https://marketplace.magento.com/dhl-shipping-m2.html). Further packages will be installed as dependencies. Proceed with the [installation via Magento Extension Manager](https://docs.magento.com/marketplace/user_guide/buyers/install-extension.html) or follow the [command line installation procedure](https://devdocs.magento.com/extensions/install/).
 
-The extension communicates with the web services of the GLS WebAPI. The integration can be tested in sandbox mode.
+The installation steps can also be found in the `README.md` file included with the module.
 
-To use the extension in productive operation, a contract as GLS business customer is required.
+## Requirements for Operation
+
+The extension communicates with the GLS WebAPI. A GLS business customer contract is required for  testing the integration in sandbox mode as well as using it in production.
 
 You are not yet a GLS business customer and would like to receive an individual offer? Simply use the option which is most convenient for you:
 
-* [Become a GLS business customer online form](https://www.gls-pakete.de/en/business-shipping/become-a-business-customer)
-* eMail to telesales@gls-germany.com
+* [online form](https://www.gls-pakete.de/en/business-shipping/become-a-business-customer)
+* email to telesales@gls-germany.com
 * +49 (0) 6677 / 646 38 6000 (Mon.–Fri. 8:00 a.m. to 5:00 p.m.)
 
-The following information are required to configure the extension:
+The following information is required to configure the extension:
 * **GLS WebAPI User**
 * **Password**
 * **Customer-ID**
@@ -42,7 +43,7 @@ The following section describes common use-cases of shipping fulfillment. The in
 
 ### How to check out with GLS Shipping
 
-#### Store configuration
+#### Store Configuration
 
 The extension supports shipping from Germany only. It is essential to have the store configuration set up accordingly:
 
@@ -65,34 +66,29 @@ Stores → Configuration → Sales → Shipping Settings → Origin
 
 Note that all addresses must be valid. Data like "test street 1234" will not work.
 
-#### Rates configuration
+#### Rates Configuration
 
-In order to offer shipping with GLS to customers, at least one shipping method must be configured and linked to the extension. To configure a shipping method, navigate to the *Shipping Methods* section. The following example uses the built-in *Flat Rate* shipping method.
-
-Navigate to the *Flat Rate* shipping method configuration:
+The extension _GLS Shipping_ does not provide shipping rates calculation on its own. Instead, any installed delivery method can be configured as per individual requirements and linked to GLS. To set up rates for checkout, navigate to the *Delivery Methods* configuration section. The following example uses the built-in *Flat Rate* shipping method.
 
 ```
-Stores → Configuration → Sales → Shipping Methods → Flat Rate
+Stores → Configuration → Sales → Delivery Methods → Flat Rate
 ```
 
-The shipping cost is subject to your individual contract. Configure the rates according to the method's capabilities. **This sets the shipping price which will be collected from the customer**.
-
-* Set the display name to be shown in the checkout. 
-* Make sure the method itself (in this example *Flat Rate*) is **not enabled**. The shipping method *GLS Shipping* uses the values defined here even in the deactivated state. Otherwise, offer this standard Magento shipping method in the checkout additionally in parallel as an independent method (then without GLS linked services).
+Configure the rates according to the method's capabilities. Make sure the method itself (in this example _Flat Rate_) is **not enabled**. Otherwise, the configured rates will be offered to consumers in addition to GLS – but without the option to create shipping labels for the order. _GLS Shipping_ uses the values defined here even in deactivated state.
 
 ![gls_flatrate_settings](uploads/b27aaad39c58f2e533972e5b78f74608/gls_flatrate_settings.png)
 
-Linking for GLS Shipping based on other shipping methods work adequately. Only one shipping method can be linked to GLS Shipping.
+Preparing other delivery methods for use with _GLS Shipping_ works in the same manner. Only one shipping method can be configured to serve as rates provider for _GLS Shipping_ at the same time.
 
-#### Module configuration
+#### Module Configuration
 
-Navigate to the *GLS Shipping* method configuration.
+In order to enable _GLS Shipping_ with the prepared delivery, navigate to the module configuration.
 
 ```
-Stores → Configuration → Sales → Shipping Methods → GLS Shipping
+Stores → Configuration → Sales → Delivery Methods → GLS Shipping
 ```
 
-In the *General Settings* section, enable the shipping method by tick on the checkbox *Offer GLS Shipping as a shipping method in the checkout.* Note that this only controls the shipping method availability in the checkout. Features succeeding order placement (e.g. shipment processing, tracking) are available regardless of this setting.
+In the *General Settings* section, enable _GLS Shipping_ by ticking the checkbox "Offer GLS Shipping as a shipping method in the checkout". Note that this only controls the shipping method availability in checkout. Actions succeeding order placement (shipment processing and tracking) are available regardless of this setting.
 
 ![gls_general_settings_activation](uploads/6a47647b73dc8d2b0a2777cb1de11eea/gls_general_settings_activation.png)
 
@@ -100,33 +96,32 @@ In the *Checkout Presentation* group, select the offline shipping method to be u
 
 ![gls_checkout_display](uploads/ae3044ac3bddc374e5dd951a4f22b1a4/gls_checkout_display.png)
 
-### How to use Cash on Delivery
+The display titles of the delivery method can also be changed here if desired.
 
-GLS Shipping offers cash on delivery for parcel shipments.
+### How to Use Cash on Delivery
 
-The collected amount will be transferred to the standard bank account deposited in the GLS Business Customer Portal. Please contact your responsible GLS contact to make additions or changes regarding your deposited bank account.
+GLS offers cash on delivery payment for parcels.
 
-#### Assign payment methods
+The collected amount will be transferred to the bank account associated with your GLS account. Please contact your GLS account representative to make additions or changes regarding your bank account.
 
-In the module configuration, the desired payment method(s) must be linked to Cash on Delivery payments. If the customer places an order with one of these methods, a CoD indicator (*CASHSERVICE*) will be visible on the shipping label, and the courier will collect the payment from the recipient.
+#### Configure Payment Methods
 
-![gls_cod_printonlabel](uploads/aafce94b68db7a9f2b395ee843ac4dff/gls_cod_printonlabel.png)
+For the use with _GLS Shipping_, installed payment methods must be explicitly marked as cash on delivery method. If the customer places an order with one of these methods, then a CoD indicator (*CASHSERVICE*) will be visible on the shipping label, and the courier will collect the payment from the recipient.
 
 ```
 Stores → Configuration → Sales → Shipping Settings → Parcel Processing
 ```
 
-Select your desired *Cash On Delivery Payment Methods*.
-
 ![gls_cod_settings](uploads/58313b65e19594e84d48c4e023cb4121/gls_cod_settings.png)
 
-The payment methods marked as *Cash on Delivery* will automatically be disabled in the checkout if
+In the field "Cash On Delivery Payment Methods", select those payment methods that should lead to the order amount being collected by GLS. The field "Cash on Delivery Reason for Payment" is used to configure a text that should be used when GLS transfers the collected amount to your bank account. Placeholders will be replaced by the respective order's actual values.
 
-* CoD payment is not supported in the customer destination country, or
-* incompatible value-added services are selected (e.g. delivery to a neighbor).
+Please note that payment methods marked as cash on delivery payment will be disabled during checkout if
+
+* CoD payment is not supported in the customer's destination country, or
+* incompatible value-added services were selected (e.g. place of deposit).
 
 > Note that orders with CoD payment cannot be split into multiple partial shipments.
-
 
 ### How to create a domestic shipping label
 
