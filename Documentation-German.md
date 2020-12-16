@@ -238,7 +238,7 @@ Stores → Konfiguration → Verkäufe → Versandmethoden → GLS Shipping → 
 
 * Der Service _FlexDeliveryService_ überträgt die E-Mail-Adresse des Käufers an GLS. GLS informiert Ihre Empfänger über die voraussichtliche Zustellung und stellt eine Vielzahl an Zustelloptionen zur Verfügung.
 * Mit _DepositService_ können Käufer einen alternativen Ablageort für ihre Lieferung angeben. GLS stellt das Paket am vom Empfänger gewünschten Ort ab.
-* Mit _Guaranteed24Service_ können Käufer die garantierte Zustellung am nächsten Werktag (außer samstags) deutschlandweit mit Ausnahme von Inseln veranlassen.
+* Mit _Guaranteed24Service_ können Käufer die garantierte Zustellung am nächsten Werktag (außer samstags) deutschlandweit mit Ausnahme von Inseln veranlassen. Voraussetzung dafür ist, dass die Bestellung noch am selben Tag an GLS übergeben wird. Bis zu welchem Zeitpunkt Sie dies gewährleisten können stellen Sie in der Modulkonfiguration unter "Späteste Bestellzeit für taggleichen Versand" ein.
 
 Zubuchbare Services können sich auf die tatsächlich anfallenden Versandkosten auswirken. Als Händler haben Sie die Möglichkeit, Preisanpassungen (Auf- oder Abschläge) an Ihre Kunden weiterzureichen. Konfigurieren Sie dazu den gewünschten Betrag in der Modulkonfiguration. Preisanpassungen werden als separate Position im Checkout und in der Bestellung ausgewiesen.
 
