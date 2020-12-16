@@ -189,9 +189,7 @@ Stores → Configuration → Sales → Delivery Methods → GLS Shipping → Def
 
 Shipping label PDFs can be accessed either individually per shipment or combined for multiple shipments (mass-action).
 
-#### Print individual shipment's labels
-
-To access an individual shipment's labels, go to the shipment details page and click the *Print Shipping Label* button in the *Shipping and Tracking Information* section.
+To access an individual shipment's label(s), go to the shipment details page and click the *Print Shipping Label* button in the *Shipping and Tracking Information* section.
 
 ```
 Sales → Shipments → View
@@ -202,11 +200,9 @@ Sales → Orders → View → Shipments → View
 
 ![gls_national_label](uploads/7bc9c2b63fb6bb00acaed3e670328360/gls_national_label.png)
 
-#### Print multiple shipment's labels
+To access the shipping labels for multiple shipments at once
 
-To access the shipping labels for multiple shipments at once:
-
-* navigate to either the order list or shipment list,
+* navigate to either the orders list or shipments list,
 * select the desired orders or shipments, and
 * execute the *Print Shipping Labels* mass action.
 
@@ -224,48 +220,52 @@ Sales → Orders
 
 Please note that only shipping labels which are already stored in the shop system can be accessed.
 
-### How to offer optional value-added services (for recipients)
+### How to Offer Value-added Services to Recipients
 
-GLS Shipping offers package recipients optional value-added services. With the extension merchants can offer these services to the user (recipients) via the module configuration:
+GLS offers optional [value-added services](https://www.gls-pakete.de/en/business-shipping/national-shipment) to parcel recipients. In the module configuration, you can specify which services should be offered in checkout:
 
 ```
-Stores → Configuration → Sales → Shipping Methods → GLS Shipping → Shipping Options for Buyers in Checkout
+Stores → Configuration → Sales → Delivery Methods → GLS Shipping → Shipping Options for Buyers in Checkout
 ```
-
-* The *FlexDeliveryService* transfers the buyer's email address to GLS. GLS informs your recipients about the expected delivery and provides a variety of delivery options.
-* With *DepositService*, users can specify an alternative delivery location for their shipment. GLS will drop off the package at the recipient's desired location.
-* With *Guaranteed24Service* users can order the guaranteed delivery on the next working day (except Saturdays) - Germany-wide.
-
-These optional services increase your delivery probability or may be associated with additional costs. As a merchant, you can optionally assign the use of these services with corresponding price adjustments (surcharges or discounts) for your customers. If used, the price adjustment will be added to or deducted from the buyer's order amount and displayed as a separate line item in the order.
 
 ![gls_checkout_services](uploads/3a894c02004a193314c9cc870210e088/gls_checkout_services.png)
 
-Value-added services are only available for users in checkout. They cannot be booked with admin orders. When creating the shipping label, the user's selection can only be disabled completely. (e.g. for the resolution of conflicts)
+* The *FlexDeliveryService* transfers the buyer's email address to GLS. GLS informs your recipients about the expected delivery and provides a variety of delivery options.
+* With *DepositService*, users can specify an alternative delivery location for their shipment. GLS will drop off the package at the recipient's desired location.
+* With *Guaranteed24Service*, users can order delivery on the next working day (except Saturdays) – Germany-wide, excluding islands. To allow delivery in time, the parcel must be handed over to GLS on the same day. The module configuration setting "Latest Order Time for Same-Day Dispatch" is used to decide whether the service can be offered to the buyer or not.
 
-### How to book optional value-added services (for merchants)
+Additional services may impact the actual shipping cost. As a merchant, you can decide to pass on the cost reduction or surcharge to your customers by specifying adjustment amounts in the module configuration. Shipping cost adjustments will be display as a separate amount in checkout and order totals.
 
-Besides the optional value-added services for users (available during checkout), the extension allows merchants to book [additional services for shipments](https://www.gls-pakete.de/en/business-shipping/national-shipment):
+> Note that discounts are only applied up to the configured shipping amount. That is, the sum of shipping amount and service adjustment will never fall below 0 (zero).
 
-* With *LetterboxService*, GLS delivers directly to the mailbox without the recipient's signature, if desired.
-* With the *inserted GLS returns label*, you create the returns bill directly with the label creation and can place it directly in the parcel. For the return process, the recipient can drop off his package at any of the more than 5,500 GLS ParcelShops.
+The mentioned value-added services are only available for users in checkout. They cannot be booked with admin orders. When creating the shipping label, the user's selection can only be disabled completely. Service details, such as the selected place of deposit cannot be changed.
 
-When creating a shipping label via the packaging popup, merchants can select which services to book with a shipment:
+### How to Book Value-added Services as Merchant
+
+In addition to the value-added services available to parcel recipients, GLS also offers services to parcel senders. The extension _GLS Shipping_ integrates the following services:
+
+* With _LetterboxService_ booked, GLS delivers directly to the mailbox without the recipient's signature, if desired.
+* With _ShopReturnService_ booked, you receive an additional return shipment label to be enclosed with the parcel. In case of a return, the recipient can drop off the parcel at any of the more than 5,500 GLS ParcelShops.
+
+These services can be selected when creating a shipping label via the packaging popup:
 
 ![gls_addional_services_merchant_popup](uploads/043e205610c1070757ddc4efff00382a/gls_addional_services_merchant_popup.png)
 
-To simplify recurring selection of services, default settings can be configured in module configuration.
+To simplify recurring selection of services, default settings can be configured in the module configuration.
 
 ```
-Stores → Configuration → Sales → Shipping Methods → GLS Shipping → Defaults for Label Creation
+Stores → Configuration → Sales → Delivery Methods → GLS Shipping → Defaults for Label Creation
 ```
-
-* *Put the return label in the parcel*
-* *Use LetterboxService*
 
 ![gls_addional_services_merchant](uploads/937d5ba370b659a798f0776e685b05b5/gls_addional_services_merchant.png)
 
 > :exclamation: **SCREENSHOT**
 
+Per default, the address configured as shipping origin will be used as return shipment recipient. To have return shipments sent back to a different address, check the "Use Alternative Returns Address" box in the module configuration and specify the desired address.
+
+```
+Stores → Configuration → Sales → Delivery Methods → GLS Shipping → Defaults for Label Creation
+```
 
 ### How to track a shipment
 
