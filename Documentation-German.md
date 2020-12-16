@@ -132,34 +132,31 @@ Beachten Sie, dass Zahlarten, die als Nachnahme gekennzeichnet sind, im Checkout
 
 ### Erstellen eines nationalen Versandauftrags
 
-Sofern die [Konfiguration der Extension](#checkout-mit-gls-business-shipping) vollständig ist, können Bestellungen mit der Versandart GLS Shipping angelegt werden.
+Sofern die [Konfiguration der Extension](#checkout-mit-gls-shipping) vollständig ist, können Bestellungen mit der Versandart GLS Shipping angelegt werden.
 
 > :exclamation: Screenshot -> ![de__orders_grid](uploads/6d6d434505dd1b72564ad2cb2d14c819/de__orders_grid.png)
 
-Um ein Versandlabel zu erstellen, muss eine _Sendung_ (Lieferung) im Adminpanel erstellt werden.
-
-Navigieren Sie zur Seite _Neue Sendung_, wählen Sie die zu versendenden Artikel aus und aktivieren Sie die Checkbox _Versandetikett erstellen_ (Create shipping labels).
+Für diese Bestellungen erstellen Sie den Paketschein, indem Sie im Administrationsbereich die Bestellung öffnen und anschließend zur Seite _Neue Sendung_ navigieren. Wählen Sie dort die zu versendenden Artikel aus und aktivieren Sie die Checkbox _Versandetikett erstellen_.
 
 ```
 Verkäufe → Bestellungen → Ansehen → Versenden
 ```
 
-Wenn Sie auf die Schaltfläche _Lieferschein erstellen…_ / _Versand übermitteln..._ (Submit shipment) klicken, wird das Packaging-Popup geöffnet. Hier können die Sendungen einzelnen Paketen zugeordnet und die Parameter angegeben werden.
+Wenn Sie auf die Schaltfläche _Lieferschein erstellen…_ / _Versand übermitteln…_ klicken, wird das Packaging-Popup geöffnet. Dort können die für die Sendung ausgewählten Artikel einzelnen Paketen zugeordnet und weitere Sendungsoptionen festgelegt werden.
 
 ![gls_packaging_popup_clicktoopen](uploads/7ce351c6dbc7103a2e1ca4c7d3d912cc/gls_packaging_popup_clicktoopen.png)
 
-> Beachten Sie, dass die Zuordnung von Artikeln zu verschiedenen Paketen zu mehreren Versandlabeln ohne Bezug zueinander führt. Sogenannte *Multi-Colli*-Sendungen werden derzeit nicht von GLS Shipping unterstützt.
+> Beachten Sie, dass die Zuordnung von Artikeln zu verschiedenen Paketen zu mehreren Paketscheinen ohne Bezug zueinander führt. Sogenannte *Multi-Colli*-Sendungen werden derzeit nicht von GLS Shipping unterstützt.
 
-Das Packaging-Popup ist mit Standardwerten aus dem Katalog (Produktattribute z.B. Gewicht) und der Store-Konfiguration vorbelegt. Wenn alles richtig eingestellt ist, ist das Versandetikett nur einen Klick entfernt: Überprüfen Sie die Paket-Einstellungen und klicken Sie auf die Schaltfläche "Versandetikett erstellen".
+Das Packaging-Popup ist mit Standardwerten aus dem Katalog (Produktattribute, z.B. Gewicht) und der Store-Konfiguration (z.B. Gewichtseinheit) vorbelegt. Wenn alles richtig eingestellt ist, ist der Paketschein nur einen Klick entfernt: Überprüfen Sie die Paket-Einstellungen und klicken Sie auf die Schaltfläche "Versandetikett erstellen".
 
 ![gls_packaging_popup](uploads/aa9a50fa28d9406d5c5c5b8c66e07cc1/gls_packaging_popup.png)
 
 Für nationale Sendungen sind die wichtigsten Parameter:
 * Artikelgewicht
-* Versandprodukt
 * Verpackungsgewicht (Tara)
 
-Das Artikelgewicht kann (und sollte) im Produktkatalog verwaltet werden:
+Um diese Angaben nicht für jeden Paketschein im Packaging-Popup erneut ausfüllen zu müssen, sollten die Artikelgewichte im Produktkatalog und das Verpackungsgewicht in der Modulkonfiguration festgelegt werden:
 
 ```
 Katalog → Produkte → Bearbeiten → Gewicht
@@ -167,26 +164,18 @@ Katalog → Produkte → Bearbeiten → Gewicht
 
 ![gls_product_weight](uploads/57668af98894a2b7a59651ca91fca1d6/gls_product_weight.png)
 
-Für nationale Sendungen stehen folgende Versandprodukte zur Verfügung:
-
-> :exclamation: **GLS Kontext**
-
-[**BusinessParcel**](https://www.gls-pakete.de/geschaeftlich-versenden/versand-national) für Sendungen bis 40 kg
-* Breite: max. 80 cm | Höhe: max. 60 cm | Länge: max. 200 cm | Gurtmaß: max. 300 cm (Umfang des Paketes zzgl. längste Seite)
-
-Verpackungsgewicht und -abmessungen können in der Modulkonfiguration eingestellt werden:
-
 ```
 Stores → Konfiguration → Verkäufe → Versandeinstellungen → Sendungsverarbeitung → Pakete
 ```
 
-> Wenn bereits eine Sendung (Lieferung) ohne Buchung eines GLS Versandetiketts erstellt wurde, können Sie das Packaging-Popup auch nachträglich über die Seite mit den Sendungsdetails aufrufen:
+> :exclamation: Screenshot ergänzen
+
+> Wenn bereits eine Sendung (Lieferung) ohne Buchung eines Paketscheins erstellt wurde, können Sie das Packaging-Popup auch nachträglich aufrufen:
 
 ```
 Verkäufe → Lieferungen → Anzeigen → Versand und Tracking Information → Versandetikett erstellen...
 Verkäufe → Bestellungen → Anzeigen → Lieferungen → Anzeigen → Versand und Tracking Information → Versandetikett erstellen...
 ```
-
 
 ### Erstellen eines internationalen Versandauftrags
 
