@@ -365,24 +365,21 @@ Wenn das Logging (Protokollierung der Webservice-Kommunikation) aktiviert wurde,
 
 ## Fehlerbehebung
 
-Die Spalte *Label Status* in der Bestellliste zeigt an, wenn eine Labelerstellung fehlgeschlagen ist. In diesem Abschnitt werden verschiedene Möglichkeiten zum Aufspüren und Beheben von Fehlerursachen beschrieben. Falls Sie Fragen haben, die in diesem Abschnitt nicht beantwortet wurden, schauen Sie bitte in das [Support Portal (FAQ)](http://gls.support.netresearch.de/).
+Die Spalte *Label Status* in der Bestellliste zeigt an, wenn eine Labelerstellung fehlgeschlagen ist. In diesem Abschnitt werden verschiedene Möglichkeiten zum Aufspüren und Beheben von Fehlerursachen beschrieben. Falls Sie Fragen haben, die in diesem Abschnitt nicht beantwortet werden, schauen Sie bitte in das [Support Portal (FAQ)](http://gls.support.netresearch.de/).
 
 ### Webservice-Antworten prüfen
 
-Fehlermeldungen vom GLS WebAPI Webservice werden zu den Bestellkommentaren hinzugefügt.
-
-> :exclamation: Screenshot -> ![de__error_message_comments_history](uploads/66c31b5d7aada044c9c4cfbce53b3837/de__error_message_comments_history.png)
-
-Die Genauigkeit der Fehlermeldungen hängt von der Art des Fehlers ab. Wenn nur eine allgemeine Fehlermeldung erscheint, kann die genaue Fehlerursache ermittelt werden, indem die Bestellung einzeln (von Hand) verarbeitet wird:
-
-* Wenn Sie eine Bestellung manuell über das Packaging-Popup versenden, wird die Fehlermeldung des Webservices sofort angezeigt.
+Wenn Sie eine Bestellung manuell über das Packaging-Popup versenden, wird die Fehlermeldung des Webservices sofort angezeigt.
 
   > :exclamation: Screenshot -> ![de__error_message_packaging_popup](uploads/af721e668f9f08f3c4910b28290851ee/de__error_message_packaging_popup.png)
 
-* Beim Nutzung der Massenaktion *Sendungen erstellen* werden die Fehlerursachen für die jeweilige Bestellung über der Auftragsliste angezeigt.
+Bei Nutzung der Massenaktion *Sendungen erstellen* werden die Fehlerursachen für die jeweilige Bestellung über der Auftragsliste angezeigt.
 
   > :exclamation: Screenshot -> ![de__error_message_orders_grid](uploads/35abbca43771acd173478790af4c2a8e/de__error_message_orders_grid.png)
 
+Zudem werden Fehlermeldungen im Rahmen der Massenverarbeitung zu den Bestellkommentaren hinzugefügt, was insbesondere bei der vollautomatischen Sendungserstellung mittels Cron-Job nützlich ist.
+
+> :exclamation: Screenshot -> ![de__error_message_comments_history](uploads/66c31b5d7aada044c9c4cfbce53b3837/de__error_message_comments_history.png)
 
 ### Log-Dateien prüfen
 
@@ -393,42 +390,27 @@ Stores → Konfiguration → Verkäufe → Versandmethoden → GLS Shipping → 
 Stores → Konfiguration → Verkäufe → Versandmethoden → GLS Shipping → Allgemeine Einstellungen → Log-Level
 ```
 
-Die *Protokollierungsstufe* filtert die Meldungen je nach Schweregrad:
+Das *Log-Level* filtert die Meldungen je nach Schweregrad:
 
-* Fehler: Requests, bei denen die Label-Erstellung fehlgeschlagen ist
-* Info: *Fehler* + *Warnungen* + erfolgreiche Label-Erstellungen ohne Probleme (alle API-Aktivitäten)
-	* Das Log-Level Info sollte nur beim Lösen von Problemen eingestellt werden, da dies zu sehr großen Log-Dateien führen kann.
+* Fehler: fehlgeschlagene WebAPI-Aktionen
+* Info: fehlgeschlagene und erfolgreiche WebAPI-Aktionen (alle API-Aktivitäten)
+
+> Beachten Sie, dass das Log-Level "Info" nur beim Lösen von Problemen eingestellt werden sollte, da dies zu sehr großen Log-Dateien führen kann.
 
 ![gls_logging](uploads/e1ef35164feca3ee1a96d0fc4a5cb070/gls_logging.png)
 
-> :exclamation: **GLS Kontext***
-
 Die Log-Dateien liegen im Magento Log-Verzeichnis:
-* `var/log/gls_paket.log`
+* `var/log/gls_shipping.log`
 
 ### Fehler beheben
 
-Sobald die Fehlerursache bekannt ist, können die Daten korrigiert werden, um ein Label zu erstellen. Die relevanten Daten für die Erstellung von Labels sind:
+Stellen Sie zunächst sicher, dass Ihre Zugangsdaten zur GLS WebAPI [im Modul hinterlegt](#anforderungen-für-den-betrieb) sind.
 
-* Modulkonfiguration
-* Adressen (Absender und Empfänger)
-* Versandoptionen
+Weist die Fehlermeldung nicht auf ein generelles Verbindungsproblem sondern auf eine konkrete Bestellung hin, dann kann die Ursache in der Regel durch eine Korrektur der Sendungsdaten behoben werden. Für die Erstellung von Paketscheinen relevante Eingabedaten werden aus der Systemkonfiguration, der Modulkonfiguration, der Absender- und Empfängeradresse sowie dem Produktkatalog bezogen.
 
-Stellen Sie in der **Modulkonfiguration** sicher, dass Ihre die notwendigen Kontodaten Ihres GLS-Geschäftskunde-Vertrages (GLS WebAPI User, Passwort, Kunden-ID, Kontakt-ID) korrekt konfiguriert sind.
-
-```
-Stores → Konfiguration → Verkäufe → Versandmethoden → GLS Shipping → Allgemeine Einstellungen → Kontoeinstellungen
-```
-
-> :exclamation: **GLS Kontext***
-
-Die **Empfängeradresse** des Käufers kann im Abschnitt *Adressinformationen* der Bestellung bearbeitet werden. Durch Bearbeiten der Adresse wird ein Mechanismus ausgelöst, mit dem die Straßenadresse in separate Felder für Straßenname, Hausnummer und Adresszusatz aufgeteilt wird. Wenn dieser Mechanismus fehlschlägt oder nicht zum gewünschten Ergebnis führt, kann die geteilte Adresse manuell nachbearbeitet werden.
-
-> :exclamation: Screenshot -> ![de__address_edit](uploads/0f114519790decccf88065410ba0a9b9/de__address_edit.png)
-
-
-**Versandoptionen** (z.B. falsches Gewicht oder ungültige Serviceauswahl bzw. -kombination) können korrigiert werden, indem eine Bestellung manuell über das Packaging-Popup verarbeitet wird.
-
+* Die Absenderadresse, falls übertragen, wird in den Magento-Versandeinstellungen konfiguriert.
+* Die Empfängeradresse kann auf der Detailseite der Bestellung oder des Lieferscheins bearbeitet werden.
+* Sonstige Sendungsoptionen können bei der manuellen Paketscheinerstellung im Packaging-Popup angepasst werden.
 
 ## Deinstallation
 
