@@ -346,7 +346,7 @@ To search for particular statuses, select them in the *Filters* grid action:
 
 The icon shows the respective label status at first glance:
 
-![gls_orders_grid_label_status](uploads/8b00a6c84f29c918191bee749104ba1a/gls_orders_grid_label_status.png)
+![gls_orders_grid_label_status](uploads/0b0eb62d76843e7ec342a83dd72cb764/gls_orders_grid_label_status.png)
 
 ## Data privacy
 
