@@ -133,7 +133,7 @@ Beachten Sie, dass Zahlarten, die als Nachnahme gekennzeichnet sind, im Checkout
 
 Sobald die [Konfiguration der Extension](#checkout-mit-gls-shipping) vollständig ist, können Bestellungen mit Versand über GLS angelegt werden.
 
-> :exclamation: Screenshot -> ![de__orders_grid](uploads/6d6d434505dd1b72564ad2cb2d14c819/de__orders_grid.png)
+![gls_orders_grid](uploads/d2b7d53b793f7005a7458dca8119c38a/gls_orders_grid.png)
 
 Für diese Bestellungen erstellen Sie den Paketschein, indem Sie im Magento-Händlerbereich die Bestellung öffnen und anschließend zur Seite _Neue Sendung_ navigieren. Wählen Sie dort die zu versendenden Artikel aus und aktivieren Sie die Checkbox _Versandetikett erstellen_.
 
@@ -143,13 +143,13 @@ Verkäufe → Bestellungen → Ansehen → Versenden
 
 Wenn Sie auf die Schaltfläche _Lieferschein erstellen…_ / _Versand übermitteln…_ klicken, wird das Packaging-Popup geöffnet. Dort können die für die Sendung ausgewählten Artikel einzelnen Paketen zugeordnet und weitere Sendungsoptionen festgelegt werden.
 
-![gls_packaging_popup_clicktoopen](uploads/7ce351c6dbc7103a2e1ca4c7d3d912cc/gls_packaging_popup_clicktoopen.png)
+![gls_new_shipment](uploads/63c6270f618535290c1ade4e14c09dbf/gls_new_shipment.png)
 
 > Beachten Sie, dass die Zuordnung von Artikeln zu verschiedenen Paketen zu mehreren Paketscheinen ohne Bezug zueinander führt. Sogenannte *Multi-Colli*-Sendungen werden derzeit nicht von GLS Shipping unterstützt.
 
 Das Packaging-Popup ist mit Standardwerten aus dem Katalog (Produktattribute, z.B. Gewicht) und der Store-Konfiguration (z.B. Gewichtseinheit) vorbelegt. Wenn alles richtig eingestellt ist, ist der Paketschein nur einen Klick entfernt: Überprüfen Sie die Paket-Einstellungen und klicken Sie auf die Schaltfläche "Versandetikett erstellen".
 
-![gls_packaging_popup](uploads/aa9a50fa28d9406d5c5c5b8c66e07cc1/gls_packaging_popup.png)
+![gls_packaging_popup_domestic](uploads/f993d6499de9a43354d74f6bfc8be2ed/gls_packaging_popup_domestic.png)
 
 Für nationale Sendungen sind die wichtigsten Parameter:
 * Artikelgewicht
