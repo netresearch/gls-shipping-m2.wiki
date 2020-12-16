@@ -140,7 +140,7 @@ When clicking the *Submit Shipment…* button, the GLS packaging popup opens. Th
 
 The packaging popup is prefilled with default values from the catalog (product attributes, e.g. weight) and store configuration (e.g. weight unit). If everything is set up properly, the shipping label is just one click away: Review the form items and submit using the *Create Shipping Label* button.
 
-![gls_packaging_popup_domestic](uploads/f6c32269b6279b9101f71a680c9505a4/gls_packaging_popup_domestic.png)
+![gls_packaging_popup_domestic](uploads/66da393733b9131dfd48435337d3f766/gls_packaging_popup_domestic.png)
 
 For domestic shipments, the most important parameters are:
 
