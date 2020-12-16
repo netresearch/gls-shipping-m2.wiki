@@ -267,84 +267,72 @@ Per default, the address configured as shipping origin will be used as return sh
 Stores → Configuration → Sales → Delivery Methods → GLS Shipping → Defaults for Label Creation
 ```
 
-### How to track a shipment
+### How to Track a Shipment
 
-The extension enables consumers and merchants to track delivery progress directly within the application. The tracking popup can be accessed through the following paths:
+To follow delivery progress, access the link to the GLS parcel tracking website via the Magento tracking popup:
 
-* Admin panel users:
+Admin panel users:
 
-  ```
-  Sales → Orders → View → Shipping & Handling Information Section → Track Order
-  Sales → Orders → View → Shipments → View → Shipping and Tracking Information Section → Track this shipment
-  Sales → Orders → View → Shipments → View → Shipping and Tracking Information Section → [Tracking Number]
-  Sales → Shipments → View → Shipping and Tracking Information Section → Track this shipment
-  Sales → Shipments → View → Shipping and Tracking Information Section → [Tracking Number]
-  ```
-* Registered users in shop frontend:
+```
+Sales → Orders → View → Shipping & Handling Information Section → Track Order
+Sales → Orders → View → Shipments → View → Shipping and Tracking Information Section → Track this shipment
+Sales → Orders → View → Shipments → View → Shipping and Tracking Information Section → [Tracking Number]
+Sales → Shipments → View → Shipping and Tracking Information Section → Track this shipment
+Sales → Shipments → View → Shipping and Tracking Information Section → [Tracking Number]
+```
 
-  ```
-  My Account → My Orders → Order Shipments → Track All Shipments
-  My Account → My Orders → Order Shipments → Track this shipment
-  My Account → My Orders → Order Shipments → [Tracking Number]
-  ```
-* Guests in shop frontend:
+Registered users in shop frontend:
 
-  ```
-  Orders and Returns → Order Shipments → Track All Shipments
-  Orders and Returns → Order Shipments → Track this shipment
-  Orders and Returns → Order Shipments → [Tracking Number]
-  ```
+```
+My Account → My Orders → Order Shipments → Track All Shipments
+My Account → My Orders → Order Shipments → Track this shipment
+My Account → My Orders → Order Shipments → [Tracking Number]
+```
 
-The link to [GLS Parcel tracking](https://gls-group.eu/GROUP/en/parcel-tracking) is displayed in the pop-up window.
+Guests in shop frontend:
+
+```
+Orders and Returns → Order Shipments → Track All Shipments
+Orders and Returns → Order Shipments → Track this shipment
+Orders and Returns → Order Shipments → [Tracking Number]
+```
 
 ![gls_tracking_information](uploads/0718b0bfb80aeba80302ea1df4fb4f19/gls_tracking_information.png)
 
-
-### How to batch process shipments (mass-action)
+### How to Batch Process Shipments (Mass Action)
 
 Creating shipments manually can be time-consuming for merchants with a high shipment volume. To solve this problem, the extension allows batch processing shipments either manually or fully automated.
 
-Both variants require product attributes and module configuration defaults (additional services, customs settings, etc.) to be properly set. Shipments that require merchant interaction (e.g. because item weight is not configured in the catalog) cannot be mass-processed.
+Both variants require product attributes and module configuration defaults (additional services, customs settings, etc.) to be properly set. Shipments that require merchant interaction (because required shipping options are not pre-configured) cannot be mass-processed.
 
 To process a list of orders manually, navigate to the order list, select the orders to process, and use the *Create Shipments* mass action:
 
 ![gls_shipments_grid_mass_create](uploads/ca971c3b5d904836d2e20ddbbb3cba05/gls_shipments_grid_mass_create.png)
 
-To process all pending orders automatically
-
-* [set up cron](https://devdocs.magento.com/guides/v2.3/config-guide/cli/config-cli-subcommands-cron.html#create-or-remove-the-magento-crontab) and
-* configure automated shipping label processing via
+To process all pending orders automatically, [set up cron](https://devdocs.magento.com/guides/v2.3/config-guide/cli/config-cli-subcommands-cron.html#create-or-remove-the-magento-crontab) and configure automated shipping label processing via
 
 ```
 Stores → Configuration → Sales → Shipping Settings → Batch Processing
 ```
 
-When using cron for fully automated processing, it is highly recommended to keep an eye on shipment statuses to avoid accumulation of failed label requests.
+When using cron for fully automated processing, it is highly recommended to keep an eye on [label statuses](#how-to-review-order-fulfillment-status) to avoid accumulation of failed label requests.
 
+### How to Cancel a Shipment
 
-### How to cancel a shipment
+Labels created via the GLS WebAPI are due for payment during the next billing cycle – regardless of whether they were used or not. This does not apply to return shipment labels. The latter must only be paid for if they were actually used to return a parcel.
 
-All labels created via the GLS Shipping web service (from a merchant to a recipient) will be billed on the next date of your individual billing cycle - regardless of whether they are actually used or not.
-
-Before this particular time, you can cancel labels free of charge. 
-
-To cancel a shipment's labels, go to the shipment details page and click the *Cancel Labels* button in the main actions toolbar:
+Regular labels can be cancelled free of charge as long as the billing cycle is not completed. To do so, navigate to the shipment details page and click the *Cancel Labels* button in the main actions toolbar:
 
 ```
 Sales → Shipments → View
 Sales → Orders → View → Shipments → View
 ```
 
-Return Labels are generally not charged until claimed by the recipient.
-
-> :exclamation: **GLS Kontext**
-
 If the cancellation of the shipment's tracking numbers did not entirely fail at the web service, then all GLS labels and tracks created for this shipment will be cancelled and removed. It is not possible to cancel individual labels of a multi-package shipment because Magento does not allow to recreate them individually.
 
 Note that in the rare case of partial success (i.e. some of the shipment's tracking numbers could be cancelled but others could not) the labels and tracks will still be deleted from the system.
 
-
-### How to review order fulfillment status
+### How to Review Order Fulfillment Status
 
 The Magento order status does not reflect whether or not a shipping *label* was created for an order. To overcome this, the extension introduces a separate *Label Status* column to the order list. The possible statuses are:
 
