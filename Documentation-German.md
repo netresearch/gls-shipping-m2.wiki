@@ -347,26 +347,21 @@ Das Icon zeigt auf den ersten Blick den jeweiligen Label Status:
 
 ## Datenschutz
 
-> :exclamation: **GLS Kontext**
+GLS Shipping sendet Daten des Empfängers zur Durchführung des Versands an die GLS WebAPI:
 
-GLS Shipping sendet Käufer bzw. Empfängerdaten und Angabe zur Ausführung des Versands an den Webservice der GLS WebAPI:
-
-* Um verfügbare Zusatzservices im Checkout zu ermitteln, wird die **Postleitzahl** übertragen
-* Um ein Versandlabel zu erstellen, wird die **Empfängeradresse** übertragen
-* Wenn der Dienst *FlexDeliveryService* ausgewählt wurde, wird die **E-Mail-Adresse** übertragen
-* Wenn der Service *DepositService* ausgewählt wurde, wird der angegebene **Ablageort** übertragen
-* Um ein Retourenlabel zu buchen, wird die **Empfängeradresse** übertragen
-
-> :exclamation: **GLS Kontext**
+* Um einen Paketschein zu erstellen, wird die **Empfängeradresse** übertragen.
+* Wenn der Dienst *FlexDeliveryService* ausgewählt wurde, wird die **E-Mail-Adresse** übertragen.
+* Wenn der Service *DepositService* ausgewählt wurde, wird der angegebene **Ablageort** übertragen.
+* Um ein Retourenlabel zu buchen, wird die **Empfängeradresse** übertragen.
 
 Zusätzlich zum Standard Magento Datenbank-Schema speichert die Extension folgende Kundendaten in den genannten Datenbank-Tabellen:
 
-* `xxx_recipient_street`: Das `sales_order_address.street` Feld, aufgeteilt in Straßenname, Hausnummer, Adresszusatz
-* `xxx_quote_address_shipping_option_selection` und `xxx_order_address_shipping_option_selection`: Details zu Zusatzservices, die im Checkout gewählt wurden, z.B.
-    * Wenn der Service *DepositService* ausgewählt wurde, wird der angegebene **Ablageort** gespeichert
+* `nrshipping_recipient_street`: Das `sales_order_address.street` Feld, aufgeteilt in Straßenname, Hausnummer, Adresszusatz
+* `nrshipping_quote_address_shipping_option_selection` und `nrshipping_order_address_shipping_option_selection`: Details zu Zusatzservices, die im Checkout gewählt wurden, z.B.
+    * **Ablageort** für *DepositService*
+    * **E-Mail-Adresse** für *FlexDeliveryService*
 
-Wenn die Protokollierung (Logging) aktiviert wurde, können die GLS-Logdateien im Magento-Logverzeichnis ebenfalls die oben genannten Daten enthalten. Die Protokollierung sollte nur zur Fehlerbehebung aktiviert sein, und die Log sollten regelmäßig gelöscht werden.
-
+Wenn das Logging (Protokollierung der Webservice-Kommunikation) aktiviert wurde, dann enthalten die Log-Dateien im Magento-Logverzeichnis ebenfalls die oben genannten Daten. Die Protokollierung sollte nur zur Fehlerbehebung aktiviert sein, und die Log-Dateien sollten regelmäßig gelöscht werden.
 
 ## Fehlerbehebung
 
