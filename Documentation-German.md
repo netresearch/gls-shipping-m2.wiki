@@ -167,7 +167,7 @@ Katalog → Produkte → Bearbeiten → Gewicht
 Stores → Konfiguration → Verkäufe → Versandeinstellungen → Sendungsverarbeitung → Pakete
 ```
 
-> :exclamation: Screenshot ergänzen
+![gls_predefined_packages](uploads/41193e712cf6418bca9ff793bacc7c41/gls_predefined_packages.png)
 
 Die auf dem Paketschein aufgedruckte Absenderadresse ist bei GLS hinterlegt. Alternativ können Sie auch den in der Store-Konfiguration eingestellten Versandursprung als Absenderadresse verwenden.
 
