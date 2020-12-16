@@ -9,13 +9,13 @@ Anbieter des Plugins: **GLS Germany GmbH & Co. OHG**
 
 ## Gegenstand des Plugins
 
-Die Extension GLS Shipping (Official) für Magento 2 ermöglicht es Ihnen, GLS als Versandart zusammen mit zubuchbaren Services im Checkout anzubieten. Die anschließende Bestellabwicklung mit GLS-Paketscheindruck erfolgt direkt aus dem Magento-Händlerbereich. Die Extension integriert dazu die GLS WebAPI für die Paketverarbeitung und -stornierung in die Auftragsverarbeitung von Magento.
+Das offizielle Plugin _GLS Shipping_ für Magento 2 ermöglicht es Ihnen, GLS als Versandart zusammen mit zubuchbaren Services im Checkout anzubieten. Die anschließende Bestellabwicklung mit GLS-Paketscheindruck erfolgt direkt aus dem Magento-Händlerbereich. Die Extension integriert dazu die GLS WebAPI für die Paketverarbeitung und -stornierung in die Auftragsverarbeitung von Magento.
 
-Bitte beachten Sie, dass GLS Shipping ein Plugin für Kunden der **GLS Germany GmbH & Co. OHG** mit Versandursprung in Deutschland ist.
+Bitte beachten Sie, dass _GLS Shipping_ ein Plugin für Kunden der **GLS Germany GmbH & Co. OHG** mit Versandursprung in Deutschland ist.
 
 ## Vorbemerkung
 
-In der Dokumentation verwendete Bezeichnungen in deutscher Sprache (bspw. Pfadangaben) können je nach verwendetem Sprachpaket leicht abweichen. Beispiel:
+In der Dokumentation verwendete Bezeichnungen in deutscher Sprache (insbesondere Pfadangaben) können je nach verwendetem Sprachpaket leicht abweichen. Beispiel:
 
 ```
 Stores → Konfiguration → Verkäufe → Versandmethoden
@@ -24,7 +24,7 @@ Stores → Konfiguration → Umsatz → Versandmethoden
 
 ## Installation
 
-Die Extension GLS Shipping (Official) für Magento 2 besteht aus mehreren Paketen. Als Integrator erhalten Sie das Composer-Package `gls/shipping-m2` vom [Magento Marketplace](https://marketplace.magento.com/gls-shipping-m2.html). Weitere benötigte Pakete werden als Abhängigkeiten mit installiert. Fahren Sie mit der [Installation über den Magento Extension Manager](https://docs.magento.com/marketplace/user_guide/buyers/install-extension.html) fort oder nutzen Sie die [Befehlszeilen-Installationsprozedur](https://devdocs.magento.com/extensions/install/).
+Die Extension _GLS Shipping_ für Magento 2 besteht aus mehreren Paketen. Als Integrator erhalten Sie das Composer-Package `gls/shipping-m2` vom [Magento Marketplace](https://marketplace.magento.com/gls-shipping-m2.html). Weitere benötigte Pakete werden als Abhängigkeiten mit installiert. Fahren Sie mit der [Installation über den Magento Extension Manager](https://docs.magento.com/marketplace/user_guide/buyers/install-extension.html) fort oder nutzen Sie die [Befehlszeilen-Installationsprozedur](https://devdocs.magento.com/extensions/install/).
 
 Die Schritte zur Installation finden Sie auch in der Datei `README.md` des Moduls.
 
@@ -73,7 +73,7 @@ Beachten Sie, dass alle Adressen gültig sein müssen. Daten wie "Beispielstr. 1
 
 #### Konfiguration der Versandkosten
 
-Die Extension GLS Shipping beinhaltet keine eigene Versandkostenkonfiguration. Stattdessen kann eine beliebige installierte Versandmethode nach Ihren individuellen Anforderungen konfiguriert und mit GLS verknüpft werden. Navigieren Sie dazu zum Abschnitt _Versandarten_. Im folgenden Beispiel wird die integrierte Versandmethode _Flat Rate (Festpreis)_ verwendet.
+Die Extension _GLS Shipping_ stellt keine eigene Versandkostenkonfiguration bereit. Stattdessen kann eine beliebige installierte Versandmethode nach Ihren individuellen Anforderungen konfiguriert und mit GLS verknüpft werden. Navigieren Sie dazu zum Abschnitt _Versandarten_. Im folgenden Beispiel wird die integrierte Versandmethode _Flat Rate (Festpreis)_ verwendet.
 
 Gehen Sie in die Konfiguration der Versandart _Flat Rate_ / _Einheitspreis_:
 
@@ -81,7 +81,7 @@ Gehen Sie in die Konfiguration der Versandart _Flat Rate_ / _Einheitspreis_:
 Stores → Konfiguration → Verkäufe → Versandarten → Flat Rate (Einheitspreis)
 ```
 
-Konfigurieren Sie die Kosten je nach Möglichkeit der Versandart. Hier wird der Versandpreis festgelegt, der dem Kunden berechnet werden wird. Stellen Sie sicher, dass die für GLS zu verwendende Versandart (in diesem Beispiel _Flat Rate_ / _Einheitspreis_) **nicht aktiviert** ist. _GLS Shipping_ bedient sich der hier definierten Werte auch im deaktivierten Zustand. Andernfalls bieten Sie diese Versandmethode im Checkout zusätzlich parallel als eigenständige Methode (dann ohne GLS Verknüpfung) an.
+Konfigurieren Sie die Kosten entsprechend der Optionen der Versandart. Hier wird der Versandpreis festgelegt, der dem Käufer berechnet werden wird. Stellen Sie sicher, dass die für _GLS Shipping_ zu verwendende Versandart (in diesem Beispiel _Flat Rate_ / _Einheitspreis_) **nicht aktiviert** ist. _GLS Shipping_ bedient sich der hier definierten Werte auch im deaktivierten Zustand. Andernfalls bieten Sie diese Versandmethode im Checkout zusätzlich parallel als eigenständige Methode (dann ohne die Möglichkeit, nachfolgend GLS-Paketscheine zu erstellen) an.
 
 ![gls_flatrate_settings](uploads/c18c86606c218d42268bbe3fd33a8ae0/gls_flatrate_settings.png)
 
@@ -95,7 +95,7 @@ Navigieren Sie in die Konfiguration der Versandart _GLS Shipping_:
 Stores → Konfiguration → Verkäufe → Versandmethoden → GLS Shipping
 ```
 
-Aktivieren Sie im Abschnitt _Allgemeine Einstellungen_ die Versandart mit der Checkbox _GLS als Versandart im Checkout anbieten_. Beachten Sie, dass dies nur die Verfügbarkeit der Versandart im Checkout steuert. Funktionen, die nach der Auftragserteilung erfolgen (z.B. Versandabwicklung, Sendungsverfolgung/Tracking), sind unabhängig von dieser Einstellung verfügbar.
+Aktivieren Sie im Abschnitt _Allgemeine Einstellungen_ die Versandart mit der Checkbox "GLS als Versandart im Checkout anbieten". Beachten Sie, dass dies nur die Verfügbarkeit der Versandart im Checkout steuert. Funktionen, die nach der Auftragserteilung erfolgen (Versandabwicklung und Sendungsverfolgung), sind unabhängig von dieser Einstellung verfügbar.
 
 ![gls_general_settings_activation](uploads/c29f1d63985e1f3cf307ec13bd59a9c1/gls_general_settings_activation.png)
 
@@ -107,13 +107,13 @@ In diesem Bereich können Sie bei Bedarf auch den Titel der Versandart ändern, 
 
 ### Nutzung von Nachnahme (Cash on Delivery, CoD)
 
-GLS bietet die Zustellung von Paketsendungen per Nachnahme (Cash on Delivery) an. 
+GLS bietet die Zustellung von Sendungen per Nachnahme (Cash on Delivery) an. 
 
-Der eingezogene Betrag wird auf das im GLS Business Customer Portal hinterlegte Standard-Bankkonto überwiesen. Bitte wenden Sie sich an Ihren zuständigen GLS-Kontakt, um Ergänzungen oder Änderungen hinsichtlich der hinterlegten Bankdaten zu bewirken.
+Der eingezogene Betrag wird auf das bei GLS hinterlegte Bankkonto überwiesen. Bitte wenden Sie sich an Ihren zuständigen GLS-Kontakt, um Ergänzungen oder Änderungen hinsichtlich der hinterlegten Bankdaten zu bewirken.
 
 #### Nachnahmezahlungen konfigurieren
 
-Installierte Zahlarten müssen für die Verwendung mit GLS Shipping eindeutig als Nachnahmezahlarten gekennzeichnet sein. Wenn der Kunde eine Bestellung mit einer dieser Zahlarten aufgibt, dann ist auf dem Versandetikett ein Nachnahme-Indikator zu sehen, und der Paketbote holt die Zahlung beim Empfänger ab.
+Installierte Zahlarten müssen für die Verwendung mit _GLS Shipping_ eindeutig als Nachnahmezahlarten gekennzeichnet sein. Wenn der Käufer eine Bestellung mit einer dieser Zahlarten aufgibt, dann ist auf dem Versandetikett ein Nachnahme-Indikator zu sehen, und der Paketbote holt die Zahlung beim Empfänger ab.
 
 ```
 Stores → Konfiguration → Verkäufe → Versandeinstellungen → Sendungsverarbeitung
@@ -121,7 +121,7 @@ Stores → Konfiguration → Verkäufe → Versandeinstellungen → Sendungsvera
 
 ![gls_cod_settings](uploads/66c2cde7ffa94ba44523c891d631ae6b/gls_cod_settings.png)
 
-Wählen Sie im Feld _Nachnahmezahlungsmethoden_ diejenigen Zahlarten aus, für die bei Erstellung des Paketscheins der Nachnahme-Service gebucht werden soll. Im Feld _Verwendungszweck Nachnahmezahlung_ können Sie einen Text für den Verwendungszweck festlegen, der bei Buchung des Nachnahmebetrags auf Ihr Konto angegeben werden soll. Die Platzhalter werden dabei durch konkrete Werte entsprechend der jeweiligen Bestellung ersetzt.
+Wählen Sie im Feld "Nachnahmezahlungsmethoden" diejenigen Zahlarten aus, für die bei Erstellung des Paketscheins der Nachnahme-Service gebucht werden soll. Im Feld "Verwendungszweck Nachnahmezahlung" können Sie einen Text für den Verwendungszweck festlegen, der bei Buchung des Nachnahmebetrags auf Ihr Konto angegeben werden soll. Die Platzhalter werden dabei durch konkrete Werte entsprechend der jeweiligen Bestellung ersetzt.
 
 Beachten Sie, dass Zahlarten, die als Nachnahme gekennzeichnet sind, im Checkout automatisch ausgeblendet werden, wenn:
 * Nachnahmezahlungen für das Empfängerland nicht verfügbar sind oder
@@ -131,7 +131,7 @@ Beachten Sie, dass Zahlarten, die als Nachnahme gekennzeichnet sind, im Checkout
 
 ### Erstellen eines nationalen Versandauftrags
 
-Sofern die [Konfiguration der Extension](#checkout-mit-gls-shipping) vollständig ist, können Bestellungen mit der Versandart GLS Shipping angelegt werden.
+Sobald die [Konfiguration der Extension](#checkout-mit-gls-shipping) vollständig ist, können Bestellungen mit Versand über GLS angelegt werden.
 
 > :exclamation: Screenshot -> ![de__orders_grid](uploads/6d6d434505dd1b72564ad2cb2d14c819/de__orders_grid.png)
 
@@ -199,7 +199,7 @@ Verkäufe → Bestellungen → Ansehen → Lieferungen → Ansehen
 
 ![gls_national_label](uploads/fb12399b642bd2281a3ac224bc846095/gls_national_label.png)
 
-Zum Öffnen der Versandlabel mehrerer Lieferungen auf einmal:
+Zum gemeinsamen Öffnen der Paketscheine mehrerer Lieferungen
 * gehen Sie in die Liste der Bestellungen oder der Lieferungen,
 * wählen Sie die gewünschten Bestellungen oder Lieferungen,
 * wählen Sie die _Massenverarbeitung -> Versandetiketten drucken_.
@@ -214,13 +214,13 @@ Verkäufe → Lieferungen
 Verkäufe → Bestellungen
 ```
 
-> :exclamation: **Screenshot GLS Kotext**->
+> :exclamation: **Screenshot GLS Kontext**->
 
-Beachten Sie bitte, dass hiermit nur die Versandlabel geöffnet werden können, die bereits im Shopsystem von der GLS WebAPI abgerufen worden sind.
+> Beachten Sie, dass hiermit nur die Versandlabel geöffnet werden können, die bereits von der GLS WebAPI abgerufen worden sind.
 
 ### Zubuchbare Services für Paketempfänger
 
-GLS Shipping bietet Paketempfängern zubuchbare Services an. Mit der Extension können Händler dem Käufer diese Dienste über die Modulkonfiguration anbieten:
+GLS bietet Paketempfängern [zubuchbare Services](https://www.gls-pakete.de/geschaeftlich-versenden/versand-national) an. In der Modulkonfiguration können Sie festlegen, welche Services im Checkout angeboten werden sollen:
 
 ```
 Stores → Konfiguration → Verkäufe → Versandmethoden → GLS Shipping → Versandoptionen für Käufer im Checkout
@@ -230,13 +230,13 @@ Stores → Konfiguration → Verkäufe → Versandmethoden → GLS Shipping → 
 
 * Der Service _FlexDeliveryService_ überträgt die E-Mail-Adresse des Käufers an GLS. GLS informiert Ihre Empfänger über die voraussichtliche Zustellung und stellt eine Vielzahl an Zustelloptionen zur Verfügung.
 * Mit _DepositService_ können Käufer einen alternativen Ablageort für ihre Lieferung angeben. GLS stellt das Paket am vom Empfänger gewünschten Ort ab.
-* Mit _Guaranteed24Service_ können Käufer die garantierte Zustellung am nächsten Werktag (außer samstags) – deutschlandweit ordern.
+* Mit _Guaranteed24Service_ können Käufer die garantierte Zustellung am nächsten Werktag (außer samstags) deutschlandweit mit Ausnahme von Inseln veranlassen.
 
-Zubuchbare Services können sich auf die tatsächlich anfallenden Versandkosten auswirken. Als Händler haben Sie die Möglichkeit, Preisanpassungen (Auf- oder Abschläge) an Ihre Kunden weiterzureichen. Konfigurieren Sie dazu den gewünschten Betrag in der Modulkonfiguration. Preisanpassungen werden als separate Position im Checkout und der Bestellung ausgewiesen.
+Zubuchbare Services können sich auf die tatsächlich anfallenden Versandkosten auswirken. Als Händler haben Sie die Möglichkeit, Preisanpassungen (Auf- oder Abschläge) an Ihre Kunden weiterzureichen. Konfigurieren Sie dazu den gewünschten Betrag in der Modulkonfiguration. Preisanpassungen werden als separate Position im Checkout und in der Bestellung ausgewiesen.
 
-> Beachten Sie, dass ein Abschlag/Rabatt maximal bis zur Höhe des ursprünglich konfigurierten Basispreises für die Versandkosten angewendet wird. Die Summe aus Basispreis und Preisanpassung wird niemals 0 (null) unterschreiten.
+> Beachten Sie, dass ein Abschlag/Rabatt maximal bis zur Höhe der ursprünglich konfigurierten Versandkosten angewendet wird. Die Summe aus Basispreis und Preisanpassung wird niemals 0 (null) unterschreiten.
 
-Die benannten Services sind nur durch Käufer im Checkout wählbar. Sie können nicht bei Admin-Bestellungen gebucht werden. Beim Erstellen des Paketscheins können zuvor gewählte Services ggf. abgewählt werden, Service-Details wie z.B. der gewählte Ablageort können jedoch nicht verändert werden.
+Die benannten Services sind nur durch Käufer im Checkout wählbar. Sie können nicht bei Admin-Bestellungen gebucht werden. Beim Erstellen des Paketscheins können zuvor gewählte Services ggf. abgewählt werden, Service-Details wie z.B. der gewählte Ablageort können hingegen nicht verändert werden.
 
 ### Zubuchbare Services für Händler
 
@@ -249,7 +249,7 @@ Die benannten Services können beim Erstellen des Paketscheins im Packaging-Popu
 
 > :exclamation: Screenshot -> ![de__additional_services](uploads/596cc5548124645dd319921c48d312c1/de__additional_services.png)
 
-Um die wiederholte Service-Auswahl zu vereinfachen, können Vorgabewerte für _LetterboxService nutzen_ und _Retoureschein ins Paket legen_ in der Modulkonfiguration eingestellt werden:
+Um die wiederholte Service-Auswahl zu vereinfachen, können Vorgabewerte für "LetterboxService nutzen" und "Retoureschein ins Paket legen" in der Modulkonfiguration eingestellt werden:
 
 ```
 Stores → Konfiguration → Verkäufe → Versandmethoden → GLS Shipping → Standardeinstellungen für die Paketscheinerstellung
@@ -259,7 +259,7 @@ Stores → Konfiguration → Verkäufe → Versandmethoden → GLS Shipping → 
 
 ### Sendungsverfolgung (Tracking)
 
-Den Versandfortschritt können Kunden und Händler über die GLS-Sendungsverfolgung nachvollziehen. Auf den Link für eine Sendung kann über das Magento Tracking-Popup zugegriffen werden:
+Den Versandfortschritt können Käufer und Händler über die GLS-Sendungsverfolgung nachvollziehen. Auf den Link zur Sendungsverfolgung kann über das Magento Tracking-Popup zugegriffen werden:
 
 Admin-Panel Benutzer:
 
@@ -291,15 +291,15 @@ Bestellungen und Retouren → Lieferungen → [Tracking-Nummer]
 
 ### Massenverarbeitung von Sendungen (Mass-Action)
 
-Das manuelle Erstellen von Sendungen kann für Händler mit einem hohen Sendungsvolumen zeitaufwändig sein. Um dieses Problem zu lösen, ermöglicht die Extension die Massenverarbeitung von Sendungen, entweder manuell oder vollautomatisch.
+Das manuelle Erstellen von Sendungen kann für Händler mit einem hohen Sendungsvolumen zeitaufwändig sein. Um dieses Problem zu lösen, ermöglicht die Extension die Massenverarbeitung von Sendungen, entweder selektiv oder vollautomatisch.
 
-Für beide Varianten müssen Produktattribute und Standardeinstellungen in der Modulkonfiguration (zusätzliche Services, Zolleinstellungen usw.) korrekt festgelegt worden sein. Sendungen, die eine Händlerinteraktion erfordern (z.B. weil das Artikelgewicht nicht im Katalog konfiguriert ist), können nicht über die Massenverarbeitung verarbeitet werden.
+Für beide Varianten müssen Produktattribute und Standardeinstellungen in der Modulkonfiguration (zusätzliche Services, Zolleinstellungen usw.) korrekt festgelegt worden sein. Sendungen, die eine Händlerinteraktion erfordern (weil erforderliche Sendungsoptionen nicht vorkonfiguriert sind), können nicht über die Massenverarbeitung verarbeitet werden.
 
-Um mehrere bestimmte Bestellungen manuell zu verarbeiten, navigieren Sie zur Bestellliste, wählen Sie die zu verarbeitenden Bestellungen aus und verwenden Sie die Massenaktion _Sendungen erstellen_:
+Um ausgewählte Bestellungen manuell zu verarbeiten, navigieren Sie zur Bestellliste, wählen Sie die zu verarbeitenden Bestellungen aus und verwenden Sie die Massenaktion "Sendungen erstellen":
 
 ![gls_shipments_grid_mass_create](uploads/3b6c707106539b3acfc8778466994fc5/gls_shipments_grid_mass_create.png)
 
-Um alle wartenden Bestellungen automatisch zu verarbeiten, [richten Sie Cron-Jobs ein](https://devdocs.magento.com/guides/v2.4/config-guide/cli/config-cli-subcommands-cron.html#create-or-remove-the-magento-crontab) und konfigurieren Sie die automatische Label-Erstellung:
+Um sämtliche ausstehende Bestellungen automatisch zu verarbeiten, [richten Sie Cron-Jobs ein](https://devdocs.magento.com/guides/v2.4/config-guide/cli/config-cli-subcommands-cron.html#create-or-remove-the-magento-crontab) und konfigurieren Sie die automatische Erstellung von Paketscheinen:
 
 ```
 Stores → Konfiguration → Verkäufe → Versandeinstellungen → Massenverarbeitung
@@ -309,7 +309,7 @@ Wenn Sie Cron-Jobs für die vollautomatische Sendungsverarbeitung verwenden, wir
 
 ### Stornieren von Sendungen
 
-Die Kosten für über die GLS-WebAPI gebuchte Paketscheine werden zum Termin Ihrer nächsten Abrechnung fällig – unabhängig davon, ob sie tatsächlich verwendet werden oder nicht. Davon ausgenommen sind Retouren-Paketscheine. Diese werden erst berechnet, nachdem sie durch den Empfänger tatsächlich in Anspruch genommen wurden.
+Die Kosten für über die GLS WebAPI gebuchte Paketscheine werden zum Termin Ihrer nächsten Abrechnung fällig – unabhängig davon, ob sie tatsächlich verwendet wurden oder nicht. Davon ausgenommen sind Retouren-Paketscheine. Diese werden erst berechnet, nachdem sie durch den Empfänger tatsächlich in Anspruch genommen wurden.
 
 Reguläre Paketscheine können vor dem Eintreten des Abrechnungszeitpunkts kostenlos storniert werden. Rufen Sie dazu im Magento-Händlerbereich die Detailseite eines Lieferscheins auf und betätigen Sie die Schaltfläche "Versandaufträge stornieren":
 
@@ -318,26 +318,26 @@ Verkäufe → Lieferungen → Ansehen
 Verkäufe → Bestellungen → Ansehen → Lieferungen → Ansehen
 ```
 
-Wenn die Stornierung der Sendung über die GLS-WebAPI erfolgreich war, dann werden Sendungsnummer und Paketschein vom Lieferschein entfernt. Falls eine Sendung in mehrere Paketescheine aufgeteilt worden ist, dann auch alle am Lieferschein hinterlegten Sendungsnummern storniert. Selektives Stornieren von Paketscheinen ist nicht möglich, da Magento es nicht erlaubt, sie einzeln neu zu erstellen.
+Wenn die Stornierung der Sendung über die GLS WebAPI erfolgreich war, dann werden Sendungsnummer und Paketschein vom Lieferschein entfernt. Falls eine Sendung in mehrere Paketescheine aufgeteilt worden ist, dann werden alle am Lieferschein hinterlegten Sendungsnummern storniert. Selektives Stornieren von Paketscheinen ist nicht möglich, da Magento es nicht erlaubt, sie einzeln neu zu erstellen.
 
 > Beachten Sie, dass im seltenen Fall einer teilweise erfolgreichen Stornierung (d.h. einige der Sendungsnummern konnten storniert werden, andere jedoch nicht) dennoch alle Paketscheine aus dem System gelöscht werden.
 
 ### Überblick über den Label-Status von Bestellungen
 
-Der Magento-Bestellstatus gibt nicht an, ob für eine Bestellung ein Paketschein erstellt wurde oder nicht. Dafür fügt die Extension der Bestellliste eine separate Spalte *Label Status* hinzu. 
+Der Magento-Bestellstatus gibt nicht an, ob für eine Bestellung ein Paketschein erstellt wurde oder nicht. Zu diesem Zweck fügt die Extension der Bestellliste eine separate Spalte _Label Status_ hinzu. 
 
-Die möglichen Einträge sind:
+Die möglichen Ausprägungen sind:
 
 * *Ausstehend*: Versandlabel wurden storniert oder noch nicht erstellt. (Grau)
 * *Teilweise*: Versandlabel wurden für einige der bestellten Artikel erstellt. (Gelb)
 * *Verarbeitet*: Versandlabel wurden für alle bestellten Artikel erstellt. (Grün)
 * *Fehlgeschlagen*: Versandlabel-Erstellung wurde versucht, ist aber fehlgeschlagen. (Rot)
 
-Damit der Label-Status in der Tabelle angezeigt wird, muss die Spalte in den Einstellungen aktiviert werden:
+Damit der Label-Status in der Liste angezeigt wird, muss die Spalte in den Einstellungen aktiviert werden:
 
 ![gls_orders_grid_label_status_column](uploads/fc61401368b56d8577b4427d448575ef/gls_orders_grid_label_status_column.png)
 
-Um nach bestimmten Zuständen zu suchen kann die Filterfunktion genutzt werden:
+Um nach bestimmten Zuständen zu suchen, kann die Filterfunktion genutzt werden:
 
 ![gls_orders_grid_label_status_filter](uploads/9ae1df615138ea7b7d7632d1469c8046/gls_orders_grid_label_status_filter.png)
 
@@ -350,11 +350,11 @@ Das Icon zeigt auf den ersten Blick den jeweiligen Label Status:
 GLS Shipping sendet Daten des Empfängers zur Durchführung des Versands an die GLS WebAPI:
 
 * Um einen Paketschein zu erstellen, wird die **Empfängeradresse** übertragen.
-* Wenn der Dienst *FlexDeliveryService* ausgewählt wurde, wird die **E-Mail-Adresse** übertragen.
-* Wenn der Service *DepositService* ausgewählt wurde, wird der angegebene **Ablageort** übertragen.
-* Um ein Retourenlabel zu buchen, wird die **Empfängeradresse** übertragen.
+* Wenn der Dienst *FlexDeliveryService* ausgewählt wurde, dann wird die **E-Mail-Adresse** übertragen.
+* Wenn der Service *DepositService* ausgewählt wurde, dann wird der angegebene **Ablageort** übertragen.
+* Um einen Retouren-Paketschein zu buchen, wird die **Empfängeradresse** übertragen.
 
-Zusätzlich zum Standard Magento Datenbank-Schema speichert die Extension folgende Kundendaten in den genannten Datenbank-Tabellen:
+Zusätzlich zum Standard Magento Datenbank-Schema speichert die Extension Kundendaten in folgenden Datenbank-Tabellen:
 
 * `nrshipping_recipient_street`: Das `sales_order_address.street` Feld, aufgeteilt in Straßenname, Hausnummer, Adresszusatz
 * `nrshipping_quote_address_shipping_option_selection` und `nrshipping_order_address_shipping_option_selection`: Details zu Zusatzservices, die im Checkout gewählt wurden, z.B.
@@ -365,15 +365,15 @@ Wenn das Logging (Protokollierung der Webservice-Kommunikation) aktiviert wurde,
 
 ## Fehlerbehebung
 
-Die Spalte *Label Status* in der Bestellliste zeigt an, wenn eine Labelerstellung fehlgeschlagen ist. In diesem Abschnitt werden verschiedene Möglichkeiten zum Aufspüren und Beheben von Fehlerursachen beschrieben. Falls Sie Fragen haben, die in diesem Abschnitt nicht beantwortet werden, schauen Sie bitte in das [Support Portal (FAQ)](http://gls.support.netresearch.de/).
+Die Spalte *Label Status* in der Bestellliste zeigt an, wenn die Paketscheinerstellung fehlgeschlagen ist. In diesem Abschnitt werden verschiedene Möglichkeiten zum Aufspüren und Beheben von Fehlerursachen beschrieben. Falls Sie Fragen haben, die in diesem Abschnitt nicht beantwortet werden, schauen Sie bitte in das [Support Portal (FAQ)](http://gls.support.netresearch.de/).
 
 ### Webservice-Antworten prüfen
 
-Wenn Sie eine Bestellung manuell über das Packaging-Popup versenden, wird die Fehlermeldung des Webservices sofort angezeigt.
+Wenn Sie eine Bestellung manuell über das Packaging-Popup versenden, wird die Webservice-Fehlermeldung sofort angezeigt.
 
   > :exclamation: Screenshot -> ![de__error_message_packaging_popup](uploads/af721e668f9f08f3c4910b28290851ee/de__error_message_packaging_popup.png)
 
-Bei Nutzung der Massenaktion *Sendungen erstellen* werden die Fehlerursachen für die jeweilige Bestellung über der Auftragsliste angezeigt.
+Bei Nutzung der Massenaktion "Sendungen erstellen" werden die Fehlerursachen für die jeweilige Bestellung über der Bestellliste angezeigt.
 
   > :exclamation: Screenshot -> ![de__error_message_orders_grid](uploads/35abbca43771acd173478790af4c2a8e/de__error_message_orders_grid.png)
 
@@ -386,7 +386,7 @@ Zudem werden Fehlermeldungen im Rahmen der Massenverarbeitung zu den Bestellkomm
 Die GLS Shipping Extension kann so konfiguriert werden, dass die Webservice-Kommunikation protokolliert wird. Navigieren Sie zur Modulkonfiguration und aktivieren Sie die Protokollierung (Logging).
 
 ```
-Stores → Konfiguration → Verkäufe → Versandmethoden → GLS Shipping → Allgemeine Einstellungen → Protokollierung
+Stores → Konfiguration → Verkäufe → Versandmethoden → GLS Shipping → Allgemeine Einstellungen → Logging
 Stores → Konfiguration → Verkäufe → Versandmethoden → GLS Shipping → Allgemeine Einstellungen → Log-Level
 ```
 
@@ -406,10 +406,10 @@ Die Log-Dateien liegen im Magento Log-Verzeichnis:
 
 Stellen Sie zunächst sicher, dass Ihre Zugangsdaten zur GLS WebAPI [im Modul hinterlegt](#anforderungen-für-den-betrieb) sind.
 
-Weist die Fehlermeldung nicht auf ein generelles Verbindungsproblem sondern auf eine konkrete Bestellung hin, dann kann die Ursache in der Regel durch eine Korrektur der Sendungsdaten behoben werden. Für die Erstellung von Paketscheinen relevante Eingabedaten werden aus der Systemkonfiguration, der Modulkonfiguration, der Absender- und Empfängeradresse sowie dem Produktkatalog bezogen.
+Weist die Fehlermeldung nicht auf ein generelles Verbindungsproblem sondern auf eine konkrete Bestellung hin, dann kann die Ursache in der Regel durch eine Korrektur der Sendungsdaten behoben werden. Für die Erstellung von Paketscheinen relevante Eingabedaten werden aus der Store-Konfiguration, der Modulkonfiguration, der Absender- und Empfängeradresse sowie dem Produktkatalog bezogen.
 
 * Die Absenderadresse, falls übertragen, wird in den Magento-Versandeinstellungen konfiguriert.
-* Die Empfängeradresse kann auf der Detailseite der Bestellung oder des Lieferscheins bearbeitet werden.
+* Die Empfängeradresse kann über die Detailseite der Bestellung oder des Lieferscheins bearbeitet werden.
 * Sonstige Sendungsoptionen können bei der manuellen Paketscheinerstellung im Packaging-Popup angepasst werden.
 
 ## Deinstallation
