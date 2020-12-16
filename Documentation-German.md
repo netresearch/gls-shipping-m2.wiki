@@ -324,7 +324,7 @@ Wenn die Stornierung der Sendung über die GLS-WebAPI erfolgreich war, dann werd
 
 ### Überblick über den Label-Status von Bestellungen
 
-Der Magento-Bestellstatus gibt nicht an, ob für eine Bestellung ein *Versandlabel* erstellt wurde oder nicht. Dafür fügt die Extension der Bestellliste eine separate Spalte *Label Status* hinzu. 
+Der Magento-Bestellstatus gibt nicht an, ob für eine Bestellung ein Paketschein erstellt wurde oder nicht. Dafür fügt die Extension der Bestellliste eine separate Spalte *Label Status* hinzu. 
 
 Die möglichen Einträge sind:
 
@@ -344,7 +344,6 @@ Um nach bestimmten Zuständen zu suchen kann die Filterfunktion genutzt werden:
 Das Icon zeigt auf den ersten Blick den jeweiligen Label Status:
 
 ![gls_orders_grid_label_status](uploads/15c6029527b8b54e21f17e098e0e7aaf/gls_orders_grid_label_status.png)
-
 
 ## Datenschutz
 
