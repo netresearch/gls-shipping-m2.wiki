@@ -162,7 +162,7 @@ Catalog → Products → Edit → Weight
 Stores → Configuration → Sales → Shipping Settings → Parcel Processing → Packages
 ```
 
-> :exclamation: add screenshot
+![gls_predefined_packages](uploads/86469e43650ed87e9c4f27a537bd283e/gls_predefined_packages.png)
 
 The sender's address printed on the shipping label is part of your (external) GLS account settings. In order to use the configured shipping origin as shipper address instead, check the option "Use Alternative Shipper Address" in the module configuration:
 
