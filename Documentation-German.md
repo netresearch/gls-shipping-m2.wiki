@@ -169,6 +169,14 @@ Stores → Konfiguration → Verkäufe → Versandeinstellungen → Sendungsvera
 
 > :exclamation: Screenshot ergänzen
 
+Die auf dem Paketschein aufgedruckte Absenderadresse ist bei GLS hinterlegt. Alternativ können Sie auch den in der Store-Konfiguration eingestellten Versandursprung als Absenderadresse verwenden.
+
+Wählen Sie dazu in der Modulkonfiguration die Einstellung "Verwende alternative Adresse für Versender":
+
+```
+Stores → Konfiguration → Verkäufe → Versandmethoden → GLS Shipping → Standardeinstellungen für die Paketscheinerstellung
+```
+
 Wenn bereits eine Sendung (Lieferung) ohne Buchung eines Paketscheins erstellt wurde, können Sie das Packaging-Popup auch nachträglich aufrufen:
 
 ```
@@ -256,6 +264,12 @@ Stores → Konfiguration → Verkäufe → Versandmethoden → GLS Shipping → 
 ```
 
 ![gls_national_label_retoure](uploads/79ba78ab3eba5a9897b93c3848143fd1/gls_national_label_retoure.png)
+
+Als Empfänger der Retoure wird standardmäßig der in der Store-Konfiguration eingestellte Versandursprung an die GLS WebAPI übertragen. Sollten Sie eine davon abweichende Adresse für Rücksendungen verwenden wollen, können Sie die Einstellung "Verwende alternative Adresse für Retouren" in der Modulkonfiguration anwählen und dort Ihre Rücksendeadresse hinterlegen.
+
+```
+Stores → Konfiguration → Verkäufe → Versandmethoden → GLS Shipping → Standardeinstellungen für die Paketscheinerstellung
+```
 
 ### Sendungsverfolgung (Tracking)
 
