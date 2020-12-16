@@ -127,7 +127,7 @@ Please note that payment methods marked as cash on delivery payment will be disa
 
 As soon as the [module configuration](#how-to-check-out-with-gls-shipping) was completed, orders can be placed using the GLS shipping method.
 
-![gls_orders_grid](uploads/6b629d8eac3b9d36019cdddbfd452b71/gls_orders_grid.png)
+![gls_orders_grid](uploads/681da7989cdb02d0b5cd8c740fc58703/gls_orders_grid.png)
 
 In order to retrieve a GLS shipping label, open one of these orders in the Magento admin panel and navigate to the *New Shipment* page. Specify the item quantities to ship and check the *Create Shipping Label* box.
 
