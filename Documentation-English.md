@@ -94,7 +94,7 @@ In the *General Settings* section, enable _GLS Shipping_ by ticking the checkbox
 
 In the *Checkout Presentation* group, select the offline shipping method to be used for rates calculation (in this example: *Flatrate*).
 
-![gls_checkout_display](uploads/ae3044ac3bddc374e5dd951a4f22b1a4/gls_checkout_display.png)
+![gls_checkout_display](uploads/5d12c5f4732182776a0e925b1e01b161/gls_checkout_display.png)
 
 The display titles of the delivery method can also be changed here if desired.
 
