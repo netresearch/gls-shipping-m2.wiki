@@ -246,7 +246,7 @@ In addition to the value-added services available to parcel recipients, GLS also
 
 These services can be selected when creating a shipping label via the packaging popup:
 
-![gls_addional_services_merchant_popup](uploads/043e205610c1070757ddc4efff00382a/gls_addional_services_merchant_popup.png)
+![gls_addional_services_merchant_popup](uploads/babb6425fef14fd66f457e1aea151b21/gls_addional_services_merchant_popup.png)
 
 To simplify recurring selection of services, default settings can be configured in the module configuration.
 
