@@ -300,14 +300,13 @@ Um mehrere bestimmte Bestellungen manuell zu verarbeiten, navigieren Sie zur Bes
 
 ![gls_shipments_grid_mass_create](uploads/3b6c707106539b3acfc8778466994fc5/gls_shipments_grid_mass_create.png)
 
-Um alle wartenden Bestellungen automatisch zu verarbeiten
-* [richten Sie Cronjobs ein](https://devdocs.magento.com/guides/v2.3/config-guide/cli/config-cli-subcommands-cron.html#create-or-remove-the-magento-crontab) und
-* konfigurieren Sie die automatische Label-Erstellung unter
-  ```
-  Stores → Konfiguration → Verkäufe → Versandmethoden → Allgemeine Konfiguration → Einstellungen für automatische Sendungserstellung
-  ```
+Um alle wartenden Bestellungen automatisch zu verarbeiten, [richten Sie Cron-Jobs ein](https://devdocs.magento.com/guides/v2.4/config-guide/cli/config-cli-subcommands-cron.html#create-or-remove-the-magento-crontab) und konfigurieren Sie die automatische Label-Erstellung:
 
-Wenn Sie Cronjobs für die vollautomatische Verarbeitung verwenden, wird dringend empfohlen, den Versandstatus im Auge zu behalten, um eine Anhäufung fehlgeschlagener Sendungen zu vermeiden.
+```
+Stores → Konfiguration → Verkäufe → Versandeinstellungen → Massenverarbeitung
+```
+
+Wenn Sie Cron-Jobs für die vollautomatische Sendungsverarbeitung verwenden, wird dringend empfohlen, den [Label-Status](#%C3%BCberblick-%C3%BCber-den-label-status-von-bestellungen) im Auge zu behalten, um eine Anhäufung fehlgeschlagener Sendungen zu vermeiden.
 
 ### Stornieren von Sendungen
 
