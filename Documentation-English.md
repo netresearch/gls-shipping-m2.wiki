@@ -413,7 +413,15 @@ Log files can be found in the Magento log directory:
 
 * `var/log/gls_shipping.log`
 
-### Fix Issues
+### Resolve Errors
+
+At first make sure that the [web service credentials are configured](#requirements-for-operation) in the module configuration.
+
+In case the error message does not point to a general communication problem but instead indicates issues with a certain order, then the cause is in most cases a problem with the shipment data. Input data for label creation are assembled from the store configuration, module configuration, sender and recipient address, and the product catalog.
+
+* The sender's address, if transmitted to the web service, is configured in the Magento shipping settings.
+* The recipient address can be edited via the order detail page or the shipment detail page.
+* Other shipping settings can be modified in packaging popup when creating the label manually.
 
 ## Uninstallation
 
