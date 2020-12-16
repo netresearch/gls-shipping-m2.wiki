@@ -377,7 +377,7 @@ The *Label Status* column in the orders grid indicates when a label creation fai
 
 When requesting a shipping label manually via the packaging popup, then possible GLS WebAPI error messages are displayed right at the top.
 
-> :exclamation: **SCREENSHOT**
+![gls_error_message_packaging_popup](uploads/579d932168d4fc538bf807e8ebf132d3/gls_error_message_packaging_popup.png)
 
 When requesting shipping labels via the orders grid's mass action, then possible GLS WebAPI error messages are displayed at the top of the page.
 
@@ -385,7 +385,7 @@ When requesting shipping labels via the orders grid's mass action, then possible
 
 During bulk label creation, error messages are also added to the respective order's comments history. This is helpful in fully automated cron context where no user interaction happens.
 
-> :exclamation: **SCREENSHOT**
+![gls_error_message_packaging_popup](uploads/5e01a431350bdb5155c9643341396d74/gls_error_message_packaging_popup.png)
 
 ### Review Log Files
 
