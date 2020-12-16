@@ -334,7 +334,7 @@ Note that in the rare case of partial success (i.e. some of the shipment's track
 
 ### How to Review Order Fulfillment Status
 
-The Magento order status does not reflect whether or not a shipping *label* was created for an order. To overcome this, the extension introduces a separate *Label Status* column to the order list. The possible statuses are:
+The Magento order status does not reflect whether or not a shipping *label* was created for an order. To overcome this, the extension introduces a separate *Label Status* column to the orders list. The possible statuses are:
 
 * *Pending*: Shipping labels for the order were either cancelled or not yet created. (grey)
 * *Partial*: Shipping labels were successfully created for some order items. (yellow)
@@ -353,28 +353,23 @@ The icon shows the respective label status at first glance:
 
 ![gls_orders_grid_label_status](uploads/8b00a6c84f29c918191bee749104ba1a/gls_orders_grid_label_status.png)
 
-
 ## Data privacy
 
-> :exclamation: **GLS Kontext**
+The _GLS Shipping_ extension sends user or recipient data and information to the GLS WebAPI for shipping fulfillment:
 
-GLS Shipping extension sends user or recipient data and information to the GLS WebAPI web service for shipping fulfillment:
-
-* To determine available additional services in the checkout, the **postal code** is transmitted
 * To request a shipping label, the **recipient's address** is transmitted
-* If the *FlexDeliveryService* service is selected, the **e-mail address** is transmitted
-* If the *DepositService* service was selected, the specified **deposit location** will be transmitted
+* If the *FlexDeliveryService* service is selected, the **email address** is transmitted
+* If the *DepositService* service was selected, the specified **place of deposit** will be transmitted
 * To request a return label, the **recipient's address** is transmitted
 
 In addition to the Magento database schema, the extension stores consumer data in the following database tables:
 
-* `xxx_recipient_street`: The `sales_order_address.street` field, split into parts (street name, street number, address addition)
-* `xxx_quote_address_shipping_option_selection` and `xxx_order_address_shipping_option_selection`: value-added service details specified in checkout, e.g.
-  * If the *DepositService* was selected, the specified deposit location is saved
+* `nrshipping_recipient_street`: The `sales_order_address.street` field, split into parts (street name, street number, address addition)
+* `nrshipping_quote_address_shipping_option_selection` and `nrshipping_order_address_shipping_option_selection`: value-added service details specified in checkout, e.g.
+  * the specified **place of deposit** if the *DepositService* was selected
+  * the notification **email address** if the *FlexDeliveryService* was selected
 
 If logging has been enabled, the GLS log files in the Magento log directory may also contain the aforementioned data. Logging should be enabled for troubleshooting only, and the log files should be cleared regularly.
-
-> :exclamation: **CHECK FOR TO BE INSERT SECTIONS**
 
 ## Troubleshooting
 
@@ -382,14 +377,19 @@ The *Label Status* column in the orders grid indicates when a label creation fai
 
 ### Review response messages
 
-Error responses from the GLS web service are added to the order comments history.
+When requesting a shipping label manually via the packaging popup, then possible GLS WebAPI error messages are displayed right at the top.
 
 > :exclamation: **SCREENSHOT**
 
-> :exclamation: **CHECK FOR TO BE INSERT SECTIONS**
+When requesting shipping labels via the orders grid's mass action, then possible GLS WebAPI error messages are displayed at the top of the page.
 
+> :exclamation: **SCREENSHOT**
 
-### Review log files
+During bulk label creation, error messages are also added to the respective order's comments history. This is helpful in fully automated cron context where no user interaction happens.
+
+> :exclamation: **SCREENSHOT**
+
+### Review Log Files
 
 > :exclamation: **GLS Kontext**
 
@@ -402,17 +402,18 @@ Stores → Configuration → Sales → Shipping Methods → GLS Shipping → Gen
 
 The *Log Level* setting allows to filter the messages by severity:
 
-* Errors: Requests that failed to create a label
-* Info: *Errors* + *Warnings* + Requests that succeeded to create a label with no issues
-  * Please note: This log level should only be set when solving problems, as this can lead to very large log files!
+* Errors: Failed interaction with the web service
+* Info: Failed and successful interaction with the web service (all API communication)
+
+> Please note that the log level "Info" should only be set when solving problems, as this can lead to very large log files!
 
 ![gls_logging](uploads/3a4b736370af116a142bc2033def2628/gls_logging.png)
 
 Log files can be found in the Magento log directory:
 
-* `var/log/gls_paket.log`
+* `var/log/gls_shipping.log`
 
-> :exclamation: **CHECK FOR TO BE INSERT SECTIONS**
+### Fix Issues
 
 ## Uninstallation
 
