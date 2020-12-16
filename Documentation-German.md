@@ -133,7 +133,7 @@ Beachten Sie, dass Zahlarten, die als Nachnahme gekennzeichnet sind, im Checkout
 
 Sobald die [Konfiguration der Extension](#checkout-mit-gls-shipping) vollständig ist, können Bestellungen mit Versand über GLS angelegt werden.
 
-![gls_orders_grid](uploads/d2b7d53b793f7005a7458dca8119c38a/gls_orders_grid.png)
+![gls_orders_grid](uploads/a8b9bb5a4321055d5ec27fdf6106f1e8/gls_orders_grid.png)
 
 Für diese Bestellungen erstellen Sie den Paketschein, indem Sie im Magento-Händlerbereich die Bestellung öffnen und anschließend zur Seite _Neue Sendung_ navigieren. Wählen Sie dort die zu versendenden Artikel aus und aktivieren Sie die Checkbox _Versandetikett erstellen_.
 
