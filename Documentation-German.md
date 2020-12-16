@@ -255,7 +255,7 @@ Neben den im Checkout verfügbaren Services, die sich an Käufer richten, bietet
 
 Die benannten Services können beim Erstellen des Paketscheins im Packaging-Popup gewählt werden:
 
-> :exclamation: Screenshot -> ![de__additional_services](uploads/596cc5548124645dd319921c48d312c1/de__additional_services.png)
+![gls_addional_services_merchant_popup](uploads/7f7d5dfa95c6c018d40de4bd587dc44a/gls_addional_services_merchant_popup.png)
 
 Um die wiederholte Service-Auswahl zu vereinfachen, können Vorgabewerte für "LetterboxService nutzen" und "Retoureschein ins Paket legen" in der Modulkonfiguration eingestellt werden:
 
