@@ -73,7 +73,7 @@ Stores → Configuration → Sales → Delivery Methods → Flat Rate
 
 Configure the rates according to the method's capabilities. Make sure the method itself (in this example _Flat Rate_) is **not enabled**. Otherwise, the configured rates will be offered to consumers in addition to GLS – but without the option to create shipping labels for the order. _GLS Shipping_ uses the values defined here even in deactivated state.
 
-![gls_flatrate_settings](uploads/b27aaad39c58f2e533972e5b78f74608/gls_flatrate_settings.png)
+![gls_flatrate_settings](uploads/2734832fd1aa108dc5e8b2230ab98e0d/gls_flatrate_settings.png)
 
 Preparing other delivery methods for use with _GLS Shipping_ works in the same manner. Only one shipping method can be configured to serve as rates provider for _GLS Shipping_ at the same time.
 
