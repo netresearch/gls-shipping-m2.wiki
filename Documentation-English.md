@@ -330,16 +330,20 @@ When using cron for fully automated processing, it is highly recommended to keep
 
 ### How to cancel a shipment
 
-> :exclamation: **GLS Kontext**
+All labels created via the GLS Shipping web service (from a merchant to a recipient) will be billed on the next date of your individual billing cycle - regardless of whether they are actually used or not.
 
-Labels created via the GLS web service are liable for costs as soon as they are manifested – no matter if they end up being used or not. The shipment manifestation happens automatically every day in the GLS Business Customer Portal.
+Before this particular time, you can cancel labels free of charge. 
 
-As long as shipment orders are not manifested, they can be cancelled at no charge. To cancel a shipment's labels, go to the shipment details page and click the *Cancel Labels* button in the main actions toolbar:
+To cancel a shipment's labels, go to the shipment details page and click the *Cancel Labels* button in the main actions toolbar:
 
 ```
 Sales → Shipments → View
 Sales → Orders → View → Shipments → View
 ```
+
+Return Labels are generally not charged until claimed by the recipient.
+
+> :exclamation: **GLS Kontext**
 
 If the cancellation of the shipment's tracking numbers did not entirely fail at the web service, then all GLS labels and tracks created for this shipment will be cancelled and removed. It is not possible to cancel individual labels of a multi-package shipment because Magento does not allow to recreate them individually.
 
