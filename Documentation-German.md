@@ -308,16 +308,20 @@ Wenn Sie Cronjobs für die vollautomatische Verarbeitung verwenden, wird dringen
 
 ### Stornieren von Sendungen
 
-> :exclamation: **GLS Kontext**
+Alle über den GLS Shipping-Webservice erstellten Labels (vom Merchant zum Empfänger) werden zum nächsten Datum Ihres individuellen Abrechnungszeitpunktes in Rechnung gestellt - unabhängig davon, ob sie tatsächlich verwendet werden oder nicht.
 
-Alle über den GLS Shipping-Webservice erstellten Label sind nach ihrer Manifestation kostenpflichtig - unabhängig davon, ob sie tatsächlich verwendet werden oder nicht. Die Sendungsmanifestation erfolgt automatisch jeden Tag im GLS Geschäftskundenportal.
+Vor diesem jeweiligen individuellen Zeitpunkt, können sie Labels kostenlos stornieren. 
 
-Solange Versandaufträge nicht manifestiert sind, können sie kostenlos storniert werden. Um die Label einer Sendung zu stornieren, rufen Sie die Seite mit den Versanddetails auf und klicken Sie in der Symbolleiste der Hauptaktionen auf die Schaltfläche *Versandaufträge stornieren*:
+Um die Label einer Sendung zu stornieren, rufen Sie die Seite mit den Versanddetails auf und klicken Sie in der Symbolleiste der Hauptaktionen auf die Schaltfläche *Versandaufträge stornieren*:
 
 ```
 Verkäufe → Lieferungen → Ansehen
 Verkäufe → Bestellungen → Ansehen → Lieferungen → Ansehen
 ```
+
+Return Labels werden generell erst berechnet, sofern Sie durch den Empfänger in Anspruch genommen wurden.
+
+> :exclamation: **GLS Kontext**
 
 Wenn die Stornierung der Trackingnummern über Webservice nicht fehlgeschlagen ist, werden alle für diese Sendung erstellten Versandlabels storniert und entfernt. Es ist nicht möglich, einzelne Label einer Lieferung mit mehreren Paketen zu stornieren, da Magento es nicht erlaubt, sie einzeln neu zu erstellen.
 
