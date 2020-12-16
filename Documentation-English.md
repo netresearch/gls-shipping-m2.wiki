@@ -82,7 +82,7 @@ Preparing other delivery methods for use with _GLS Shipping_ works in the same m
 
 #### Module Configuration
 
-In order to enable _GLS Shipping_ with the prepared delivery, navigate to the module configuration.
+In order to enable _GLS Shipping_ with the prepared delivery method, navigate to the module configuration.
 
 ```
 Stores → Configuration → Sales → Delivery Methods → GLS Shipping
@@ -114,11 +114,11 @@ Stores → Configuration → Sales → Shipping Settings → Parcel Processing
 
 ![gls_cod_settings](uploads/58313b65e19594e84d48c4e023cb4121/gls_cod_settings.png)
 
-In the field "Cash On Delivery Payment Methods", select those payment methods that should lead to the order amount being collected by GLS. The field "Cash on Delivery Reason for Payment" is used to configure a text that should be used when GLS transfers the collected amount to your bank account. Placeholders will be replaced by the respective order's actual values.
+In the field "Cash On Delivery Payment Methods", select those payment methods that should lead to the order amount being collected by GLS. The field "Cash on Delivery Reason for Payment" is used to configure a text that is going to be used when GLS transfers the collected amount to your bank account. Placeholders will be replaced by the respective order's actual values.
 
 Please note that payment methods marked as cash on delivery payment will be disabled during checkout if
 
-* CoD payment is not supported in the customer's destination country, or
+* CoD payment is not supported for the customer's destination country, or
 * incompatible value-added services were selected (e.g. place of deposit).
 
 > Note that orders with CoD payment cannot be split into multiple partial shipments.
@@ -187,7 +187,7 @@ Stores → Configuration → Sales → Delivery Methods → GLS Shipping → Def
 
 ### How to Access Shipping Labels
 
-Shipping label PDFs can be accessed either individually per shipment or combined for multiple shipments (mass-action).
+Shipping label PDFs can be accessed either individually per shipment or combined for multiple shipments (mass action).
 
 To access an individual shipment's label(s), go to the shipment details page and click the *Print Shipping Label* button in the *Shipping and Tracking Information* section.
 
@@ -234,11 +234,11 @@ Stores → Configuration → Sales → Delivery Methods → GLS Shipping → Shi
 * With *DepositService*, users can specify an alternative delivery location for their shipment. GLS will drop off the package at the recipient's desired location.
 * With *Guaranteed24Service*, users can order delivery on the next working day (except Saturdays) – Germany-wide, excluding islands. To allow delivery in time, the parcel must be handed over to GLS on the same day. The module configuration setting "Latest Order Time for Same-Day Dispatch" is used to decide whether the service can be offered to the buyer or not.
 
-Additional services may impact the actual shipping cost. As a merchant, you can decide to pass on the cost reduction or surcharge to your customers by specifying adjustment amounts in the module configuration. Shipping cost adjustments will be display as a separate amount in checkout and order totals.
+Additional services may impact the actual shipping cost. As a merchant, you can decide to pass on the cost reduction or surcharge to your customers by specifying adjustment amounts in the module configuration. Shipping cost adjustments will be displayed as separate amount in checkout and order totals.
 
 > Note that discounts are only applied up to the configured shipping amount. That is, the sum of shipping amount and service adjustment will never fall below 0 (zero).
 
-The mentioned value-added services are only available for users in checkout. They cannot be booked with admin orders. When creating the shipping label, the user's selection can only be disabled completely. Service details, such as the selected place of deposit cannot be changed.
+The aforementioned value-added services are only available in checkout. They cannot be booked with admin orders. When creating the shipping label, the user's selection can only be disabled completely. Service details, such as the selected place of deposit, cannot be changed.
 
 ### How to Book Value-added Services as Merchant
 
@@ -259,8 +259,6 @@ Stores → Configuration → Sales → Delivery Methods → GLS Shipping → Def
 
 ![gls_addional_services_merchant](uploads/937d5ba370b659a798f0776e685b05b5/gls_addional_services_merchant.png)
 
-> :exclamation: **SCREENSHOT**
-
 Per default, the address configured as shipping origin will be used as return shipment recipient. To have return shipments sent back to a different address, check the "Use Alternative Returns Address" box in the module configuration and specify the desired address.
 
 ```
@@ -269,7 +267,7 @@ Stores → Configuration → Sales → Delivery Methods → GLS Shipping → Def
 
 ### How to Track a Shipment
 
-To follow delivery progress, access the link to the GLS parcel tracking website via the Magento tracking popup:
+To follow delivery progress, follow the link to the GLS parcel tracking website via the Magento tracking popup:
 
 Admin panel users:
 
@@ -305,7 +303,7 @@ Creating shipments manually can be time-consuming for merchants with a high ship
 
 Both variants require product attributes and module configuration defaults (additional services, customs settings, etc.) to be properly set. Shipments that require merchant interaction (because required shipping options are not pre-configured) cannot be mass-processed.
 
-To process a list of orders manually, navigate to the order list, select the orders to process, and use the *Create Shipments* mass action:
+To process a list of orders manually, navigate to the orders list, select the orders to process, and use the *Create Shipments* mass action:
 
 ![gls_shipments_grid_mass_create](uploads/ca971c3b5d904836d2e20ddbbb3cba05/gls_shipments_grid_mass_create.png)
 
@@ -334,7 +332,7 @@ Note that in the rare case of partial success (i.e. some of the shipment's track
 
 ### How to Review Order Fulfillment Status
 
-The Magento order status does not reflect whether or not a shipping *label* was created for an order. To overcome this, the extension introduces a separate *Label Status* column to the orders list. The possible statuses are:
+The Magento order status does not reflect whether or not a shipping label was created for an order. To overcome this, the extension introduces a separate *Label Status* column to the orders list. The possible statuses are:
 
 * *Pending*: Shipping labels for the order were either cancelled or not yet created. (grey)
 * *Partial*: Shipping labels were successfully created for some order items. (yellow)
@@ -355,17 +353,17 @@ The icon shows the respective label status at first glance:
 
 ## Data privacy
 
-The _GLS Shipping_ extension sends user or recipient data and information to the GLS WebAPI for shipping fulfillment:
+The _GLS Shipping_ extension sends user or recipient data to the GLS WebAPI for shipment fulfillment:
 
 * To request a shipping label, the **recipient's address** is transmitted
-* If the *FlexDeliveryService* service is selected, the **email address** is transmitted
-* If the *DepositService* service was selected, the specified **place of deposit** will be transmitted
+* If the *FlexDeliveryService* service was selected, the **email address** is transmitted
+* If the *DepositService* service was selected, the specified **place of deposit** is transmitted
 * To request a return label, the **recipient's address** is transmitted
 
 In addition to the Magento database schema, the extension stores consumer data in the following database tables:
 
 * `nrshipping_recipient_street`: The `sales_order_address.street` field, split into parts (street name, street number, address addition)
-* `nrshipping_quote_address_shipping_option_selection` and `nrshipping_order_address_shipping_option_selection`: value-added service details specified in checkout, e.g.
+* `nrshipping_quote_address_shipping_option_selection` and `nrshipping_order_address_shipping_option_selection`: value-added service details specified during checkout, e.g.
   * the specified **place of deposit** if the *DepositService* was selected
   * the notification **email address** if the *FlexDeliveryService* was selected
 
@@ -391,8 +389,6 @@ During bulk label creation, error messages are also added to the respective orde
 
 ### Review Log Files
 
-> :exclamation: **GLS Kontext**
-
 The extension can be configured to log web service communication. Navigate to the module configuration and enable logging.
 
 ```
@@ -415,7 +411,7 @@ Log files can be found in the Magento log directory:
 
 ### Resolve Errors
 
-At first make sure that the [web service credentials are configured](#requirements-for-operation) in the module configuration.
+At first, make sure that the [web service credentials are configured](#requirements-for-operation) in the module configuration.
 
 In case the error message does not point to a general communication problem but instead indicates issues with a certain order, then the cause is in most cases a problem with the shipment data. Input data for label creation are assembled from the store configuration, module configuration, sender and recipient address, and the product catalog.
 
