@@ -260,9 +260,10 @@ Stores → Konfiguration → Verkäufe → Versandmethoden → GLS Shipping → 
 
 ### Sendungsverfolgung (Tracking)
 
-Mit der Extension können Käufer und Händler den Versandfortschritt direkt verfolgen. Auf das Tracking-Popup kann über die folgenden Pfade zugegriffen werden:
+Den Versandfortschritt können Kunden und Händler über die GLS-Sendungsverfolgung nachvollziehen. Auf den Link für eine Sendung kann über das Magento Tracking-Popup zugegriffen werden:
 
-* Admin-Panel Benutzer:
+Admin-Panel Benutzer:
+
 ```
 Verkäufe → Bestellungen → Ansehen → Abschnitt Versandinformationen → Bestellung verfolgen
 Verkäufe → Bestellungen → Ansehen → Lieferungen → Ansehen → Versand und Trackinginformationen → Sendung verfolgen
@@ -270,20 +271,22 @@ Verkäufe → Bestellungen → Ansehen → Lieferungen → Ansehen → Versand u
 Verkäufe → Lieferungen → Ansehen → Versand und Trackinginformationen → Diese Sendung verfolgen
 Verkäufe → Lieferungen → Ansehen → Versand und Trackinginformationen → [Tracking-Nummer]
 ```
-* Registrierte Benutzer im Shop-Frontend:
+
+Registrierte Benutzer im Shop-Frontend:
+
 ```
 Mein Konto → Meine Bestellungen → Lieferungen → Alle Sendungen verfolgen
 Mein Konto → Meine Bestellungen → Lieferungen → Diese Sendung verfolgen
 Mein Konto → Meine Bestellungen → Lieferungen → [Tracking-Nummer]
 ```
-* Gäste im Shop-Frontend:
+
+Gäste im Shop-Frontend:
+
 ```
 Bestellungen und Retouren → Lieferungen → Alle Sendungen verfolgen
 Bestellungen und Retouren → Lieferungen → Diese Sendung verfolgen
 Bestellungen und Retouren → Lieferungen → [Tracking-Nummer]
 ```
-
-Im Popup Fenster wird der Link zur [GLS Sendungsverfolgung](https://gls-group.eu/GROUP/en/parcel-tracking) angezeigt.
 
 ![gls_tracking_information](uploads/613665cda6cdb0c53e3622ae5a72d1c7/gls_tracking_information.png)
 
