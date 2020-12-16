@@ -7,7 +7,6 @@ Anbieter des Plugins: **GLS Germany GmbH & Co. OHG**
 
 [[_TOC_]]
 
-
 ## Gegenstand des Plugins
 
 Die Extension GLS Shipping (Official) für Magento 2 ermöglicht es Ihnen, GLS als Versandart zusammen mit zubuchbaren Services im Checkout anzubieten. Die anschließende Bestellabwicklung mit GLS-Paketscheindruck erfolgt direkt aus dem Magento-Händlerbereich. Die Extension integriert dazu die GLS WebAPI für die Paketverarbeitung und -stornierung in die Auftragsverarbeitung von Magento.
@@ -136,7 +135,7 @@ Sofern die [Konfiguration der Extension](#checkout-mit-gls-shipping) vollständi
 
 > :exclamation: Screenshot -> ![de__orders_grid](uploads/6d6d434505dd1b72564ad2cb2d14c819/de__orders_grid.png)
 
-Für diese Bestellungen erstellen Sie den Paketschein, indem Sie im Administrationsbereich die Bestellung öffnen und anschließend zur Seite _Neue Sendung_ navigieren. Wählen Sie dort die zu versendenden Artikel aus und aktivieren Sie die Checkbox _Versandetikett erstellen_.
+Für diese Bestellungen erstellen Sie den Paketschein, indem Sie im Magento-Händlerbereich die Bestellung öffnen und anschließend zur Seite _Neue Sendung_ navigieren. Wählen Sie dort die zu versendenden Artikel aus und aktivieren Sie die Checkbox _Versandetikett erstellen_.
 
 ```
 Verkäufe → Bestellungen → Ansehen → Versenden
@@ -310,26 +309,21 @@ Wenn Sie Cron-Jobs für die vollautomatische Sendungsverarbeitung verwenden, wir
 
 ### Stornieren von Sendungen
 
-Alle über den GLS Shipping-Webservice erstellten Labels (vom Merchant zum Empfänger) werden zum nächsten Datum Ihres individuellen Abrechnungszeitpunktes in Rechnung gestellt - unabhängig davon, ob sie tatsächlich verwendet werden oder nicht.
+Die Kosten für über die GLS-WebAPI gebuchte Paketscheine werden zum Termin Ihrer nächsten Abrechnung fällig – unabhängig davon, ob sie tatsächlich verwendet werden oder nicht. Davon ausgenommen sind Retouren-Paketscheine. Diese werden erst berechnet, nachdem sie durch den Empfänger tatsächlich in Anspruch genommen wurden.
 
-Vor diesem jeweiligen individuellen Zeitpunkt, können sie Labels kostenlos stornieren. 
-
-Um die Label einer Sendung zu stornieren, rufen Sie die Seite mit den Versanddetails auf und klicken Sie in der Symbolleiste der Hauptaktionen auf die Schaltfläche *Versandaufträge stornieren*:
+Reguläre Paketscheine können vor dem Eintreten des Abrechnungszeitpunkts kostenlos storniert werden. Rufen Sie dazu im Magento-Händlerbereich die Detailseite eines Lieferscheins auf und betätigen Sie die Schaltfläche "Versandaufträge stornieren":
 
 ```
 Verkäufe → Lieferungen → Ansehen
 Verkäufe → Bestellungen → Ansehen → Lieferungen → Ansehen
 ```
 
-Return Labels werden generell erst berechnet, sofern Sie durch den Empfänger in Anspruch genommen wurden.
+Wenn die Stornierung der Sendung über die GLS-WebAPI erfolgreich war, dann werden Sendungsnummer und Paketschein vom Lieferschein entfernt. Falls eine Sendung in mehrere Paketescheine aufgeteilt worden ist, dann auch alle am Lieferschein hinterlegten Sendungsnummern storniert. Selektives Stornieren von Paketscheinen ist nicht möglich, da Magento es nicht erlaubt, sie einzeln neu zu erstellen.
 
-> :exclamation: **GLS Kontext**
-
-Wenn die Stornierung der Trackingnummern über Webservice nicht fehlgeschlagen ist, werden alle für diese Sendung erstellten Versandlabels storniert und entfernt. Es ist nicht möglich, einzelne Label einer Lieferung mit mehreren Paketen zu stornieren, da Magento es nicht erlaubt, sie einzeln neu zu erstellen.
-
-Beachten Sie, dass in seltenen Fällen einer teilweisen Stornierung (d.h. einige der Trackingnummern konnten storniert werden, andere jedoch nicht) die Label dennoch aus dem System gelöscht werden.
+> Beachten Sie, dass im seltenen Fall einer teilweise erfolgreichen Stornierung (d.h. einige der Sendungsnummern konnten storniert werden, andere jedoch nicht) dennoch alle Paketscheine aus dem System gelöscht werden.
 
 ### Überblick über den Label-Status von Bestellungen
+
 Der Magento-Bestellstatus gibt nicht an, ob für eine Bestellung ein *Versandlabel* erstellt wurde oder nicht. Dafür fügt die Extension der Bestellliste eine separate Spalte *Label Status* hinzu. 
 
 Die möglichen Einträge sind:
