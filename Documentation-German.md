@@ -189,7 +189,7 @@ Stores → Konfiguration → Verkäufe → Versandmethoden → GLS Shipping → 
 
 Auf die Versandlabel-PDFs kann einzeln oder gesammelt für mehrere Lieferungen zugegriffen werden (Massenaktion).
 
-Um das Label für eine einzelne Lieferung zu öffnen, gehen Sie auf die Lieferungs-Detailseite und klicken Sie im Abschnitt _Versand und Tracking-Informationen_ auf _Versandetikett drucken_.
+Um das Label für eine einzelne Lieferung zu öffnen, gehen Sie auf die Lieferungs-Detailseite und klicken Sie im Abschnitt _Versand- und Tracking-Informationen_ auf _Versandetikett drucken_.
 
 ```
 Verkäufe → Lieferungen → Ansehen
@@ -219,7 +219,7 @@ Verkäufe → Bestellungen
 
 Beachten Sie bitte, dass hiermit nur die Versandlabel geöffnet werden können, die bereits im Shopsystem von der GLS WebAPI abgerufen worden sind.
 
-### Zubuchbare Services (für Käufer)
+### Zubuchbare Services für Paketempfänger
 
 GLS Shipping bietet Paketempfängern zubuchbare Services an. Mit der Extension können Händler dem Käufer diese Dienste über die Modulkonfiguration anbieten:
 
@@ -227,37 +227,36 @@ GLS Shipping bietet Paketempfängern zubuchbare Services an. Mit der Extension k
 Stores → Konfiguration → Verkäufe → Versandmethoden → GLS Shipping → Versandoptionen für Käufer im Checkout
 ```
 
-* Der Service _FlexDeliveryService_ überträgt die E-Mail-Adresse des Käufers an GLS. GLS informiert Ihre Empfänger über die voraussichtliche Zustellung und stellt eine Vielzahl an Zustelloptionen zur Verfügung.
-* Mit _DepositService_ können Käufer einen alternativen Zustellort für ihre Lieferung angeben. GLS stellt das Paket am vom Empfänger gewünschten Ort ab.
-* Mit _Guaranteed24Service_ können Käufer die garantierte Zustellung am nächsten Werktag (außer samstags) – deutschlandweit ordern.
-
-Dieser zubuchbare Services erhöhen Ihres Zustellwahrscheinlichkeit oder sind ggf. mit zusätzlichen Kosten verbunden. Sie als Händler können die Nutzung dieser Services optionalen mit entsprechenden Preisanpassung (Auf- oder Abschläge) für Ihre Kunden belegen. Sofern genutzt, werden die Preisanpassung dem Bestellbetrag des Käufers hinzugefügt bzw. abgezogen, sowie als separate Position in der Bestellung angezeigt.
-
 ![gls_checkout_services](uploads/173ba74aa52ba77dee592932d289e83e/gls_checkout_services.png)
 
-Zubuchbare Services sind nur für Käufer im Checkout verfügbar. Sie können nicht bei Admin-Bestellungen gebucht werden. Beim Erstellen des Versandlabels kann die Auswahl eines Käufers ggf. überregelt werden. (z.B. zur Auflösung von Konflikten bei Versandverzug)
+* Der Service _FlexDeliveryService_ überträgt die E-Mail-Adresse des Käufers an GLS. GLS informiert Ihre Empfänger über die voraussichtliche Zustellung und stellt eine Vielzahl an Zustelloptionen zur Verfügung.
+* Mit _DepositService_ können Käufer einen alternativen Ablageort für ihre Lieferung angeben. GLS stellt das Paket am vom Empfänger gewünschten Ort ab.
+* Mit _Guaranteed24Service_ können Käufer die garantierte Zustellung am nächsten Werktag (außer samstags) – deutschlandweit ordern.
 
+Zubuchbare Services können sich auf die tatsächlich anfallenden Versandkosten auswirken. Als Händler haben Sie die Möglichkeit, Preisanpassungen (Auf- oder Abschläge) an Ihre Kunden weiterzureichen. Konfigurieren Sie dazu den gewünschten Betrag in der Modulkonfiguration. Preisanpassungen werden als separate Position im Checkout und der Bestellung ausgewiesen.
 
-### Buchen weiterer Services (für Händler)
+> Beachten Sie, dass ein Abschlag/Rabatt maximal bis zur Höhe des ursprünglich konfigurierten Basispreises für die Versandkosten angewendet wird. Die Summe aus Basispreis und Preisanpassung wird niemals 0 (null) unterschreiten.
 
-Neben den Zusatzservices für Käufer (verfügbar im Checkout) ermöglich die GLS Shipping Extension einige [Zubuchbare Services](https://www.gls-pakete.de/geschaeftlich-versenden/versand-national) für Händler:
+Die benannten Services sind nur durch Käufer im Checkout wählbar. Sie können nicht bei Admin-Bestellungen gebucht werden. Beim Erstellen des Paketscheins können zuvor gewählte Services ggf. abgewählt werden, Service-Details wie z.B. der gewählte Ablageort können jedoch nicht verändert werden.
 
-* Mit _LetterboxService_ stellt GLS auf Wunsch ohne Empfänger-Unterschrift direkt in den Briefkasten zu.
-* Mit dem _beigelegtem GLS-Retourenlabel_ erstellen Sie den Retoureschein direkt mit der Labelerstellung und können diesen direkt ins Paket legen. Für den Retourenprozess kann der Empfänger sein Paket beliebig in einem der über 5.500 GLS PaketShops abgeben.
+### Zubuchbare Services für Händler
 
-Beim Erstellen eines Versandlabels über das Packaging-Popup können Händler die gewünschten Services wählen:
+Neben den im Checkout verfügbaren Services, die sich an Käufer richten, bietet GLS auch zubuchbare Services für Händler an. In der Extension _GLS Shipping_ sind folgende Services für Händler umgesetzt:
+
+* Bei Buchung des _LetterboxService_ stellt GLS auf Wunsch ohne Empfänger-Unterschrift direkt in den Briefkasten zu.
+* Bei Buchung des _ShopReturnService_ erhalten Sie zusätzlich zum regulären Paketschein auch ein Retouren-Paketschein, den Sie dem Paket beilegen können. Im Fall einer Retoure kann der Empfänger seine Rücksendung in einem der über 5.500 GLS PaketShops abgeben.
+
+Die benannten Services können beim Erstellen des Paketscheins im Packaging-Popup gewählt werden:
 
 > :exclamation: Screenshot -> ![de__additional_services](uploads/596cc5548124645dd319921c48d312c1/de__additional_services.png)
 
-Um die wiederholte Service-Auswahl zu vereinfachen können Standardeinstellungen in der Modulkonfiguration gesetzt werden:
+Um die wiederholte Service-Auswahl zu vereinfachen, können Vorgabewerte für _LetterboxService nutzen_ und _Retoureschein ins Paket legen_ in der Modulkonfiguration eingestellt werden:
 
 ```
-Stores → Konfiguration → Verkäufe → Versandmethoden → GLS Shipping → Standardeinstellungen für die Paketscheinerstellung → LetterboxService nutzen
-Stores → Konfiguration → Verkäufe → Versandmethoden → GLS Shipping → Standardeinstellungen für die Paketscheinerstellung → Retoureschein ins Paket legen
+Stores → Konfiguration → Verkäufe → Versandmethoden → GLS Shipping → Standardeinstellungen für die Paketscheinerstellung
 ```
 
 ![gls_national_label_retoure](uploads/79ba78ab3eba5a9897b93c3848143fd1/gls_national_label_retoure.png)
-
 
 ### Sendungsverfolgung (Tracking)
 
