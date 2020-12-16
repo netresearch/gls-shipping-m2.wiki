@@ -1,0 +1,97 @@
+@font-face {
+    font-family: 'Delivery';
+    src:  url('font/WOFF2/Delivery_W_Rg.woff2') format('woff2'),
+    url('font/WOFF/Delivery_W_Rg.woff2') format('woff');
+    font-weight: normal;
+}
+@font-face {
+    font-family: 'Delivery';
+    src:  url('font/WOFF2/Delivery_W_Bd.woff2') format('woff2'),
+    url('font/WOFF/Delivery_W_Bd.woff2') format('woff');
+    font-weight: bold;
+}
+@font-face {
+    font-family: 'Delivery';
+    src:  url('font/WOFF2/Delivery_W_It.woff2') format('woff2'),
+    url('font/WOFF/Delivery_W_It.woff2') format('woff');
+    font-weight: normal;
+    font-style: italic;
+}
+@font-face {
+    font-family: 'DeliveryHeadline';
+    src:  url('font/WOFF2/Delivery_W_CdBlk.woff2') format('woff2'),
+    url('font/WOFF/Delivery_W_CdBlk.woff2') format('woff');
+}
+
+body.markdown-body, a {
+    font-family: Delivery;
+    font-size: 22px;
+    color: rgba(0,0,0,.9);
+}
+
+.toc {
+    page-break-before: always;
+}
+
+h1, h2 {
+    color: rgb(212, 5, 17);
+    font-family: DeliveryHeadline;
+    text-transform: uppercase;
+    line-height: 1.1;
+}
+h1 {
+    font-size: 4em;
+    margin: 0;
+    background-color: rgb(255, 204, 0);
+    padding: 70px;
+}
+
+h1 + p {
+    background: linear-gradient(rgb(255, 204, 0), rgba(255, 204, 0, 0));
+    padding: 70px;
+    padding-top: 0;
+    padding-bottom: 140px;
+    margin-top: -1px;
+}
+
+img.hero {
+    border: none;
+    margin-bottom: -35px;
+    padding: 0;
+}
+
+h1::after {
+    display: none;
+}
+
+h2 {
+    font-size: 2.5em;
+}
+
+h3 {
+    font-size: 1.8em;
+    line-height: 1.2;
+}
+
+h4 {
+    font-size: 1.5em;
+    line-height: 1.2;
+}
+
+pre, code {
+    color: rgb(212, 5, 17) !important;
+    background: rgba(212, 5, 17, .06);
+}
+
+blockquote {
+    position: relative;
+    margin-left: 0;
+    max-width: 75%;
+    border-radius: 8px;
+    background-color: rgba(255, 204, 0, .1);
+}
+
+blockquote > p::before {
+    background-color: rgb(255, 204, 0);
+}
+

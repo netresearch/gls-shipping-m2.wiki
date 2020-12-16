@@ -1,0 +1,4 @@
+tmp/
+build/*.md
+build/*.pdf
+.idea

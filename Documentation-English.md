@@ -1,9 +1,6 @@
-![gls_title_image](uploads/c0d42ee510fad245789d8db9b33a8c3a/gls_title_image.png)
 # GLS Shipping (Official) for Magento 2
 
 Plugin provider: **GLS Germany GmbH & Co. OHG**
-
-## Table of Contents
 
 [[_TOC_]]
 
