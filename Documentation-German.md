@@ -179,8 +179,11 @@ Verkäufe → Bestellungen → Anzeigen → Lieferungen → Anzeigen → Versand
 
 ### Erstellen eines internationalen Versandauftrags
 
-> :exclamation: **GLS Kontext -> entfernt** 
+Die Erstellung einer internationalen Sendung ähnelt einer [nationalen Sendung](#erstellen-eines-nationalen-versandauftrags). Zusätzlich erscheint im Packaging-Popup das Eingabefeld _Incoterm_. Für dieses Feld kann über die Modulkonfiguration ein Vorgabewert festgelegt werden:
 
+```
+Stores → Konfiguration → Verkäufe → Versandmethoden → GLS Shipping → Standardeinstellungen für die Paketscheinerstellung → Frankatur
+```
 
 ### Zugriff auf Versandlabel
 
