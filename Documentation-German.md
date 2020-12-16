@@ -38,7 +38,7 @@ Sie sind noch kein GLS-Geschäftskunde und möchten ein individuelles Angebot er
 * E-Mail an telesales@gls-germany.com
 * +49 (0) 6677 / 646 38 6000 (Mo.–Fr. 8:00 – 17:00 Uhr)
 
-Die folgenden Angaben sind zur Konfiguration der Extension erforderlich:
+Die folgenden Angaben sind zur Anbindung der GLS WebAPI erforderlich:
 * **GLS WebAPI User**
 * **Passwort**
 * **Kunden-ID**
@@ -100,7 +100,7 @@ Aktivieren Sie im Abschnitt _Allgemeine Einstellungen_ die Versandart mit der Ch
 
 ![gls_general_settings_activation](uploads/c29f1d63985e1f3cf307ec13bd59a9c1/gls_general_settings_activation.png)
 
-Wählen Sie im Abschnitt _Checkout-Darstellung_ die Offline-Versandart aus, die für die Kostenberechnung vorbereitet worden ist (in diesem Beispiel _Flat Rate_).
+Wählen Sie im Abschnitt _Checkout-Darstellung_ die Offline-Versandart aus, die für die Kostenberechnung vorbereitet worden ist (in diesem Beispiel _Flatrate_).
 
 ![gls_checkout_display](uploads/cd867b1bf3e3f38da9414dff47c30968/gls_checkout_display.png)
 
@@ -112,17 +112,17 @@ GLS bietet die Zustellung von Paketsendungen per Nachnahme (Cash on Delivery) an
 
 Der eingezogene Betrag wird auf das im GLS Business Customer Portal hinterlegte Standard-Bankkonto überwiesen. Bitte wenden Sie sich an Ihren zuständigen GLS-Kontakt, um Ergänzungen oder Änderungen hinsichtlich der hinterlegten Bankdaten zu bewirken.
 
-#### Zahlarten zuweisen
+#### Nachnahmezahlungen konfigurieren
 
-Installierte Zahlsarten müssen für die Verwendung mit GLS Shipping eindeutig als Nachnahmezahlungen gekennzeichnet sein. Wenn der Kunde eine Bestellung mit einer dieser Zahlarten aufgibt, dann ist auf dem Versandetikett ein Nachnahme-Indikator zu sehen, und der Paketbote holt die Zahlung beim Empfänger ab.
+Installierte Zahlarten müssen für die Verwendung mit GLS Shipping eindeutig als Nachnahmezahlarten gekennzeichnet sein. Wenn der Kunde eine Bestellung mit einer dieser Zahlarten aufgibt, dann ist auf dem Versandetikett ein Nachnahme-Indikator zu sehen, und der Paketbote holt die Zahlung beim Empfänger ab.
 
 ```
-Stores → Konfiguration → Verkäufe → Versandeinstellungen → Sendungsverarbeitung → Nachnahmezahlungsmethoden
+Stores → Konfiguration → Verkäufe → Versandeinstellungen → Sendungsverarbeitung
 ```
-
-Wählen Sie die Zahlart(en) für Nachnahmezahlungen aus.
 
 ![gls_cod_settings](uploads/66c2cde7ffa94ba44523c891d631ae6b/gls_cod_settings.png)
+
+Wählen Sie im Feld _Nachnahmezahlungsmethoden_ diejenigen Zahlarten aus, für die bei Erstellung des Paketscheins der Nachnahme-Service gebucht werden soll. Im Feld _Verwendungszweck Nachnahmezahlung_ können Sie einen Text für den Verwendungszweck festlegen, der bei Buchung des Nachnahmebetrags auf Ihr Konto angegeben werden soll. Die Platzhalter werden dabei durch konkrete Werte entsprechend der jeweiligen Bestellung ersetzt.
 
 Beachten Sie, dass Zahlarten, die als Nachnahme gekennzeichnet sind, im Checkout automatisch ausgeblendet werden, wenn:
 * Nachnahmezahlungen für das Empfängerland nicht verfügbar sind oder
