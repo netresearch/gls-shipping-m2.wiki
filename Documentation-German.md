@@ -245,7 +245,7 @@ Die benannten Services sind nur durch Käufer im Checkout wählbar. Sie können 
 
 Neben den im Checkout verfügbaren Services, die sich an Käufer richten, bietet GLS auch zubuchbare Services für Händler an. In der Extension _GLS Shipping_ sind folgende Services für Händler umgesetzt:
 
-* Bei Buchung des _LetterboxService_ stellt GLS auf Wunsch ohne Empfänger-Unterschrift direkt in den Briefkasten zu.
+* Bei Buchung des _LetterboxService_ stellt GLS auf Wunsch ohne Empfänger-Unterschrift direkt in den Briefkasten zu. Die Zustellung in den Briefkasten ist natürlich nur für Sendungen möglich, die in einen Briefkasten passen. Die Entscheidung hierzu obliegt dem Händler.
 * Bei Buchung des _ShopReturnService_ erhalten Sie zusätzlich zum regulären Paketschein auch ein Retouren-Paketschein, den Sie dem Paket beilegen können. Im Fall einer Retoure kann der Empfänger seine Rücksendung in einem der über 5.500 GLS PaketShops abgeben.
 
 Die benannten Services können beim Erstellen des Paketscheins im Packaging-Popup gewählt werden:
