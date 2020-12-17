@@ -12,7 +12,7 @@ Please note that _GLS Shipping_ is a plugin for customers of **GLS Germany GmbH 
 
 ## Installation
 
-The extension _GLS Shipping_ for Magento 2 consists of multiple packages. As an integrator, you acquire the Composer package `gls/shipping-m2` from the [Magento Marketplace](https://marketplace.magento.com/dhl-shipping-m2.html). Further packages will be installed as dependencies. Proceed with the [installation via Magento Extension Manager](https://docs.magento.com/marketplace/user_guide/buyers/install-extension.html) or follow the [command line installation procedure](https://devdocs.magento.com/extensions/install/).
+The extension _GLS Shipping_ for Magento 2 consists of multiple packages. As an integrator, you acquire the Composer package `gls/shipping-m2` from the [Magento Marketplace](https://marketplace.magento.com/gls-shipping-m2.html). Further packages will be installed as dependencies. Proceed with the [installation via Magento Extension Manager](https://docs.magento.com/marketplace/user_guide/buyers/install-extension.html) or follow the [command line installation procedure](https://devdocs.magento.com/extensions/install/).
 
 The installation steps can also be found in the `README.md` file included with the module.
 
