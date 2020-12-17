@@ -308,7 +308,7 @@ Für beide Varianten müssen Produktattribute und Standardeinstellungen in der M
 
 Um ausgewählte Bestellungen manuell zu verarbeiten, navigieren Sie zur Bestellliste, wählen Sie die zu verarbeitenden Bestellungen aus und verwenden Sie die Massenaktion "Sendungen erstellen":
 
-![gls_shipments_grid_mass_create](uploads/3b6c707106539b3acfc8778466994fc5/gls_shipments_grid_mass_create.png)
+![gls_shipments_grid_mass_create](uploads/98133e21319aad8ae24c4512561c1267/gls_shipments_grid_mass_create.png)
 
 Um sämtliche ausstehende Bestellungen automatisch zu verarbeiten, [richten Sie Cron-Jobs ein](https://devdocs.magento.com/guides/v2.4/config-guide/cli/config-cli-subcommands-cron.html#create-or-remove-the-magento-crontab) und konfigurieren Sie die automatische Erstellung von Paketscheinen:
 
