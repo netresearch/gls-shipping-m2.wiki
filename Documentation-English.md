@@ -300,7 +300,7 @@ Both variants require product attributes and module configuration defaults (addi
 
 To process a list of orders manually, navigate to the orders list, select the orders to process, and use the *Create Shipments* mass action:
 
-![gls_shipments_grid_mass_create](uploads/ca971c3b5d904836d2e20ddbbb3cba05/gls_shipments_grid_mass_create.png)
+![gls_shipments_grid_mass_create](uploads/0e8081fbc853e265457148981c245ea5/gls_shipments_grid_mass_create.png)
 
 To process all pending orders automatically, [set up cron](https://devdocs.magento.com/guides/v2.3/config-guide/cli/config-cli-subcommands-cron.html#create-or-remove-the-magento-crontab) and configure automated shipping label processing via
 
