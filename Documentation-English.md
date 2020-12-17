@@ -1,4 +1,4 @@
-# GLS Shipping (Official) for Magento 2
+# GLS Shipping for Magento 2
 
 Plugin provider: **GLS Germany GmbH & Co. OHG**
 
@@ -100,8 +100,6 @@ The display titles of the delivery method can also be changed here if desired.
 GLS offers cash on delivery payment for parcels.
 
 The collected amount will be transferred to the bank account associated with your GLS account. Please contact your GLS account representative to make additions or changes regarding your bank account.
-
-#### Configure Payment Methods
 
 For the use with _GLS Shipping_, installed payment methods must be explicitly marked as cash on delivery method. If the customer places an order with one of these methods, then a CoD indicator (*CASHSERVICE*) will be visible on the shipping label, and the courier will collect the payment from the recipient.
 
