@@ -239,7 +239,7 @@ The aforementioned value-added services are only available in checkout. They can
 
 In addition to the value-added services available to parcel recipients, GLS also offers services to parcel senders. The extension _GLS Shipping_ integrates the following services:
 
-* With _LetterboxService_ booked, GLS delivers directly to the mailbox without the recipient's signature, if desired.
+* With _LetterboxService_ booked, GLS delivers directly to the mailbox without the recipient's signature, if desired. Delivery to a mailbox is, of course, only possible for shipments that fit into a mailbox. The decision on this is the responsibility of the merchant.
 * With _ShopReturnService_ booked, you receive an additional return shipment label to be enclosed with the parcel. In case of a return, the recipient can drop off the parcel at any of the more than 5,500 GLS ParcelShops.
 
 These services can be selected when creating a shipping label via the packaging popup:
