@@ -1,4 +1,4 @@
-# GLS Shipping (Official) für Magento 2
+# GLS Shipping für Magento 2
 
 Anbieter des Plugins: **GLS Germany GmbH & Co. OHG**
 
@@ -107,8 +107,6 @@ In diesem Bereich können Sie bei Bedarf auch den Titel der Versandart ändern, 
 GLS bietet die Zustellung von Sendungen per Nachnahme (Cash on Delivery) an. 
 
 Der eingezogene Betrag wird auf das bei GLS hinterlegte Bankkonto überwiesen. Bitte wenden Sie sich an Ihren zuständigen GLS-Kontakt, um Ergänzungen oder Änderungen hinsichtlich der hinterlegten Bankdaten zu bewirken.
-
-#### Nachnahmezahlungen konfigurieren
 
 Installierte Zahlarten müssen für die Verwendung mit _GLS Shipping_ eindeutig als Nachnahmezahlarten gekennzeichnet sein. Wenn der Käufer eine Bestellung mit einer dieser Zahlarten aufgibt, dann ist auf dem Versandetikett ein Nachnahme-Indikator zu sehen, und der Paketbote holt die Zahlung beim Empfänger ab.
 
