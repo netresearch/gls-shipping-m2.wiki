@@ -313,7 +313,7 @@ Um ausgewählte Bestellungen manuell zu verarbeiten, navigieren Sie zur Bestelll
 Um sämtliche ausstehende Bestellungen automatisch zu verarbeiten, [richten Sie Cron-Jobs ein](https://devdocs.magento.com/guides/v2.4/config-guide/cli/config-cli-subcommands-cron.html#create-or-remove-the-magento-crontab) und konfigurieren Sie die automatische Erstellung von Paketscheinen:
 
 ```
-Stores → Konfiguration → Verkäufe → Versandeinstellungen → Massenverarbeitung
+Stores → Konfiguration → Verkäufe → Versandeinstellungen → Massenverarbeitung → Automatische Erzeugung von Versandetiketten
 ```
 
 Wenn Sie Cron-Jobs für die vollautomatische Sendungsverarbeitung verwenden, wird dringend empfohlen, den [Label-Status](#%C3%BCberblick-%C3%BCber-den-label-status-von-bestellungen) im Auge zu behalten, um eine Anhäufung fehlgeschlagener Sendungen zu vermeiden.

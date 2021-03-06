@@ -305,7 +305,7 @@ To process a list of orders manually, navigate to the orders list, select the or
 To process all pending orders automatically, [set up cron](https://devdocs.magento.com/guides/v2.3/config-guide/cli/config-cli-subcommands-cron.html#create-or-remove-the-magento-crontab) and configure automated shipping label processing via
 
 ```
-Stores → Configuration → Sales → Shipping Settings → Batch Processing
+Stores → Configuration → Sales → Shipping Settings → Batch Processing → Shipping Label Automation
 ```
 
 When using cron for fully automated processing, it is highly recommended to keep an eye on [label statuses](#how-to-review-order-fulfillment-status) to avoid accumulation of failed label requests.
