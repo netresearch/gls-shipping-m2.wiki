@@ -16,6 +16,8 @@ The extension _GLS Shipping_ for Magento 2 consists of multiple packages. As an 
 
 The installation steps can also be found in the `README.md` file included with the module.
 
+It is advised to install the additional package [`netresearch/module-shipping-inventory`](https://packagist.org/packages/netresearch/module-shipping-inventory) if you experience issues with Magento Inventory (MSI) stock deductions when creating shipping labels.
+
 ## Requirements for Operation
 
 The extension communicates with the GLS WebAPI. A GLS business customer contract is required for  testing the integration in sandbox mode as well as using it in production.
