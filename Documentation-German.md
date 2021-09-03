@@ -189,6 +189,8 @@ Die Erstellung einer internationalen Sendung ähnelt einer [nationalen Sendung](
 Stores → Konfiguration → Verkäufe → Versandmethoden → GLS Shipping → Standardeinstellungen für die Paketscheinerstellung → Frankatur
 ```
 
+> Der Incoterm 18 ist rein für den Versand nach UK bestimmt (Waren mit Wert bis 135 GBP). Dieser Wert sollte deshalb nur als Default für die autom. Mass.-Actions, wenn dies das auch tatsächlich Ihren Anwendungsfall entspricht. Für andere Zielrelationen hat der Incoterm 18 keine Funktion.
+
 ### Zugriff auf Versandlabel
 
 Auf die Versandlabel-PDFs kann einzeln oder gesammelt für mehrere Lieferungen zugegriffen werden (Massenaktion).
