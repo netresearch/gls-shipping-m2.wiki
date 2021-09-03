@@ -182,6 +182,8 @@ Creating a cross-border (international) shipment is similar to [domestic shipmen
 Stores → Configuration → Sales → Delivery Methods → GLS Shipping → Defaults for Label Creation → Incoterm
 ```
 
+> The Incoterm 18 is purely for shipping to the UK (goods with value up to 135 GBP). This value should therefore only be used as default for the autom. mass actions, if this actually corresponds to your use case. For other destination relations the Incoterm 18 has no function.
+
 ### How to Access Shipping Labels
 
 Shipping label PDFs can be accessed either individually per shipment or combined for multiple shipments (mass action).
