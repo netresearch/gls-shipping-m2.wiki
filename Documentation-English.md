@@ -1,15 +1,99 @@
+<span class="toc-anchor anchor-level-1" id="gls-shipping-for-magento-2"></span>
 # GLS Shipping for Magento 2
 
 Plugin provider: **GLS Germany GmbH & Co. OHG**
 
-[[_TOC_]]
+<div class="toc">
+<ul>
+<li>
+<a href="#subject">Subject</a>
+</li>
+<li>
+<a href="#installation">Installation</a>
+</li>
+<li>
+<a href="#requirements-for-operation">Requirements for Operation</a>
+</li>
+<li>
+<a href="#scenarios">Scenarios</a>
+<ul>
+<li>
+<a href="#how-to-check-out-with-gls-shipping">How to check out with GLS Shipping</a>
+<ul>
+<li>
+<a href="#store-configuration">Store Configuration</a>
+</li>
+<li>
+<a href="#rates-configuration">Rates Configuration</a>
+</li>
+<li>
+<a href="#module-configuration">Module Configuration</a>
+</ul>
+</li>
+<li>
+<a href="#how-to-use-cash-on-delivery">How to Use Cash on Delivery</a>
+</li>
+<li>
+<a href="#how-to-create-a-domestic-shipping-label">How to Create a Domestic Shipping Label</a>
+</li>
+<li>
+<a href="#how-to-create-international-shipping-labels">How to Create International Shipping Labels</a>
+</li>
+<li>
+<a href="#how-to-access-shipping-labels">How to Access Shipping Labels</a>
+</li>
+<li>
+<a href="#how-to-offer-value-added-services-to-recipients">How to Offer Value-added Services to Recipients</a>
+</li>
+<li>
+<a href="#how-to-book-value-added-services-as-merchant">How to Book Value-added Services as Merchant</a>
+</li>
+<li>
+<a href="#how-to-track-a-shipment">How to Track a Shipment</a>
+</li>
+<li>
+<a href="#how-to-batch-process-shipments-%28mass-action%29">How to Batch Process Shipments (Mass Action)</a>
+</li>
+<li>
+<a href="#how-to-cancel-a-shipment">How to Cancel a Shipment</a>
+</li>
+<li>
+<a href="#how-to-review-order-fulfillment-status">How to Review Order Fulfillment Status</a>
+</ul>
+</li>
+<li>
+<a href="#data-privacy">Data privacy</a>
+</li>
+<li>
+<a href="#troubleshooting">Troubleshooting</a>
+<ul>
+<li>
+<a href="#review-response-messages">Review response messages</a>
+</li>
+<li>
+<a href="#review-log-files">Review Log Files</a>
+</li>
+<li>
+<a href="#resolve-errors">Resolve Errors</a>
+</ul>
+</li>
+<li>
+<a href="#uninstallation">Uninstallation</a>
+</li>
+<li>
+<a href="#technical-support">Technical Support</a>
+</li>
+</ul>
+</div>
 
+<span class="toc-anchor anchor-level-2" id="subject"></span>
 ## Subject
 
 The official plugin _GLS Shipping_ for Magento 2 allows to offer GLS as delivery method together with optional shipping services in checkout. GLS shipping labels can subsequently be created and printed directly from the Magento admin panel. The extension integrates the GLS WebAPI for parcel processing and cancellation into the order processing workflow of Magento.
 
 Please note that _GLS Shipping_ is a plugin for customers of **GLS Germany GmbH & Co OHG**.
 
+<span class="toc-anchor anchor-level-2" id="installation"></span>
 ## Installation
 
 The extension _GLS Shipping_ for Magento 2 consists of multiple packages. As an integrator, you acquire the Composer package `gls/shipping-m2` from the [Magento Marketplace](https://marketplace.magento.com/gls-shipping-m2.html). Further packages will be installed as dependencies. Proceed with the [installation via Magento Extension Manager](https://docs.magento.com/marketplace/user_guide/buyers/install-extension.html) or follow the [command line installation procedure](https://devdocs.magento.com/extensions/install/).
@@ -18,6 +102,7 @@ The installation steps can also be found in the `README.md` file included with t
 
 It is advised to install the additional package [`netresearch/module-shipping-inventory`](https://packagist.org/packages/netresearch/module-shipping-inventory) if you experience issues with Magento Inventory (MSI) stock deductions when creating shipping labels.
 
+<span class="toc-anchor anchor-level-2" id="requirements-for-operation"></span>
 ## Requirements for Operation
 
 The extension communicates with the GLS WebAPI. A GLS business customer contract is required for  testing the integration in sandbox mode as well as using it in production.
@@ -36,12 +121,15 @@ The following information is required to configure the extension:
 
 ![gls_account_settings](uploads/267bee7e0d24e3a029427a32bad87de2/gls_account_settings.png)
 
+<span class="toc-anchor anchor-level-2" id="scenarios"></span>
 ## Scenarios
 
 The following section describes common use-cases of shipping fulfillment. The individual chapters describe common requirements and how to achieve them.
 
+<span class="toc-anchor anchor-level-3" id="how-to-check-out-with-gls-shipping"></span>
 ### How to check out with GLS Shipping
 
+<span class="toc-anchor anchor-level-4" id="store-configuration"></span>
 #### Store Configuration
 
 The extension supports shipping from Germany only. It is essential to have the store configuration set up accordingly:
@@ -65,6 +153,7 @@ Stores → Configuration → Sales → Shipping Settings → Origin
 
 Note that all addresses must be valid. Data like "test street 1234" will not work.
 
+<span class="toc-anchor anchor-level-4" id="rates-configuration"></span>
 #### Rates Configuration
 
 The extension _GLS Shipping_ does not provide shipping rates calculation on its own. Instead, any installed delivery method can be configured as per individual requirements and linked to GLS. To set up rates for checkout, navigate to the *Delivery Methods* configuration section. The following example uses the built-in *Flat Rate* shipping method.
@@ -79,6 +168,7 @@ Configure the rates according to the method's capabilities. Make sure the method
 
 Preparing other delivery methods for use with _GLS Shipping_ works in the same manner. Only one shipping method can be configured to serve as rates provider for _GLS Shipping_ at the same time.
 
+<span class="toc-anchor anchor-level-4" id="module-configuration"></span>
 #### Module Configuration
 
 In order to enable _GLS Shipping_ with the prepared delivery method, navigate to the module configuration.
@@ -97,6 +187,7 @@ In the *Checkout Presentation* group, select the offline shipping method to be u
 
 The display titles of the delivery method can also be changed here if desired.
 
+<span class="toc-anchor anchor-level-3" id="how-to-use-cash-on-delivery"></span>
 ### How to Use Cash on Delivery
 
 GLS offers cash on delivery payment for parcels.
@@ -120,6 +211,7 @@ Please note that payment methods marked as cash on delivery payment will be disa
 
 > Note that orders with CoD payment cannot be split into multiple partial shipments.
 
+<span class="toc-anchor anchor-level-3" id="how-to-create-a-domestic-shipping-label"></span>
 ### How to Create a Domestic Shipping Label
 
 As soon as the [module configuration](#how-to-check-out-with-gls-shipping) was completed, orders can be placed using the GLS shipping method.
@@ -174,6 +266,7 @@ Sales → Shipments → View → Shipping and Tracking Information → Create Sh
 Sales → Orders → View → Shipments → View → Shipping and Tracking Information → Create Shipping Label...
 ```
 
+<span class="toc-anchor anchor-level-3" id="how-to-create-international-shipping-labels"></span>
 ### How to Create International Shipping Labels
 
 Creating a cross-border (international) shipment is similar to [domestic shipments](#how-to-create-a-domestic-shipping-label). In the packaging popup, the additional form field _Incoterm_ appears. A default value for this field can be set via module configuration:
@@ -184,6 +277,7 @@ Stores → Configuration → Sales → Delivery Methods → GLS Shipping → Def
 
 > The Incoterm 18 is purely for shipping to the UK (goods with value up to 135 GBP). This value should therefore only be used as default for the autom. mass actions, if this actually corresponds to your use case. For other destination relations the Incoterm 18 has no function.
 
+<span class="toc-anchor anchor-level-3" id="how-to-access-shipping-labels"></span>
 ### How to Access Shipping Labels
 
 Shipping label PDFs can be accessed either individually per shipment or combined for multiple shipments (mass action).
@@ -219,6 +313,7 @@ Sales → Orders
 
 Please note that only shipping labels which are already stored in the shop system can be accessed.
 
+<span class="toc-anchor anchor-level-3" id="how-to-offer-value-added-services-to-recipients"></span>
 ### How to Offer Value-added Services to Recipients
 
 GLS offers optional [value-added services](https://www.gls-pakete.de/en/business-shipping/national-shipment) to parcel recipients. In the module configuration, you can specify which services should be offered in checkout:
@@ -239,6 +334,7 @@ Additional services may impact the actual shipping cost. As a merchant, you can 
 
 The aforementioned value-added services are only available in checkout. They cannot be booked with admin orders. When creating the shipping label, the user's selection can only be disabled completely. Service details, such as the selected place of deposit, cannot be changed.
 
+<span class="toc-anchor anchor-level-3" id="how-to-book-value-added-services-as-merchant"></span>
 ### How to Book Value-added Services as Merchant
 
 In addition to the value-added services available to parcel recipients, GLS also offers services to parcel senders. The extension _GLS Shipping_ integrates the following services:
@@ -264,6 +360,7 @@ Per default, the address configured as shipping origin will be used as return sh
 Stores → Configuration → Sales → Delivery Methods → GLS Shipping → Defaults for Label Creation
 ```
 
+<span class="toc-anchor anchor-level-3" id="how-to-track-a-shipment"></span>
 ### How to Track a Shipment
 
 To follow delivery progress, follow the link to the GLS parcel tracking website via the Magento tracking popup:
@@ -296,6 +393,7 @@ Orders and Returns → Order Shipments → [Tracking Number]
 
 ![gls_tracking_information](uploads/0718b0bfb80aeba80302ea1df4fb4f19/gls_tracking_information.png)
 
+<span class="toc-anchor anchor-level-3" id="how-to-batch-process-shipments-%28mass-action%29"></span>
 ### How to Batch Process Shipments (Mass Action)
 
 Creating shipments manually can be time-consuming for merchants with a high shipment volume. To solve this problem, the extension allows batch processing shipments either manually or fully automated.
@@ -314,6 +412,7 @@ Stores → Configuration → Sales → Shipping Settings → Batch Processing �
 
 When using cron for fully automated processing, it is highly recommended to keep an eye on [label statuses](#how-to-review-order-fulfillment-status) to avoid accumulation of failed label requests.
 
+<span class="toc-anchor anchor-level-3" id="how-to-cancel-a-shipment"></span>
 ### How to Cancel a Shipment
 
 Labels created via the GLS WebAPI are due for payment during the next billing cycle – regardless of whether they were used or not. This does not apply to return shipment labels. The latter must only be paid for if they were actually used to return a parcel.
@@ -329,6 +428,7 @@ If the cancellation of the shipment's tracking numbers did not entirely fail at 
 
 Note that in the rare case of partial success (i.e. some of the shipment's tracking numbers could be cancelled but others could not) the labels and tracks will still be deleted from the system.
 
+<span class="toc-anchor anchor-level-3" id="how-to-review-order-fulfillment-status"></span>
 ### How to Review Order Fulfillment Status
 
 The Magento order status does not reflect whether or not a shipping label was created for an order. To overcome this, the extension introduces a separate *Label Status* column to the orders list. The possible statuses are:
@@ -350,6 +450,7 @@ The icon shows the respective label status at first glance:
 
 ![gls_orders_grid_label_status](uploads/0b0eb62d76843e7ec342a83dd72cb764/gls_orders_grid_label_status.png)
 
+<span class="toc-anchor anchor-level-2" id="data-privacy"></span>
 ## Data privacy
 
 The _GLS Shipping_ extension sends user or recipient data to the GLS WebAPI for shipment fulfillment:
@@ -368,10 +469,12 @@ In addition to the Magento database schema, the extension stores consumer data i
 
 If logging has been enabled, the GLS log files in the Magento log directory may also contain the aforementioned data. Logging should be enabled for troubleshooting only, and the log files should be cleared regularly.
 
+<span class="toc-anchor anchor-level-2" id="troubleshooting"></span>
 ## Troubleshooting
 
 The *Label Status* column in the orders grid indicates when a label creation failed. This section describes different ways to track down and fix error causes. In case of any questions not answered in this section, please have a look at the [Support Portal (FAQ)](http://gls.support.netresearch.de/).
 
+<span class="toc-anchor anchor-level-3" id="review-response-messages"></span>
 ### Review response messages
 
 When requesting a shipping label manually via the packaging popup, then possible GLS WebAPI error messages are displayed right at the top.
@@ -386,6 +489,7 @@ During bulk label creation, error messages are also added to the respective orde
 
 ![gls_error_message_comments_history](uploads/03bef2004e86bc846740bebeb744423b/gls_error_message_comments_history.png)
 
+<span class="toc-anchor anchor-level-3" id="review-log-files"></span>
 ### Review Log Files
 
 The extension can be configured to log web service communication. Navigate to the module configuration and enable logging.
@@ -408,6 +512,7 @@ Log files can be found in the Magento log directory:
 
 * `var/log/gls_shipping.log`
 
+<span class="toc-anchor anchor-level-3" id="resolve-errors"></span>
 ### Resolve Errors
 
 At first, make sure that the [web service credentials are configured](#requirements-for-operation) in the module configuration.
@@ -418,10 +523,12 @@ In case the error message does not point to a general communication problem but 
 * The recipient address can be edited via the order detail page or the shipment detail page.
 * Other shipping settings can be modified in packaging popup when creating the label manually.
 
+<span class="toc-anchor anchor-level-2" id="uninstallation"></span>
 ## Uninstallation
 
 Please see the file `README.md` for detailed uninstallation instructions.
 
+<span class="toc-anchor anchor-level-2" id="technical-support"></span>
 ## Technical Support
 
 In case of questions or problems, please have a look at the [Support Portal](https://gls.support.netresearch.de) first: https://gls.support.netresearch.de
