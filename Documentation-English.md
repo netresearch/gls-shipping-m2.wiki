@@ -531,6 +531,4 @@ Please see the file `README.md` for detailed uninstallation instructions.
 <span class="toc-anchor anchor-level-2" id="technical-support"></span>
 ## Technical Support
 
-In case of questions or problems, please have a look at the [Support Portal](https://gls.support.netresearch.de) first: https://gls.support.netresearch.de
-
-If the problem cannot be resolved, you can contact the support team via the Support Portal or by sending an email to [gls.support@netresearch.de](mailto:gls.support@netresearch.de)
+In case of questions or problems, you can contact the support team by sending an email to [gls.m2.extension@gmail.com](mailto:gls.m2.extension@gmail.com)
