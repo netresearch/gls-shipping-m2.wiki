@@ -544,6 +544,4 @@ Ausführliche Anweisungen zur Deinstallation des Moduls finden Sie in der Datei 
 <span class="toc-anchor anchor-level-2" id="technischer-support"></span>
 ## Technischer Support
 
-Wenn Sie Fragen haben oder auf Probleme stoßen, werfen Sie bitte zuerst einen Blick in das Support-Portal (FAQ): https://gls.support.netresearch.de
-
-Sollte sich das Problem damit nicht beheben lassen, können Sie das Support-Team über das o.g. Portal oder per Mail unter <gls.support@netresearch.de> kontaktieren.
+Wenn Sie Fragen haben oder auf Probleme stoßen können Sie das Support-Team per Mail unter <gls.m2.extension@gmail.com> kontaktieren.
